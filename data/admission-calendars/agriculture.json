@@ -1,0 +1,100 @@
+{
+  "domain": "agriculture",
+  "title": "Admission Important Dates",
+  "subtitle": "Track official TNAU UG counselling & sliding deadlines.",
+  "authority": "Tamil Nadu Agricultural University (TNAU)",
+  "officialUrl": "https://tnau.ucanapply.com/",
+  "activeCycle": "2027-2028",
+  "cycles": [
+    { "id": "2027-2028", "label": "2027–28 (Upcoming)", "status": "awaiting_official_notification" },
+    { "id": "2026-2027", "label": "2026–27 (Archive)", "status": "completed" }
+  ],
+  "groups": [
+    { "id": "all", "label": "All Pathways" },
+    { "id": "constituent", "label": "TNAU Constituent Colleges" },
+    { "id": "affiliated", "label": "Affiliated Colleges" }
+  ],
+  "events": [
+    {
+      "id": "tnau-2027-app-open",
+      "academicYear": "2027-2028",
+      "group": "constituent",
+      "title": "UG Application Opening",
+      "category": "application_opening",
+      "startDate": null,
+      "endDate": null,
+      "status": "awaiting_official_notification",
+      "authority": "TNAU",
+      "officialUrl": "https://tnau.ucanapply.com/",
+      "description": "Start of online applications for B.Sc. (Hons.) and B.Tech. programmes.",
+      "sourceTitle": null,
+      "sourcePublishedDate": null,
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "tnau-2027-app-close",
+      "academicYear": "2027-2028",
+      "group": "constituent",
+      "title": "Application Closing Date",
+      "category": "application_deadline",
+      "startDate": null,
+      "endDate": null,
+      "status": "awaiting_official_notification",
+      "authority": "TNAU",
+      "officialUrl": "https://tnau.ucanapply.com/",
+      "description": "Last date to submit TNAU UG applications online.",
+      "sourceTitle": null,
+      "sourcePublishedDate": null,
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "tnau-2027-rank-list",
+      "academicYear": "2027-2028",
+      "group": "constituent",
+      "title": "Rank List Publication",
+      "category": "rank_list",
+      "startDate": null,
+      "endDate": null,
+      "status": "awaiting_official_notification",
+      "authority": "TNAU",
+      "officialUrl": "https://tnau.ac.in/",
+      "description": "Overall and community-wise rank list out of 200 marks.",
+      "sourceTitle": null,
+      "sourcePublishedDate": null,
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "tnau-2027-counselling",
+      "academicYear": "2027-2028",
+      "group": "constituent",
+      "title": "Online Counselling & Allotment",
+      "category": "counselling",
+      "startDate": null,
+      "endDate": null,
+      "status": "awaiting_official_notification",
+      "authority": "TNAU",
+      "officialUrl": "https://tnau.ucanapply.com/",
+      "description": "Preference selection, seat allotment, and sliding rounds.",
+      "sourceTitle": null,
+      "sourcePublishedDate": null,
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "tnau-2027-affiliated-counselling",
+      "academicYear": "2027-2028",
+      "group": "affiliated",
+      "title": "Affiliated Colleges Seat Allotment",
+      "category": "seat_allotment",
+      "startDate": null,
+      "endDate": null,
+      "status": "awaiting_official_notification",
+      "authority": "TNAU",
+      "officialUrl": "https://tnau.ucanapply.com/",
+      "description": "Counselling & allotment schedule for TNAU affiliated agricultural colleges.",
+      "sourceTitle": null,
+      "sourcePublishedDate": null,
+      "lastVerifiedAt": "2026-12-30"
+    }
+  ],
+  "archiveNote": "The 2026–27 TNAU admission cycle has concluded. Official 2027–28 dates will be published on tnau.ac.in and tnau.ucanapply.com."
+}

@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <link rel="stylesheet" href="../assets/css/styles.css?v=4" />
 </head>
 <body>
   <header class="site-header">
@@ -44,16 +44,23 @@
 
   <section class="guide-hero">
     <div class="container">
-      <div class="hero-badges">
-        <span class="badge badge-lime">2026 Cycle · Official Prospectus Pending</span>
-        <span class="badge badge-light">TANUVAS — Chennai</span>
-      </div>
-      <h1 class="hero-title">🐄 Tamil Nadu Veterinary Admissions 2026 (TANUVAS) Guide</h1>
-      <p class="hero-subtitle">Complete guide to B.V.Sc. &amp; A.H., B.Tech. Food Technology, B.Tech. Poultry Technology and B.Tech. Dairy Technology admissions conducted by Tamil Nadu Veterinary and Animal Sciences University (TANUVAS).</p>
-      <div class="hero-actions">
-        <a class="btn btn-lime" href="https://adm.tanuvas.ac.in/" target="_blank" rel="noopener noreferrer">Official Application Portal →</a>
-        <a class="btn btn-outline-white" href="#courses">Explore Courses</a>
-        <a class="btn btn-outline-white" href="#faq">20+ FAQs (EN / தமிழ்)</a>
+      <div class="hero-split">
+        <div class="hero-main-col">
+          <div class="hero-badges">
+            <span class="badge badge-lime">2026–27 Archive · 2027–28 Upcoming</span>
+            <span class="badge badge-light">TANUVAS — Chennai</span>
+          </div>
+          <h1 class="hero-title">🐄 Tamil Nadu Veterinary Admissions 2026 (TANUVAS) Guide</h1>
+          <p class="hero-subtitle">Complete guide to B.V.Sc. &amp; A.H., B.Tech. Food Technology, B.Tech. Poultry Technology and B.Tech. Dairy Technology admissions conducted by Tamil Nadu Veterinary and Animal Sciences University (TANUVAS).</p>
+          <div class="hero-actions">
+            <a class="btn btn-lime" href="https://adm.tanuvas.ac.in/" target="_blank" rel="noopener noreferrer">Official Application Portal →</a>
+            <a class="btn btn-outline-white" href="#courses">Explore Courses</a>
+            <a class="btn btn-outline-white" href="#faq">20+ FAQs (EN / தமிழ்)</a>
+          </div>
+        </div>
+        <div class="hero-cal-col">
+          <div id="admission-calendar-root" data-calendar-src="../data/admission-calendars/veterinary.json"></div>
+        </div>
       </div>
       <div class="hero-meta-grid">
         
@@ -262,16 +269,11 @@
     <section id="colleges" class="guide-section" style="background: #FFFFFF; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
       <div class="container">
         <div class="section-header">
-          <span class="section-kicker">Section G · Colleges & Institutions</span>
-          <h2 class="section-title">Major Participating Institutions</h2>
+          <span class="section-kicker">Section G · College Finder &amp; Cutoff Explorer</span>
+          <h2 class="section-title">Search Participating Institutions</h2>
           <p class="section-desc">Constituent veterinary and technology colleges under TANUVAS. Verify exact seat counts in the latest official prospectus.</p>
         </div>
-        <div class="table-wrap">
-          <table>
-            <thead><tr><th>College / Campus</th><th>Programme Type</th><th>Location</th><th>Website</th></tr></thead>
-            <tbody><tr><td>Madras Veterinary College (MVC)</td><td>B.V.Sc. &amp; A.H.</td><td>Chennai</td><td><a href="https://www.tanuvas.ac.in/" target="_blank" rel="noopener noreferrer">tanuvas.ac.in</a></td></tr><tr><td>Veterinary College &amp; Research Institute (VCRI)</td><td>B.V.Sc. &amp; A.H.</td><td>Namakkal</td><td><a href="https://www.tanuvas.ac.in/" target="_blank" rel="noopener noreferrer">tanuvas.ac.in</a></td></tr><tr><td>VCRI Tirunelveli</td><td>B.V.Sc. &amp; A.H.</td><td>Tirunelveli</td><td><a href="https://www.tanuvas.ac.in/" target="_blank" rel="noopener noreferrer">tanuvas.ac.in</a></td></tr><tr><td>VCRI Orathanadu</td><td>B.V.Sc. &amp; A.H.</td><td>Thanjavur</td><td><a href="https://www.tanuvas.ac.in/" target="_blank" rel="noopener noreferrer">tanuvas.ac.in</a></td></tr><tr><td>College of Food &amp; Dairy Technology</td><td>B.Tech. Food / Dairy</td><td>Koduvalli, Chennai</td><td><a href="https://www.tanuvas.ac.in/" target="_blank" rel="noopener noreferrer">tanuvas.ac.in</a></td></tr><tr><td>College of Poultry Production &amp; Management</td><td>B.Tech. Poultry</td><td>Hosur</td><td><a href="https://www.tanuvas.ac.in/" target="_blank" rel="noopener noreferrer">tanuvas.ac.in</a></td></tr></tbody>
-          </table>
-        </div>
+        <div id="college-finder-root" data-colleges-src="../data/colleges/veterinary.json"></div>
       </div>
     </section>
 
@@ -679,6 +681,8 @@
       </div>
     </div>
   </footer>
-  <script src="../assets/js/guide.js"></script>
+  <script src="../assets/js/guide.js?v=4"></script>
+  <script src="../js/admission-calendar.js?v=4"></script>
+  <script src="../js/college-finder.js?v=4"></script>
 </body>
 </html>

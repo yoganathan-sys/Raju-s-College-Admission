@@ -1,0 +1,100 @@
+{
+  "domain": "veterinary",
+  "title": "Admission Important Dates",
+  "subtitle": "Track official B.V.Sc. & A.H. and B.Tech. schedules.",
+  "authority": "TANUVAS — Chennai",
+  "officialUrl": "https://adm.tanuvas.ac.in/",
+  "activeCycle": "2027-2028",
+  "cycles": [
+    { "id": "2027-2028", "label": "2027–28 (Upcoming)", "status": "awaiting_official_notification" },
+    { "id": "2026-2027", "label": "2026–27 (Archive)", "status": "completed" }
+  ],
+  "groups": [
+    { "id": "all", "label": "All Programmes" },
+    { "id": "bvsc", "label": "B.V.Sc. & A.H." },
+    { "id": "btech", "label": "B.Tech. (Food / Dairy / Poultry)" }
+  ],
+  "events": [
+    {
+      "id": "tanuvas-2027-bvsc-open",
+      "academicYear": "2027-2028",
+      "group": "bvsc",
+      "title": "B.V.Sc. & A.H. Application Opening",
+      "category": "application_opening",
+      "startDate": null,
+      "endDate": null,
+      "status": "awaiting_official_notification",
+      "authority": "TANUVAS",
+      "officialUrl": "https://adm.tanuvas.ac.in/",
+      "description": "Start of online applications for B.V.Sc. & A.H. state-quota seats.",
+      "sourceTitle": null,
+      "sourcePublishedDate": null,
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "tanuvas-2027-bvsc-close",
+      "academicYear": "2027-2028",
+      "group": "bvsc",
+      "title": "B.V.Sc. & A.H. Application Deadline",
+      "category": "application_deadline",
+      "startDate": null,
+      "endDate": null,
+      "status": "awaiting_official_notification",
+      "authority": "TANUVAS",
+      "officialUrl": "https://adm.tanuvas.ac.in/",
+      "description": "Last date to submit online applications for B.V.Sc. & A.H.",
+      "sourceTitle": null,
+      "sourcePublishedDate": null,
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "tanuvas-2027-btech-open",
+      "academicYear": "2027-2028",
+      "group": "btech",
+      "title": "B.Tech. Food / Dairy / Poultry Applications",
+      "category": "application_opening",
+      "startDate": null,
+      "endDate": null,
+      "status": "awaiting_official_notification",
+      "authority": "TANUVAS",
+      "officialUrl": "https://adm.tanuvas.ac.in/",
+      "description": "Application window for 4-year B.Tech. Food, Dairy, and Poultry Technology degrees.",
+      "sourceTitle": null,
+      "sourcePublishedDate": null,
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "tanuvas-2027-rank-list",
+      "academicYear": "2027-2028",
+      "group": "bvsc",
+      "title": "Merit List & Rank Publication",
+      "category": "rank_list",
+      "startDate": null,
+      "endDate": null,
+      "status": "awaiting_official_notification",
+      "authority": "TANUVAS",
+      "officialUrl": "https://adm.tanuvas.ac.in/",
+      "description": "Separate merit lists published for B.V.Sc. & A.H. and B.Tech. programmes.",
+      "sourceTitle": null,
+      "sourcePublishedDate": null,
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "tanuvas-2027-counselling",
+      "academicYear": "2027-2028",
+      "group": "bvsc",
+      "title": "Counselling & Seat Allotment",
+      "category": "counselling",
+      "startDate": null,
+      "endDate": null,
+      "status": "awaiting_official_notification",
+      "authority": "TANUVAS",
+      "officialUrl": "https://adm.tanuvas.ac.in/",
+      "description": "Certificate verification, campus allotment, and reporting deadlines.",
+      "sourceTitle": null,
+      "sourcePublishedDate": null,
+      "lastVerifiedAt": "2026-12-30"
+    }
+  ],
+  "archiveNote": "The 2026–27 TANUVAS admission cycle has concluded. Official 2027–28 dates will be announced on adm.tanuvas.ac.in."
+}

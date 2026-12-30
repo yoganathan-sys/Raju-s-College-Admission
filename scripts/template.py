@@ -24,6 +24,15 @@ def esc(text: str) -> str:
 def render_page(data: dict) -> str:
     slug = data["slug"]
     title = data["title"]
+    cal_map = {
+        "paramedical-admission-2026": "paramedical",
+        "agriculture-admissions-2026": "agriculture",
+        "veterinary-admission-2026": "veterinary",
+        "law-admissions-2026": "law",
+        "arts-science-admissions-2026": "arts-science",
+        "medical-admissions-doctor-2026": "medical",
+    }
+    cal_domain = cal_map.get(slug, "")
     nav_links = []
     for label, href in NAV_ITEMS:
         is_active = slug in href
@@ -175,7 +184,7 @@ def render_page(data: dict) -> str:
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <link rel="stylesheet" href="../assets/css/styles.css?v=4" />
 </head>
 <body>
   <header class="site-header">
@@ -203,16 +212,23 @@ def render_page(data: dict) -> str:
 
   <section class="guide-hero">
     <div class="container">
-      <div class="hero-badges">
-        <span class="badge badge-lime">{esc(data["year_badge"])}</span>
-        <span class="badge badge-light">{esc(data["authority_short"])}</span>
-      </div>
-      <h1 class="hero-title">{esc(data["hero_icon"])} {esc(title)}</h1>
-      <p class="hero-subtitle">{esc(data["subtitle"])}</p>
-      <div class="hero-actions">
-        <a class="btn btn-lime" href="{esc(data['portal_url'])}" target="_blank" rel="noopener noreferrer">Official Application Portal →</a>
-        <a class="btn btn-outline-white" href="#courses">Explore Courses</a>
-        <a class="btn btn-outline-white" href="#faq">20+ FAQs (EN / தமிழ்)</a>
+      <div class="hero-split">
+        <div class="hero-main-col">
+          <div class="hero-badges">
+            <span class="badge badge-lime">2026–27 Archive · 2027–28 Upcoming</span>
+            <span class="badge badge-light">{esc(data["authority_short"])}</span>
+          </div>
+          <h1 class="hero-title">{esc(data["hero_icon"])} {esc(title)}</h1>
+          <p class="hero-subtitle">{esc(data["subtitle"])}</p>
+          <div class="hero-actions">
+            <a class="btn btn-lime" href="{esc(data['portal_url'])}" target="_blank" rel="noopener noreferrer">Official Application Portal →</a>
+            <a class="btn btn-outline-white" href="#courses">Explore Courses</a>
+            <a class="btn btn-outline-white" href="#faq">20+ FAQs (EN / தமிழ்)</a>
+          </div>
+        </div>
+        <div class="hero-cal-col">
+          <div id="admission-calendar-root" data-calendar-src="../data/admission-calendars/{esc(cal_domain)}.json"></div>
+        </div>
       </div>
       <div class="hero-meta-grid">
         {meta_cards}
@@ -318,16 +334,11 @@ def render_page(data: dict) -> str:
     <section id="colleges" class="guide-section" style="background: #FFFFFF; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
       <div class="container">
         <div class="section-header">
-          <span class="section-kicker">Section G · Colleges & Institutions</span>
-          <h2 class="section-title">Major Participating Institutions</h2>
+          <span class="section-kicker">Section G · College Finder &amp; Cutoff Explorer</span>
+          <h2 class="section-title">Search Participating Institutions</h2>
           <p class="section-desc">{esc(data["colleges_intro"])}</p>
         </div>
-        <div class="table-wrap">
-          <table>
-            <thead><tr>{col_headers}</tr></thead>
-            <tbody>{col_rows}</tbody>
-          </table>
-        </div>
+        <div id="college-finder-root" data-colleges-src="../data/colleges/{esc(cal_domain)}.json"></div>
       </div>
     </section>
 
@@ -433,7 +444,9 @@ def render_page(data: dict) -> str:
       </div>
     </div>
   </footer>
-  <script src="../assets/js/guide.js"></script>
+  <script src="../assets/js/guide.js?v=4"></script>
+  <script src="../js/admission-calendar.js?v=4"></script>
+  <script src="../js/college-finder.js?v=4"></script>
 </body>
 </html>
 """

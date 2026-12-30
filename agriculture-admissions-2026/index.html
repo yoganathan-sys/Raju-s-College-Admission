@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <link rel="stylesheet" href="../assets/css/styles.css?v=4" />
 </head>
 <body>
   <header class="site-header">
@@ -44,16 +44,23 @@
 
   <section class="guide-hero">
     <div class="container">
-      <div class="hero-badges">
-        <span class="badge badge-lime">2026 Cycle · Official Prospectus Pending</span>
-        <span class="badge badge-light">TNAU — Coimbatore</span>
-      </div>
-      <h1 class="hero-title">🌾 Tamil Nadu Agriculture Admissions 2026 (TNAU) Guide</h1>
-      <p class="hero-subtitle">Complete guide to B.Sc. (Hons.) Agriculture, Horticulture, Forestry, Sericulture, B.Tech. Agricultural Engineering, Food Technology, Biotechnology and allied programmes offered by Tamil Nadu Agricultural University (TNAU).</p>
-      <div class="hero-actions">
-        <a class="btn btn-lime" href="https://tnau.ucanapply.com/" target="_blank" rel="noopener noreferrer">Official Application Portal →</a>
-        <a class="btn btn-outline-white" href="#courses">Explore Courses</a>
-        <a class="btn btn-outline-white" href="#faq">20+ FAQs (EN / தமிழ்)</a>
+      <div class="hero-split">
+        <div class="hero-main-col">
+          <div class="hero-badges">
+            <span class="badge badge-lime">2026–27 Archive · 2027–28 Upcoming</span>
+            <span class="badge badge-light">TNAU — Coimbatore</span>
+          </div>
+          <h1 class="hero-title">🌾 Tamil Nadu Agriculture Admissions 2026 (TNAU) Guide</h1>
+          <p class="hero-subtitle">Complete guide to B.Sc. (Hons.) Agriculture, Horticulture, Forestry, Sericulture, B.Tech. Agricultural Engineering, Food Technology, Biotechnology and allied programmes offered by Tamil Nadu Agricultural University (TNAU).</p>
+          <div class="hero-actions">
+            <a class="btn btn-lime" href="https://tnau.ucanapply.com/" target="_blank" rel="noopener noreferrer">Official Application Portal →</a>
+            <a class="btn btn-outline-white" href="#courses">Explore Courses</a>
+            <a class="btn btn-outline-white" href="#faq">20+ FAQs (EN / தமிழ்)</a>
+          </div>
+        </div>
+        <div class="hero-cal-col">
+          <div id="admission-calendar-root" data-calendar-src="../data/admission-calendars/agriculture.json"></div>
+        </div>
       </div>
       <div class="hero-meta-grid">
         
@@ -382,16 +389,11 @@
     <section id="colleges" class="guide-section" style="background: #FFFFFF; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
       <div class="container">
         <div class="section-header">
-          <span class="section-kicker">Section G · Colleges & Institutions</span>
-          <h2 class="section-title">Major Participating Institutions</h2>
+          <span class="section-kicker">Section G · College Finder &amp; Cutoff Explorer</span>
+          <h2 class="section-title">Search Participating Institutions</h2>
           <p class="section-desc">Major TNAU constituent colleges. Affiliated private colleges are also filled through TNAU counselling — check the current brochure for the verified list.</p>
         </div>
-        <div class="table-wrap">
-          <table>
-            <thead><tr><th>College / Campus</th><th>Type</th><th>Location</th><th>Website</th></tr></thead>
-            <tbody><tr><td>Agricultural College &amp; Research Institute (AC&amp;RI)</td><td>Constituent</td><td>Coimbatore</td><td><a href="https://tnau.ac.in/" target="_blank" rel="noopener noreferrer">tnau.ac.in</a></td></tr><tr><td>AC&amp;RI Madurai</td><td>Constituent</td><td>Madurai</td><td><a href="https://tnau.ac.in/" target="_blank" rel="noopener noreferrer">tnau.ac.in</a></td></tr><tr><td>AC&amp;RI Killikulam</td><td>Constituent</td><td>Thoothukudi</td><td><a href="https://tnau.ac.in/" target="_blank" rel="noopener noreferrer">tnau.ac.in</a></td></tr><tr><td>Horticultural College &amp; Research Institute</td><td>Constituent</td><td>Periyakulam / Coimbatore</td><td><a href="https://tnau.ac.in/" target="_blank" rel="noopener noreferrer">tnau.ac.in</a></td></tr><tr><td>Forest College &amp; Research Institute</td><td>Constituent</td><td>Mettupalayam</td><td><a href="https://tnau.ac.in/" target="_blank" rel="noopener noreferrer">tnau.ac.in</a></td></tr><tr><td>TNAU Affiliated Colleges</td><td>Affiliated</td><td>Across Tamil Nadu</td><td><a href="https://tnau.ucanapply.com/" target="_blank" rel="noopener noreferrer">tnau.ucanapply.com</a></td></tr></tbody>
-          </table>
-        </div>
+        <div id="college-finder-root" data-colleges-src="../data/colleges/agriculture.json"></div>
       </div>
     </section>
 
@@ -799,6 +801,8 @@
       </div>
     </div>
   </footer>
-  <script src="../assets/js/guide.js"></script>
+  <script src="../assets/js/guide.js?v=4"></script>
+  <script src="../js/admission-calendar.js?v=4"></script>
+  <script src="../js/college-finder.js?v=4"></script>
 </body>
 </html>

@@ -1,0 +1,101 @@
+{
+  "domain": "medical",
+  "title": "Admission Important Dates",
+  "subtitle": "Separate timelines for NEET UG, MCC AIQ & TN State Quota.",
+  "authority": "NTA / MCC / TN Medical Selection Committee",
+  "officialUrl": "https://tnmedicalselection.net/",
+  "activeCycle": "2027-2028",
+  "cycles": [
+    { "id": "2027-2028", "label": "2027–28 (Upcoming)", "status": "awaiting_official_notification" },
+    { "id": "2026-2027", "label": "2026–27 (Archive)", "status": "completed" }
+  ],
+  "groups": [
+    { "id": "all", "label": "All Timelines" },
+    { "id": "neet", "label": "NEET UG (NTA)" },
+    { "id": "aiq", "label": "All India Quota (MCC)" },
+    { "id": "state", "label": "TN State Quota" }
+  ],
+  "events": [
+    {
+      "id": "medical-2027-neet-notif",
+      "academicYear": "2027-2028",
+      "group": "neet",
+      "title": "NEET UG Notification & Registration",
+      "category": "application_opening",
+      "startDate": null,
+      "endDate": null,
+      "status": "awaiting_official_notification",
+      "authority": "NTA",
+      "officialUrl": "https://exams.nta.ac.in/NEET/",
+      "description": "Official NEET UG application opening and information bulletin.",
+      "sourceTitle": null,
+      "sourcePublishedDate": null,
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "medical-2027-neet-exam",
+      "academicYear": "2027-2028",
+      "group": "neet",
+      "title": "NEET UG Examination Date",
+      "category": "exam",
+      "startDate": null,
+      "endDate": null,
+      "status": "awaiting_official_notification",
+      "authority": "NTA",
+      "officialUrl": "https://exams.nta.ac.in/NEET/",
+      "description": "National entrance examination for MBBS, BDS, and AYUSH admissions.",
+      "sourceTitle": null,
+      "sourcePublishedDate": null,
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "medical-2027-mcc-reg",
+      "academicYear": "2027-2028",
+      "group": "aiq",
+      "title": "MCC AIQ / Deemed Counselling Registration",
+      "category": "counselling",
+      "startDate": null,
+      "endDate": null,
+      "status": "awaiting_official_notification",
+      "authority": "MCC",
+      "officialUrl": "https://mcc.nic.in/",
+      "description": "15% All India Quota and Deemed University counselling schedule.",
+      "sourceTitle": null,
+      "sourcePublishedDate": null,
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "medical-2027-tn-prospectus",
+      "academicYear": "2027-2028",
+      "group": "state",
+      "title": "TN State Quota Prospectus & Registration",
+      "category": "prospectus_release",
+      "startDate": null,
+      "endDate": null,
+      "status": "awaiting_official_notification",
+      "authority": "TN Medical Selection Committee",
+      "officialUrl": "https://tnmedicalselection.net/",
+      "description": "85% Govt Medical/Dental & private college TN state counselling.",
+      "sourceTitle": null,
+      "sourcePublishedDate": null,
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "medical-2027-tn-allotment",
+      "academicYear": "2027-2028",
+      "group": "state",
+      "title": "TN State Rank List & Seat Allotment",
+      "category": "seat_allotment",
+      "startDate": null,
+      "endDate": null,
+      "status": "awaiting_official_notification",
+      "authority": "TN Medical Selection Committee",
+      "officialUrl": "https://tnmedicalselection.net/",
+      "description": "State merit list, choice filling, allotment, and college reporting.",
+      "sourceTitle": null,
+      "sourcePublishedDate": null,
+      "lastVerifiedAt": "2026-12-30"
+    }
+  ],
+  "archiveNote": "The 2026–27 NEET UG / Medical admission cycle has concluded. Official 2027–28 dates will be published separately by NTA, MCC, and TN Medical Selection Committee."
+}

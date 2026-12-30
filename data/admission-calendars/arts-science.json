@@ -1,0 +1,84 @@
+{
+  "domain": "arts-science",
+  "title": "Admission Important Dates",
+  "subtitle": "Track TNGASA registration, rank lists & college allotment.",
+  "authority": "DCE / TNGASA",
+  "officialUrl": "https://www.tngasa.in/",
+  "activeCycle": "2027-2028",
+  "cycles": [
+    { "id": "2027-2028", "label": "2027–28 (Upcoming)", "status": "awaiting_official_notification" },
+    { "id": "2026-2027", "label": "2026–27 (Archive)", "status": "completed" }
+  ],
+  "groups": [
+    { "id": "all", "label": "All Stages" },
+    { "id": "registration", "label": "Registration & Rank Lists" },
+    { "id": "counselling", "label": "Counselling & Allotment" }
+  ],
+  "events": [
+    {
+      "id": "tngasa-2027-app-open",
+      "academicYear": "2027-2028",
+      "group": "registration",
+      "title": "TNGASA Application Opening",
+      "category": "application_opening",
+      "startDate": null,
+      "endDate": null,
+      "status": "awaiting_official_notification",
+      "authority": "DCE / TNGASA",
+      "officialUrl": "https://www.tngasa.in/",
+      "description": "Online registration for Government Arts & Science Colleges in Tamil Nadu.",
+      "sourceTitle": null,
+      "sourcePublishedDate": null,
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "tngasa-2027-app-close",
+      "academicYear": "2027-2028",
+      "group": "registration",
+      "title": "TNGASA Application Closing",
+      "category": "application_deadline",
+      "startDate": null,
+      "endDate": null,
+      "status": "awaiting_official_notification",
+      "authority": "DCE / TNGASA",
+      "officialUrl": "https://www.tngasa.in/",
+      "description": "Last date to submit applications and upload certificates.",
+      "sourceTitle": null,
+      "sourcePublishedDate": null,
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "tngasa-2027-rank-list",
+      "academicYear": "2027-2028",
+      "group": "registration",
+      "title": "Tamil, English & General Rank Lists",
+      "category": "rank_list",
+      "startDate": null,
+      "endDate": null,
+      "status": "awaiting_official_notification",
+      "authority": "DCE / TNGASA",
+      "officialUrl": "https://www.tngasa.in/",
+      "description": "Publication of separate rank lists for B.A. Tamil, B.A. English, and General courses.",
+      "sourceTitle": null,
+      "sourcePublishedDate": null,
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "tngasa-2027-counselling",
+      "academicYear": "2027-2028",
+      "group": "counselling",
+      "title": "College-Level Counselling & Reporting",
+      "category": "counselling",
+      "startDate": null,
+      "endDate": null,
+      "status": "awaiting_official_notification",
+      "authority": "DCE / TNGASA",
+      "officialUrl": "https://www.tngasa.in/",
+      "description": "Special category and general counselling rounds at respective government colleges.",
+      "sourceTitle": null,
+      "sourcePublishedDate": null,
+      "lastVerifiedAt": "2026-12-30"
+    }
+  ],
+  "archiveNote": "The 2026–27 TNGASA admission cycle has concluded. Official 2027–28 dates will be announced on www.tngasa.in."
+}

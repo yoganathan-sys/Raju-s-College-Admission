@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <link rel="stylesheet" href="../assets/css/styles.css?v=4" />
 </head>
 <body>
   <header class="site-header">
@@ -44,16 +44,23 @@
 
   <section class="guide-hero">
     <div class="container">
-      <div class="hero-badges">
-        <span class="badge badge-lime">2026 Cycle · Official Prospectus Pending</span>
-        <span class="badge badge-light">TN Medical Selection Committee / NEET UG</span>
-      </div>
-      <h1 class="hero-title">🩺 Tamil Nadu Medical Admissions 2026 (MBBS, BDS &amp; AYUSH) Guide</h1>
-      <p class="hero-subtitle">Complete guide to MBBS, BDS, and AYUSH (BSMS, BAMS, BHMS, BUMS) admissions in Tamil Nadu through NEET UG, covering State Quota, All India Quota (MCC), and Deemed University counselling.</p>
-      <div class="hero-actions">
-        <a class="btn btn-lime" href="https://tnmedicalselection.net/" target="_blank" rel="noopener noreferrer">Official Application Portal →</a>
-        <a class="btn btn-outline-white" href="#courses">Explore Courses</a>
-        <a class="btn btn-outline-white" href="#faq">20+ FAQs (EN / தமிழ்)</a>
+      <div class="hero-split">
+        <div class="hero-main-col">
+          <div class="hero-badges">
+            <span class="badge badge-lime">2026–27 Archive · 2027–28 Upcoming</span>
+            <span class="badge badge-light">TN Medical Selection Committee / NEET UG</span>
+          </div>
+          <h1 class="hero-title">🩺 Tamil Nadu Medical Admissions 2026 (MBBS, BDS &amp; AYUSH) Guide</h1>
+          <p class="hero-subtitle">Complete guide to MBBS, BDS, and AYUSH (BSMS, BAMS, BHMS, BUMS) admissions in Tamil Nadu through NEET UG, covering State Quota, All India Quota (MCC), and Deemed University counselling.</p>
+          <div class="hero-actions">
+            <a class="btn btn-lime" href="https://tnmedicalselection.net/" target="_blank" rel="noopener noreferrer">Official Application Portal →</a>
+            <a class="btn btn-outline-white" href="#courses">Explore Courses</a>
+            <a class="btn btn-outline-white" href="#faq">20+ FAQs (EN / தமிழ்)</a>
+          </div>
+        </div>
+        <div class="hero-cal-col">
+          <div id="admission-calendar-root" data-calendar-src="../data/admission-calendars/medical.json"></div>
+        </div>
       </div>
       <div class="hero-meta-grid">
         
@@ -293,16 +300,11 @@
     <section id="colleges" class="guide-section" style="background: #FFFFFF; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
       <div class="container">
         <div class="section-header">
-          <span class="section-kicker">Section G · Colleges & Institutions</span>
-          <h2 class="section-title">Major Participating Institutions</h2>
+          <span class="section-kicker">Section G · College Finder &amp; Cutoff Explorer</span>
+          <h2 class="section-title">Search Participating Institutions</h2>
           <p class="section-desc">Premier government medical colleges in Tamil Nadu. Verify exact annual seat counts on nmc.org.in and tnmedicalselection.net.</p>
         </div>
-        <div class="table-wrap">
-          <table>
-            <thead><tr><th>Institution Name</th><th>Type</th><th>Location</th><th>Website</th></tr></thead>
-            <tbody><tr><td>Madras Medical College (MMC)</td><td>Government</td><td>Chennai</td><td><a href="https://www.mmc.ac.in/" target="_blank" rel="noopener noreferrer">mmc.ac.in</a></td></tr><tr><td>Stanley Medical College</td><td>Government</td><td>Chennai</td><td><a href="https://www.stanleymedicalcollege.in/" target="_blank" rel="noopener noreferrer">stanleymedicalcollege.in</a></td></tr><tr><td>Kilpauk Medical College</td><td>Government</td><td>Chennai</td><td>Verify via DMER Portal</td></tr><tr><td>Madurai Medical College</td><td>Government</td><td>Madurai</td><td>Verify via DMER Portal</td></tr><tr><td>Coimbatore Medical College</td><td>Government</td><td>Coimbatore</td><td>Verify via DMER Portal</td></tr><tr><td>Government Medical Colleges (All Districts)</td><td>Government</td><td>Across Tamil Nadu</td><td><a href="https://tnmedicalselection.net/" target="_blank" rel="noopener noreferrer">tnmedicalselection.net</a></td></tr></tbody>
-          </table>
-        </div>
+        <div id="college-finder-root" data-colleges-src="../data/colleges/medical.json"></div>
       </div>
     </section>
 
@@ -710,6 +712,8 @@
       </div>
     </div>
   </footer>
-  <script src="../assets/js/guide.js"></script>
+  <script src="../assets/js/guide.js?v=4"></script>
+  <script src="../js/admission-calendar.js?v=4"></script>
+  <script src="../js/college-finder.js?v=4"></script>
 </body>
 </html>

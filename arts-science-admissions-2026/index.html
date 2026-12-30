@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <link rel="stylesheet" href="../assets/css/styles.css?v=4" />
 </head>
 <body>
   <header class="site-header">
@@ -44,16 +44,23 @@
 
   <section class="guide-hero">
     <div class="container">
-      <div class="hero-badges">
-        <span class="badge badge-lime">2026 Cycle · Official Prospectus Pending</span>
-        <span class="badge badge-light">TNGASA — Directorate of Collegiate Education</span>
-      </div>
-      <h1 class="hero-title">📚 Tamil Nadu Arts &amp; Science Admissions 2026 (TNGASA) Guide</h1>
-      <p class="hero-subtitle">Complete guide to Government Arts &amp; Science College admissions in Tamil Nadu through TNGASA (tngasa.in) covering B.A., B.Sc., B.Com., BBA, BCA and allied undergraduate programmes.</p>
-      <div class="hero-actions">
-        <a class="btn btn-lime" href="https://www.tngasa.in/" target="_blank" rel="noopener noreferrer">Official Application Portal →</a>
-        <a class="btn btn-outline-white" href="#courses">Explore Courses</a>
-        <a class="btn btn-outline-white" href="#faq">20+ FAQs (EN / தமிழ்)</a>
+      <div class="hero-split">
+        <div class="hero-main-col">
+          <div class="hero-badges">
+            <span class="badge badge-lime">2026–27 Archive · 2027–28 Upcoming</span>
+            <span class="badge badge-light">TNGASA — Directorate of Collegiate Education</span>
+          </div>
+          <h1 class="hero-title">📚 Tamil Nadu Arts &amp; Science Admissions 2026 (TNGASA) Guide</h1>
+          <p class="hero-subtitle">Complete guide to Government Arts &amp; Science College admissions in Tamil Nadu through TNGASA (tngasa.in) covering B.A., B.Sc., B.Com., BBA, BCA and allied undergraduate programmes.</p>
+          <div class="hero-actions">
+            <a class="btn btn-lime" href="https://www.tngasa.in/" target="_blank" rel="noopener noreferrer">Official Application Portal →</a>
+            <a class="btn btn-outline-white" href="#courses">Explore Courses</a>
+            <a class="btn btn-outline-white" href="#faq">20+ FAQs (EN / தமிழ்)</a>
+          </div>
+        </div>
+        <div class="hero-cal-col">
+          <div id="admission-calendar-root" data-calendar-src="../data/admission-calendars/arts-science.json"></div>
+        </div>
       </div>
       <div class="hero-meta-grid">
         
@@ -354,16 +361,11 @@
     <section id="colleges" class="guide-section" style="background: #FFFFFF; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
       <div class="container">
         <div class="section-header">
-          <span class="section-kicker">Section G · Colleges & Institutions</span>
-          <h2 class="section-title">Major Participating Institutions</h2>
+          <span class="section-kicker">Section G · College Finder &amp; Cutoff Explorer</span>
+          <h2 class="section-title">Search Participating Institutions</h2>
           <p class="section-desc">Well-known Government Arts &amp; Science colleges participating in TNGASA.</p>
         </div>
-        <div class="table-wrap">
-          <table>
-            <thead><tr><th>College Name</th><th>Type</th><th>Location</th><th>Website</th></tr></thead>
-            <tbody><tr><td>Presidency College</td><td>Government (Autonomous)</td><td>Chennai</td><td><a href="https://www.presidencycollegechennai.ac.in/" target="_blank" rel="noopener noreferrer">presidencycollegechennai.ac.in</a></td></tr><tr><td>Queen Mary&#x27;s College</td><td>Government (Women)</td><td>Chennai</td><td><a href="https://www.tngasa.in/" target="_blank" rel="noopener noreferrer">tngasa.in</a></td></tr><tr><td>Government Arts College</td><td>Government (Autonomous)</td><td>Coimbatore</td><td><a href="https://www.tngasa.in/" target="_blank" rel="noopener noreferrer">tngasa.in</a></td></tr><tr><td>Bharathi Women&#x27;s College</td><td>Government (Women)</td><td>Chennai</td><td><a href="https://www.tngasa.in/" target="_blank" rel="noopener noreferrer">tngasa.in</a></td></tr><tr><td>Government Arts &amp; Science Colleges</td><td>Government</td><td>Across All Districts</td><td><a href="https://www.tngasa.in/" target="_blank" rel="noopener noreferrer">tngasa.in</a></td></tr></tbody>
-          </table>
-        </div>
+        <div id="college-finder-root" data-colleges-src="../data/colleges/arts-science.json"></div>
       </div>
     </section>
 
@@ -764,6 +766,8 @@
       </div>
     </div>
   </footer>
-  <script src="../assets/js/guide.js"></script>
+  <script src="../assets/js/guide.js?v=4"></script>
+  <script src="../js/admission-calendar.js?v=4"></script>
+  <script src="../js/college-finder.js?v=4"></script>
 </body>
 </html>

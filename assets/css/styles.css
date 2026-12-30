@@ -909,3 +909,683 @@ tbody tr:nth-child(even) {
     padding: 36px 0 32px;
   }
 }
+
+/* Two-Column Hero with Admission Important Dates Calendar */
+.hero-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(300px, 390px);
+  gap: 28px;
+  align-items: center;
+}
+
+.hero-main-col {
+  min-width: 0;
+}
+
+.hero-cal-col {
+  min-width: 0;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.adm-cal-card {
+  width: 100%;
+  max-width: 390px;
+  background: #FFFFFF;
+  color: var(--text-dark);
+  border-radius: 16px;
+  padding: 14px 16px;
+  box-shadow: 0 14px 34px rgba(0, 42, 31, 0.25);
+  border: 1px solid rgba(221, 245, 45, 0.35);
+  box-sizing: border-box;
+}
+
+.adm-cal-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.adm-cal-title {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: var(--brand-deep);
+}
+
+.adm-cal-sub {
+  margin: 1px 0 0;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  line-height: 1.3;
+}
+
+.adm-cal-select {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--brand-deep);
+  background: var(--bg-soft);
+  border: 1px solid var(--border-strong);
+  border-radius: 7px;
+  padding: 4px 6px;
+  cursor: pointer;
+}
+
+.adm-cal-select-full {
+  width: 100%;
+}
+
+.adm-cal-filter-row {
+  margin-bottom: 7px;
+}
+
+.adm-cal-countdown {
+  border-radius: 10px;
+  padding: 8px 10px;
+  margin-bottom: 8px;
+  background: linear-gradient(135deg, #006B50, #008565);
+  color: #FFFFFF;
+}
+
+.adm-cal-countdown.is-awaited {
+  background: var(--bg-soft);
+  border: 1px solid var(--border-strong);
+  color: var(--text-dark);
+}
+
+.adm-cal-cd-label {
+  font-size: 0.66rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  opacity: 0.85;
+}
+
+.adm-cal-cd-value {
+  font-size: 0.86rem;
+  font-weight: 800;
+  line-height: 1.25;
+  margin: 1px 0;
+}
+
+.adm-cal-countdown.is-live .adm-cal-cd-value {
+  color: var(--brand-lime);
+  font-size: 1.25rem;
+}
+
+.adm-cal-cd-sub {
+  font-size: 0.69rem;
+  opacity: 0.82;
+}
+
+.adm-cal-nav {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 5px;
+}
+
+.cal-month-label {
+  flex: 1;
+  text-align: center;
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--text-dark);
+}
+
+.cal-nav-btn,
+.cal-today-btn {
+  font-family: var(--font-sans);
+  border: 1px solid var(--border);
+  background: var(--bg-soft);
+  color: var(--brand-deep);
+  border-radius: 7px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.cal-nav-btn {
+  width: 24px;
+  height: 24px;
+  font-size: 0.92rem;
+  line-height: 1;
+}
+
+.cal-today-btn {
+  padding: 3px 7px;
+  font-size: 0.68rem;
+}
+
+.cal-nav-btn:hover,
+.cal-today-btn:hover {
+  background: var(--bg-tint);
+}
+
+.cal-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  font-size: 0.64rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+
+.cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+}
+
+.cal-cell {
+  height: 28px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: relative;
+  padding: 0;
+}
+
+.cal-cell:hover:not(.cal-empty) {
+  background: var(--bg-tint);
+}
+
+.cal-cell.cal-empty {
+  cursor: default;
+}
+
+.cal-cell.cal-today {
+  border-color: var(--brand-fresh);
+  background: var(--bg-soft);
+  font-weight: 800;
+  color: var(--brand-deep);
+}
+
+.cal-cell.cal-selected {
+  background: var(--brand-deep);
+  color: #FFFFFF;
+}
+
+.cal-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  margin-top: 1px;
+  background: var(--brand-lime-dark);
+}
+
+.cal-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.cal-legend .dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 4px;
+  vertical-align: middle;
+}
+
+.ev-open, .dot.ev-open { background: #008565; color: #FFFFFF; }
+.ev-deadline, .dot.ev-deadline { background: #D97706; color: #FFFFFF; }
+.ev-rank, .dot.ev-rank { background: #006B50; color: #FFFFFF; }
+.ev-counselling, .dot.ev-counselling { background: #DDF52D; color: #12352B; }
+.ev-allotment, .dot.ev-allotment { background: #0F766E; color: #FFFFFF; }
+.ev-exam, .dot.ev-exam { background: #B91C1C; color: #FFFFFF; }
+.ev-info, .dot.ev-info { background: #66756F; color: #FFFFFF; }
+
+.cal-detail-card {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--bg-soft);
+  border-left: 3px solid var(--brand-deep);
+  font-size: 0.8rem;
+}
+
+.cal-detail-title {
+  font-weight: 800;
+  color: var(--brand-deep);
+}
+
+.cal-detail-meta {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  margin: 2px 0 4px;
+}
+
+.cal-detail-desc {
+  margin: 0 0 6px;
+  color: var(--text-dark);
+}
+
+.cal-detail-link {
+  font-weight: 700;
+  color: var(--brand-fresh);
+  font-size: 0.78rem;
+}
+
+.cal-upcoming {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+
+.cal-upcoming-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: var(--brand-deep);
+  margin-bottom: 6px;
+}
+
+.cal-upcoming-head a {
+  color: var(--brand-fresh);
+  font-weight: 700;
+}
+
+.cal-upcoming-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+
+.cal-upcoming-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 9px;
+  border-radius: 9px;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  font-size: 0.76rem;
+}
+
+.cal-upcoming-item strong {
+  display: block;
+  color: var(--text-dark);
+  margin-top: 2px;
+}
+
+.cal-upcoming-meta {
+  color: var(--text-muted);
+  font-size: 0.71rem;
+}
+
+.cal-upcoming-item a {
+  font-weight: 800;
+  font-size: 0.9rem;
+  color: var(--brand-deep);
+  flex-shrink: 0;
+}
+
+.cal-pill {
+  display: inline-block;
+  font-size: 0.64rem;
+  font-weight: 800;
+  padding: 2px 6px;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.cal-upcoming-empty {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  padding: 6px 0;
+}
+
+@media (max-width: 960px) {
+  .hero-split {
+    grid-template-columns: 1fr;
+  }
+  .hero-cal-col {
+    justify-content: stretch;
+  }
+  .adm-cal-card {
+    max-width: 100%;
+  }
+}
+
+.cal-more-events {
+  margin-top: 6px;
+}
+
+.cal-more-events summary {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--brand-deep);
+  cursor: pointer;
+  text-align: center;
+  padding: 5px 8px;
+  border-radius: 7px;
+  background: var(--bg-tint);
+  list-style: none;
+}
+
+.cal-more-events summary::-webkit-details-marker {
+  display: none;
+}
+
+.cal-more-events summary:hover {
+  background: #DCEBE2;
+}
+
+/* Unified College Finder & Cutoff Explorer */
+.cf-wrap {
+  display: grid;
+  gap: 14px;
+}
+
+.cf-stats-bar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+}
+
+.cf-stat {
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 14px;
+  text-align: center;
+}
+
+.cf-stat strong {
+  display: block;
+  font-size: 1.15rem;
+  color: var(--brand-deep);
+}
+
+.cf-stat span {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.cf-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+}
+
+.cf-input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border-strong);
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  background: #FFFFFF;
+  color: var(--text-dark);
+}
+
+.cf-input:focus {
+  outline: none;
+  border-color: var(--brand-fresh);
+  box-shadow: 0 0 0 3px rgba(0, 133, 101, 0.14);
+}
+
+.cf-input-sm {
+  width: auto;
+  padding: 6px 10px;
+  font-size: 0.82rem;
+}
+
+.cf-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.cf-count {
+  font-size: 0.9rem;
+  color: var(--text-dark);
+}
+
+.cf-toolbar-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.cf-view-btn {
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border-strong);
+  background: #FFFFFF;
+  color: var(--brand-deep);
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cf-view-btn.active {
+  background: var(--brand-deep);
+  color: #FFFFFF;
+  border-color: var(--brand-deep);
+}
+
+.cf-warning {
+  font-size: 0.82rem;
+  color: var(--warn-text);
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-border);
+  border-radius: 8px;
+  padding: 9px 12px;
+}
+
+.cf-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.cf-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: var(--shadow-sm);
+}
+
+.cf-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.cf-code {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--brand-deep);
+  background: var(--bg-tint);
+  padding: 3px 8px;
+  border-radius: 6px;
+  letter-spacing: 0.03em;
+}
+
+.cf-badge {
+  font-size: 0.68rem;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+
+.cf-badge-verified { background: #E3F5EE; color: #006B50; }
+.cf-badge-hist { background: #EEF2F6; color: #334155; }
+.cf-badge-warn { background: #FFF8E6; color: #7A5400; }
+
+.cf-card-title {
+  margin: 0;
+  font-size: 1.04rem;
+  color: var(--text-dark);
+}
+
+.cf-card-meta {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+.cf-courses {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cf-chip {
+  font-size: 0.74rem;
+  font-weight: 600;
+  background: var(--bg-soft);
+  color: var(--text-dark);
+  border: 1px solid var(--border);
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+
+.cf-chip-more {
+  background: var(--brand-lime);
+  color: var(--text-dark);
+  border-color: transparent;
+}
+
+.cf-cutoff-row {
+  font-size: 0.82rem;
+  padding: 8px 10px;
+  background: var(--bg-soft);
+  border-radius: 8px;
+}
+
+.cf-cutoff-na {
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.cf-bench {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.cf-bench-above { background: #DDF52D; color: #12352B; }
+.cf-bench-near { background: #FEF3C7; color: #7A5400; }
+.cf-bench-below { background: #FEE2E2; color: #991B1B; }
+
+.cf-card-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.cf-empty {
+  text-align: center;
+  padding: 28px;
+  background: var(--bg-soft);
+  border-radius: 12px;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.cf-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.cf-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  background: rgba(15, 43, 35, 0.62);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+}
+
+.cf-modal {
+  background: #FFFFFF;
+  border-radius: 18px;
+  max-width: 600px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.3);
+}
+
+.cf-modal-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 20px 22px 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.cf-close-btn {
+  border: 1px solid var(--border);
+  background: var(--bg-soft);
+  color: var(--text-dark);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.cf-modal-body {
+  padding: 18px 22px 22px;
+  font-size: 0.92rem;
+}
+
+.cf-modal-body p {
+  margin: 0 0 8px;
+}
+
+.cf-modal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
