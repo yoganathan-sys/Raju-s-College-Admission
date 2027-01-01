@@ -1,108 +1,289 @@
 {
   "domain": "veterinary",
   "label": "Veterinary Admissions (TANUVAS)",
-  "authority": "TANUVAS — Chennai",
-  "officialUrl": "https://adm.tanuvas.ac.in/",
-  "metricLabel": "TANUVAS Cutoff (out of 200)",
-  "metricMax": 200,
-  "dataCoverageNote": "Verified constituent TANUVAS campuses mapped to their actual offered degree programmes.",
-  "lastUpdated": "2026-12-30",
+  "authority": "Tamil Nadu Veterinary and Animal Sciences University (TANUVAS)",
+  "officialUrl": "https://adm.tanuvas.ac.in/ug",
+  "metricLabel": "TANUVAS approved intake by programme/campus (2026-27)",
+  "metricMax": null,
+  "academicYear": "2026-27",
+  "lastUpdated": "2027-01-01",
+  "dataCoverageNote": "10 distinct campuses/institutions appearing in the 2026-27 TANUVAS admission notification: seven BVSc & AH campuses, two constituent technology colleges, and one affiliated AIIRLIVAS institute. Course-wise seats are transcribed from the notification and remain subject to approval.",
   "colleges": [
     {
       "id": "tanuvas-mvc",
-      "collegeCode": "TANUVAS-MVC",
-      "collegeName": "Madras Veterinary College (MVC)",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Madras Veterinary College",
       "collegeType": "Constituent",
       "district": "Chennai",
-      "city": "Vepery, Chennai",
-      "university": "TANUVAS",
-      "courses": ["B.V.Sc. & A.H."],
+      "city": "Chennai",
+      "university": "Tamil Nadu Veterinary and Animal Sciences University (TANUVAS)",
+      "courses": [
+        "B.V.Sc. & A.H."
+      ],
       "intake": null,
-      "accreditation": "VCI Recognised",
-      "officialWebsite": "https://www.tanuvas.ac.in/",
-      "sourceUrl": "https://adm.tanuvas.ac.in/",
+      "accreditation": null,
+      "officialWebsite": null,
+      "sourceUrl": "https://adm.tanuvas.ac.in/menudoc/New%20Doc/1.%20Press%20Notification%20in%20English%20-%202026-27.pdf",
+      "sourceTitle": "TANUVAS UG Admission Notification 2026-27",
+      "academicYear": "2026-27",
+      "sourcePage": "Degree programmes, seats and campus table",
       "status": "officially_verified",
-      "cutoffs": []
+      "cutoffs": [],
+      "courseSeatMatrix": {
+        "B.V.Sc. & A.H.": 120
+      },
+      "seatAcademicYear": "2026-27",
+      "admissionAuthority": "TANUVAS"
     },
     {
-      "id": "tanuvas-nmk",
-      "collegeCode": "TANUVAS-NMK",
-      "collegeName": "Veterinary College and Research Institute (VCRI), Namakkal",
+      "id": "tanuvas-vcri-namakkal",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Veterinary College and Research Institute, Namakkal",
       "collegeType": "Constituent",
       "district": "Namakkal",
       "city": "Namakkal",
-      "university": "TANUVAS",
-      "courses": ["B.V.Sc. & A.H."],
+      "university": "Tamil Nadu Veterinary and Animal Sciences University (TANUVAS)",
+      "courses": [
+        "B.V.Sc. & A.H."
+      ],
       "intake": null,
-      "accreditation": "VCI Recognised",
-      "officialWebsite": "https://www.tanuvas.ac.in/",
-      "sourceUrl": "https://adm.tanuvas.ac.in/",
+      "accreditation": null,
+      "officialWebsite": null,
+      "sourceUrl": "https://adm.tanuvas.ac.in/menudoc/New%20Doc/1.%20Press%20Notification%20in%20English%20-%202026-27.pdf",
+      "sourceTitle": "TANUVAS UG Admission Notification 2026-27",
+      "academicYear": "2026-27",
+      "sourcePage": "Degree programmes, seats and campus table",
       "status": "officially_verified",
-      "cutoffs": []
+      "cutoffs": [],
+      "courseSeatMatrix": {
+        "B.V.Sc. & A.H.": 100
+      },
+      "seatAcademicYear": "2026-27",
+      "admissionAuthority": "TANUVAS"
     },
     {
-      "id": "tanuvas-tvl",
-      "collegeCode": "TANUVAS-TVL",
-      "collegeName": "VCRI Tirunelveli",
+      "id": "tanuvas-vcri-tirunelveli",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Veterinary College and Research Institute, Tirunelveli",
       "collegeType": "Constituent",
       "district": "Tirunelveli",
       "city": "Tirunelveli",
-      "university": "TANUVAS",
-      "courses": ["B.V.Sc. & A.H."],
+      "university": "Tamil Nadu Veterinary and Animal Sciences University (TANUVAS)",
+      "courses": [
+        "B.V.Sc. & A.H."
+      ],
       "intake": null,
-      "accreditation": "VCI Recognised",
-      "officialWebsite": "https://www.tanuvas.ac.in/",
-      "sourceUrl": "https://adm.tanuvas.ac.in/",
+      "accreditation": null,
+      "officialWebsite": null,
+      "sourceUrl": "https://adm.tanuvas.ac.in/menudoc/New%20Doc/1.%20Press%20Notification%20in%20English%20-%202026-27.pdf",
+      "sourceTitle": "TANUVAS UG Admission Notification 2026-27",
+      "academicYear": "2026-27",
+      "sourcePage": "Degree programmes, seats and campus table",
       "status": "officially_verified",
-      "cutoffs": []
+      "cutoffs": [],
+      "courseSeatMatrix": {
+        "B.V.Sc. & A.H.": 100
+      },
+      "seatAcademicYear": "2026-27",
+      "admissionAuthority": "TANUVAS"
     },
     {
-      "id": "tanuvas-ond",
-      "collegeCode": "TANUVAS-OND",
-      "collegeName": "VCRI Orathanadu",
+      "id": "tanuvas-vcri-orathanadu",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Veterinary College and Research Institute, Orathanadu",
       "collegeType": "Constituent",
       "district": "Thanjavur",
       "city": "Orathanadu",
-      "university": "TANUVAS",
-      "courses": ["B.V.Sc. & A.H."],
+      "university": "Tamil Nadu Veterinary and Animal Sciences University (TANUVAS)",
+      "courses": [
+        "B.V.Sc. & A.H."
+      ],
       "intake": null,
-      "accreditation": "VCI Recognised",
-      "officialWebsite": "https://www.tanuvas.ac.in/",
-      "sourceUrl": "https://adm.tanuvas.ac.in/",
+      "accreditation": null,
+      "officialWebsite": null,
+      "sourceUrl": "https://adm.tanuvas.ac.in/menudoc/New%20Doc/1.%20Press%20Notification%20in%20English%20-%202026-27.pdf",
+      "sourceTitle": "TANUVAS UG Admission Notification 2026-27",
+      "academicYear": "2026-27",
+      "sourcePage": "Degree programmes, seats and campus table",
       "status": "officially_verified",
-      "cutoffs": []
+      "cutoffs": [],
+      "courseSeatMatrix": {
+        "B.V.Sc. & A.H.": 100
+      },
+      "seatAcademicYear": "2026-27",
+      "admissionAuthority": "TANUVAS"
     },
     {
-      "id": "tanuvas-cfdt",
-      "collegeCode": "TANUVAS-CFDT",
-      "collegeName": "College of Food and Dairy Technology (CFDT)",
+      "id": "tanuvas-vcri-thalaivasal",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Veterinary College and Research Institute, Thalaivasal Koot Road",
       "collegeType": "Constituent",
-      "district": "Tiruvallur",
-      "city": "Koduvalli, Chennai",
-      "university": "TANUVAS",
-      "courses": ["B.Tech. Food Technology", "B.Tech. Dairy Technology"],
+      "district": "Salem",
+      "city": "Thalaivasal Koot Road",
+      "university": "Tamil Nadu Veterinary and Animal Sciences University (TANUVAS)",
+      "courses": [
+        "B.V.Sc. & A.H."
+      ],
       "intake": null,
-      "accreditation": "TANUVAS Constituent Campus",
-      "officialWebsite": "https://www.tanuvas.ac.in/",
-      "sourceUrl": "https://adm.tanuvas.ac.in/",
+      "accreditation": null,
+      "officialWebsite": null,
+      "sourceUrl": "https://adm.tanuvas.ac.in/menudoc/New%20Doc/1.%20Press%20Notification%20in%20English%20-%202026-27.pdf",
+      "sourceTitle": "TANUVAS UG Admission Notification 2026-27",
+      "academicYear": "2026-27",
+      "sourcePage": "Degree programmes, seats and campus table",
       "status": "officially_verified",
-      "cutoffs": []
+      "cutoffs": [],
+      "courseSeatMatrix": {
+        "B.V.Sc. & A.H.": 80
+      },
+      "seatAcademicYear": "2026-27",
+      "admissionAuthority": "TANUVAS"
     },
     {
-      "id": "tanuvas-cppm",
-      "collegeCode": "TANUVAS-CPPM",
-      "collegeName": "College of Poultry Production and Management (CPPM)",
+      "id": "tanuvas-vcri-veerapandi",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Veterinary College and Research Institute, Veerapandi",
+      "collegeType": "Constituent",
+      "district": "Theni",
+      "city": "Veerapandi",
+      "university": "Tamil Nadu Veterinary and Animal Sciences University (TANUVAS)",
+      "courses": [
+        "B.V.Sc. & A.H."
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": null,
+      "sourceUrl": "https://adm.tanuvas.ac.in/menudoc/New%20Doc/1.%20Press%20Notification%20in%20English%20-%202026-27.pdf",
+      "sourceTitle": "TANUVAS UG Admission Notification 2026-27",
+      "academicYear": "2026-27",
+      "sourcePage": "Degree programmes, seats and campus table",
+      "status": "officially_verified",
+      "cutoffs": [],
+      "courseSeatMatrix": {
+        "B.V.Sc. & A.H.": 80
+      },
+      "seatAcademicYear": "2026-27",
+      "admissionAuthority": "TANUVAS"
+    },
+    {
+      "id": "tanuvas-vcri-udumalpet",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Veterinary College and Research Institute, Pannaikinaru, Udumalpet",
+      "collegeType": "Constituent",
+      "district": "Tiruppur",
+      "city": "Pannaikinaru, Udumalpet",
+      "university": "Tamil Nadu Veterinary and Animal Sciences University (TANUVAS)",
+      "courses": [
+        "B.V.Sc. & A.H."
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": null,
+      "sourceUrl": "https://adm.tanuvas.ac.in/menudoc/New%20Doc/1.%20Press%20Notification%20in%20English%20-%202026-27.pdf",
+      "sourceTitle": "TANUVAS UG Admission Notification 2026-27",
+      "academicYear": "2026-27",
+      "sourcePage": "Degree programmes, seats and campus table",
+      "status": "officially_verified",
+      "cutoffs": [],
+      "courseSeatMatrix": {
+        "B.V.Sc. & A.H.": 80
+      },
+      "seatAcademicYear": "2026-27",
+      "admissionAuthority": "TANUVAS"
+    },
+    {
+      "id": "tanuvas-cfdt-koduveli",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "College of Food and Dairy Technology, Koduveli",
+      "collegeType": "Constituent",
+      "district": "Chennai",
+      "city": "Koduveli",
+      "university": "Tamil Nadu Veterinary and Animal Sciences University (TANUVAS)",
+      "courses": [
+        "B.Tech. (Food Technology)",
+        "B.Tech. (Dairy Technology)"
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": null,
+      "sourceUrl": "https://adm.tanuvas.ac.in/menudoc/New%20Doc/1.%20Press%20Notification%20in%20English%20-%202026-27.pdf",
+      "sourceTitle": "TANUVAS UG Admission Notification 2026-27",
+      "academicYear": "2026-27",
+      "sourcePage": "Degree programmes, seats and campus table",
+      "status": "officially_verified",
+      "cutoffs": [],
+      "courseSeatMatrix": {
+        "B.Tech. (Food Technology)": 60,
+        "B.Tech. (Dairy Technology)": 40
+      },
+      "seatAcademicYear": "2026-27",
+      "admissionAuthority": "TANUVAS"
+    },
+    {
+      "id": "tanuvas-cppm-mathigiri",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "College of Poultry Production and Management, Mathigiri, Hosur",
       "collegeType": "Constituent",
       "district": "Krishnagiri",
-      "city": "Hosur",
-      "university": "TANUVAS",
-      "courses": ["B.Tech. Poultry Technology"],
+      "city": "Mathigiri, Hosur",
+      "university": "Tamil Nadu Veterinary and Animal Sciences University (TANUVAS)",
+      "courses": [
+        "B.Tech. (Food Technology)",
+        "B.Tech. (Poultry Technology)"
+      ],
       "intake": null,
-      "accreditation": "TANUVAS Constituent Campus",
-      "officialWebsite": "https://www.tanuvas.ac.in/",
-      "sourceUrl": "https://adm.tanuvas.ac.in/",
+      "accreditation": null,
+      "officialWebsite": null,
+      "sourceUrl": "https://adm.tanuvas.ac.in/menudoc/New%20Doc/1.%20Press%20Notification%20in%20English%20-%202026-27.pdf",
+      "sourceTitle": "TANUVAS UG Admission Notification 2026-27",
+      "academicYear": "2026-27",
+      "sourcePage": "Degree programmes, seats and campus table",
       "status": "officially_verified",
-      "cutoffs": []
+      "cutoffs": [],
+      "courseSeatMatrix": {
+        "B.Tech. (Food Technology)": 40,
+        "B.Tech. (Poultry Technology)": 40
+      },
+      "seatAcademicYear": "2026-27",
+      "admissionAuthority": "TANUVAS"
+    },
+    {
+      "id": "tanuvas-aiirlivas-thalaivasal",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Advanced Institute for Integrated Research on Livestock and Animal Sciences (AIIRLIVAS), V. Koot Road, Thalivasal",
+      "collegeType": "Affiliated Institute",
+      "district": "Salem",
+      "city": "V. Koot Road, Thalivasal",
+      "university": "Tamil Nadu Veterinary and Animal Sciences University (TANUVAS)",
+      "courses": [
+        "B.Tech. (Food Technology)",
+        "B.Tech. (Dairy Technology)"
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": null,
+      "sourceUrl": "https://adm.tanuvas.ac.in/menudoc/New%20Doc/1.%20Press%20Notification%20in%20English%20-%202026-27.pdf",
+      "sourceTitle": "TANUVAS UG Admission Notification 2026-27",
+      "academicYear": "2026-27",
+      "sourcePage": "Degree programmes, seats and campus table",
+      "status": "officially_verified",
+      "cutoffs": [],
+      "courseSeatMatrix": {
+        "B.Tech. (Food Technology)": 40,
+        "B.Tech. (Dairy Technology)": 40
+      },
+      "seatAcademicYear": "2026-27",
+      "admissionAuthority": "TANUVAS"
     }
   ]
 }
