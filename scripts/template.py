@@ -184,7 +184,7 @@ def render_page(data: dict) -> str:
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../assets/css/styles.css?v=4" />
+  <link rel="stylesheet" href="../assets/css/styles.css?v=7" />
 </head>
 <body>
   <header class="site-header">
@@ -444,9 +444,9 @@ def render_page(data: dict) -> str:
       </div>
     </div>
   </footer>
-  <script src="../assets/js/guide.js?v=4"></script>
-  <script src="../js/admission-calendar.js?v=4"></script>
-  <script src="../js/college-finder.js?v=4"></script>
+  <script src="../assets/js/guide.js?v=7"></script>
+  <script src="../js/admission-calendar.js?v=7"></script>
+  <script src="../js/college-finder.js?v=7"></script>
 </body>
 </html>
 """

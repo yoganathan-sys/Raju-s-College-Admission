@@ -96,6 +96,17 @@ def build_hub() -> Path:
     </div>
   </main>
 
+  <section class="guide-section" style="background:#FFFFFF; border-top:1px solid var(--border);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">All-Department Search</span>
+        <h2 class="section-title">Search Colleges Across All 7 Departments</h2>
+        <p class="section-desc">Filter verified Tamil Nadu institutions by department, district (all 38), college code, name, or course.</p>
+      </div>
+      <div id="global-college-search-root"></div>
+    </div>
+  </section>
+
   <footer class="site-footer">
     <div class="container">
       <div class="footer-bottom" style="border-top:none; padding-top:0;">
@@ -104,7 +115,8 @@ def build_hub() -> Path:
       </div>
     </div>
   </footer>
-  <script src="assets/js/guide.js"></script>
+  <script src="assets/js/guide.js?v=7"></script>
+  <script src="js/global-college-search.js?v=2"></script>
 </body>
 </html>
 """

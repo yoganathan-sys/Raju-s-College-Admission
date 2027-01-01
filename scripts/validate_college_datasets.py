@@ -1,4 +1,4 @@
-"""Validate all seven Study2Success college JSON datasets."""
+"""Comprehensive validator for all seven Study2Success college JSON datasets."""
 import json
 from pathlib import Path
 
@@ -8,17 +8,19 @@ COL_DIR = ROOT / "data" / "colleges"
 
 dist_data = json.loads(DIST_FILE.read_text(encoding="utf-8"))
 valid_districts = {d["name"] for d in dist_data["districts"]}
-print(f"Canonical TN districts loaded: {len(valid_districts)}")
-print("-" * 78)
-print(f"{'Department':<16} {'Colleges':>8} {'Verified Codes':>15} {'Districts':>10} {'Dup IDs':>8} {'Missing Courses':>16}")
-print("-" * 78)
+print(f"Canonical TN districts: {len(valid_districts)}")
+print("-" * 92)
+print(f"{'Department':<14} {'Total':>6} {'Unique':>7} {'Codes':>6} {'Dist':>5} {'BadDist':>8} {'NoCourse':>9} {'Cutoffs':>8}")
+print("-" * 92)
 
 for f in sorted(COL_DIR.glob("*.json")):
     d = json.loads(f.read_text(encoding="utf-8"))
     cols = d.get("colleges", [])
     ids = [c.get("id") for c in cols]
-    dup_ids = len(ids) - len(set(ids))
-    verified_codes = sum(1 for c in cols if c.get("officialCounsellingCode") and isinstance(c.get("officialCounsellingCode"), str))
-    dists = {c.get("district") for c in cols if c.get("district") in valid_districts}
-    missing_courses = sum(1 for c in cols if not c.get("courses"))
-    print(f"{f.stem:<16} {len(cols):>8} {verified_codes:>15} {len(dists):>10} {dup_ids:>8} {missing_courses:>16}")
+    unique_ids = len(set(ids))
+    codes = [c.get("officialCounsellingCode") for c in cols if c.get("officialCounsellingCode")]
+    valid_dists = {c.get("district") for c in cols if c.get("district") in valid_districts}
+    bad_dist = sum(1 for c in cols if c.get("district") not in valid_districts)
+    no_course = sum(1 for c in cols if not c.get("courses"))
+    cutoffs = sum(len(c.get("cutoffs") or []) for c in cols)
+    print(f"{f.stem:<14} {len(cols):>6} {unique_ids:>7} {len(codes):>6} {len(valid_dists):>5} {bad_dist:>8} {no_course:>9} {cutoffs:>8}")
