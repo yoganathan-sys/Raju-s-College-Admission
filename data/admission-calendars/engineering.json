@@ -1,0 +1,24 @@
+{
+  "domain": "engineering",
+  "title": "Admission Important Dates",
+  "subtitle": "Track official TNEA B.E. / B.Tech. counselling schedules.",
+  "authority": "DoTE — Tamil Nadu (TNEA)",
+  "officialUrl": "https://www.tneaonline.org/",
+  "activeCycle": "2027-2028",
+  "cycles": [
+    { "id": "2027-2028", "label": "2027–28 (Upcoming)", "status": "awaiting_official_notification" },
+    { "id": "2026-2027", "label": "2026–27 (Archive)", "status": "completed" }
+  ],
+  "groups": [
+    { "id": "all", "label": "All Stages" },
+    { "id": "registration", "label": "Registration & Rank List" },
+    { "id": "counselling", "label": "Counselling & Allotment" }
+  ],
+  "events": [
+    {"id":"tnea-2027-notif","academicYear":"2027-2028","group":"registration","title":"TNEA Notification & Registration","category":"application_opening","startDate":null,"endDate":null,"status":"awaiting_official_notification","authority":"DoTE — TNEA","officialUrl":"https://www.tneaonline.org/","description":"Official TNEA 2027–28 online registration and document upload schedule.","sourceTitle":null,"sourcePublishedDate":null,"lastVerifiedAt":"2027-01-01"},
+    {"id":"tnea-2027-close","academicYear":"2027-2028","group":"registration","title":"Application & Upload Deadline","category":"application_deadline","startDate":null,"endDate":null,"status":"awaiting_official_notification","authority":"DoTE — TNEA","officialUrl":"https://www.tneaonline.org/","description":"Last date to submit TNEA application and upload certificates.","sourceTitle":null,"sourcePublishedDate":null,"lastVerifiedAt":"2027-01-01"},
+    {"id":"tnea-2027-rank","academicYear":"2027-2028","group":"registration","title":"Random Number & Rank List","category":"rank_list","startDate":null,"endDate":null,"status":"awaiting_official_notification","authority":"DoTE — TNEA","officialUrl":"https://www.tneaonline.org/","description":"Certificate verification, random number assignment, and rank list release.","sourceTitle":null,"sourcePublishedDate":null,"lastVerifiedAt":"2027-01-01"},
+    {"id":"tnea-2027-counselling","academicYear":"2027-2028","group":"counselling","title":"General & Special Counselling","category":"counselling","startDate":null,"endDate":null,"status":"awaiting_official_notification","authority":"DoTE — TNEA","officialUrl":"https://www.tneaonline.org/","description":"Special reservation rounds, general rounds 1–3, and supplementary counselling.","sourceTitle":null,"sourcePublishedDate":null,"lastVerifiedAt":"2027-01-01"}
+  ],
+  "archiveNote": "The 2026–27 TNEA admission cycle has concluded. Official TNEA 2027–28 Admission Dates Not Announced Yet."
+}

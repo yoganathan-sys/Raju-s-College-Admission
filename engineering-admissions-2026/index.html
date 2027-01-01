@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tamil Nadu Engineering Admissions Platform (TNEA) | Study2Success</title>
+  <meta name="description" content="Complete TNEA Engineering Admissions platform — global & TNEA department directory, 4-way course comparison, 200-mark cutoff calculator, college finder, and admission calendar." />
+  <link rel="canonical" href="https://study2success.com/college-admission/engineering-admissions-2026/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css?v=5" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="https://study2success.com/">
+        <span class="brand-mark">S2</span>
+        <span class="brand-text">Study<span>2Success</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰ Menu</button>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="https://study2success.com/">Home</a>
+        <a href="../index.html">Admissions Hub</a>
+        <a href="../engineering-admissions-2026/index.html" class="active">Engineering</a>
+        <a href="../medical-admissions-doctor-2026/index.html">Medical</a>
+        <a href="../paramedical-admission-2026/index.html">Paramedical</a>
+        <a href="../agriculture-admissions-2026/index.html">Agriculture</a>
+        <a href="../veterinary-admission-2026/index.html">Veterinary</a>
+        <a href="../law-admissions-2026/index.html">Law</a>
+        <a href="../arts-science-admissions-2026/index.html">Arts &amp; Science</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <ol class="breadcrumb-list">
+        <li><a href="https://study2success.com/">Home</a></li>
+        <li><a href="../index.html">College Admissions</a></li>
+        <li>Engineering Admissions</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="guide-hero">
+    <div class="container">
+      <div class="hero-split">
+        <div class="hero-main-col">
+          <div class="hero-badges">
+            <span class="badge badge-lime">2026–27 Archive · 2027–28 Upcoming</span>
+            <span class="badge badge-light">DoTE — Tamil Nadu (TNEA)</span>
+          </div>
+          <h1 class="hero-title">⚙️ Tamil Nadu Engineering Admissions Platform</h1>
+          <p class="hero-subtitle">Explore global and TNEA-offered engineering departments, compare up to 4 courses side by side, calculate your 200-mark TNEA cutoff, and search participating colleges across Tamil Nadu.</p>
+          <div class="hero-actions">
+            <a class="btn btn-lime" href="https://www.tneaonline.org/" target="_blank" rel="noopener noreferrer">Official TNEA Portal →</a>
+            <a class="btn btn-outline-white" href="#departments">Department Directory</a>
+            <a class="btn btn-outline-white" href="#cutoff">Cutoff Calculator</a>
+          </div>
+        </div>
+        <div class="hero-cal-col">
+          <div id="admission-calendar-root" data-calendar-src="../data/admission-calendars/engineering.json"></div>
+        </div>
+      </div>
+      <div class="hero-meta-grid">
+        <div class="hero-meta-card"><div class="hero-meta-label">Conducting Authority</div><div class="hero-meta-value">DoTE — Tamil Nadu (TNEA)</div></div>
+        <div class="hero-meta-card"><div class="hero-meta-label">Official Portal</div><div class="hero-meta-value">tneaonline.org</div></div>
+        <div class="hero-meta-card"><div class="hero-meta-label">Selection Basis</div><div class="hero-meta-value">Class 12 MPC Cutoff (200)</div></div>
+        <div class="hero-meta-card"><div class="hero-meta-label">Application Dates</div><div class="hero-meta-value">Awaiting official notification</div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="quick-nav-wrap">
+    <div class="container">
+      <nav class="quick-nav" aria-label="Guide sections">
+        <a href="#departments">Departments</a>
+        <a href="#compare">Compare Courses</a>
+        <a href="#cutoff">Cutoff Calculator</a>
+        <a href="#colleges">College Finder</a>
+        <a href="#process">Counselling Process</a>
+        <a href="#faq">FAQs</a>
+        <a href="#resources">Official Sources</a>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+    <section id="departments" class="guide-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Global &amp; TNEA Taxonomy</span>
+          <h2 class="section-title">Engineering Department Directory</h2>
+          <p class="section-desc">Each discipline is clearly tagged as <strong>TNEA</strong> (offered in Tamil Nadu counselling) or <strong>Global</strong> (worldwide/specialised discipline). Click <em>Compare Department</em> to add up to 4 courses.</p>
+        </div>
+        <div id="dept-directory-root" data-depts-src="../data/engineering/departments.json"></div>
+      </div>
+    </section>
+
+    <section id="compare" class="guide-section" style="background:#FFFFFF; border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Side-by-Side Comparison</span>
+          <h2 class="section-title">Compare Up to 4 Engineering Departments</h2>
+          <p class="section-desc">Compare core subjects, programming intensity, mathematics requirements, career roles, and higher-study pathways without misleading salary guarantees.</p>
+        </div>
+        <div id="dept-compare-root"></div>
+      </div>
+    </section>
+
+    <section id="cutoff" class="guide-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">TNEA Merit System</span>
+          <h2 class="section-title">TNEA 200-Mark Cutoff Calculator</h2>
+          <p class="section-desc">Official standard academic formula: <strong>Mathematics (100) + Physics ÷ 2 (50) + Chemistry ÷ 2 (50) = 200 marks</strong>.</p>
+        </div>
+        <div class="calc-card">
+          <form id="tnea-calc-form">
+            <div class="calc-grid">
+              <div class="calc-field"><label for="tnea-maths">Mathematics (out of 100)</label><input id="tnea-maths" type="number" min="0" max="100" step="0.5" value="95" /></div>
+              <div class="calc-field"><label for="tnea-phy">Physics (out of 100)</label><input id="tnea-phy" type="number" min="0" max="100" step="0.5" value="90" /></div>
+              <div class="calc-field"><label for="tnea-che">Chemistry (out of 100)</label><input id="tnea-che" type="number" min="0" max="100" step="0.5" value="88" /></div>
+            </div>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <button type="submit" class="btn btn-primary">Calculate TNEA Cutoff</button>
+              <button type="reset" class="btn btn-secondary">Reset</button>
+            </div>
+          </form>
+          <div class="calc-result">
+            <div>
+              <div style="font-size:0.84rem; font-weight:700; color:var(--text-muted);">Estimated TNEA Cutoff</div>
+              <div id="tnea-cutoff-note" style="font-size:0.88rem; color:var(--text-dark);">Formula: Maths (95) + Physics/2 (45.00) + Chemistry/2 (44.00) out of 200</div>
+            </div>
+            <div class="calc-score" id="tnea-cutoff-score">184.00 / 200</div>
+          </div>
+          <div class="callout callout-warn" style="margin-top:16px; margin-bottom:0;">
+            <strong>Historical Cutoff Note:</strong> Official community-wise cutoffs (OC, BC, BCM, MBC/DNC, SC, SCA, ST) for 2021–2025 are published on <a href="https://cutoff.tneaonline.org/" target="_blank" rel="noopener noreferrer">cutoff.tneaonline.org</a>. Historical data is never fabricated; import verified official CSV/JSON datasets into <code>data/colleges/engineering.json</code> to enable predictions.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="colleges" class="guide-section" style="background:#FFFFFF; border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">College Discovery</span>
+          <h2 class="section-title">Engineering College Finder</h2>
+          <p class="section-desc">Search verified TNEA institutions by name, official TNEA numeric code, district, or branch.</p>
+        </div>
+        <div id="college-finder-root" data-colleges-src="../data/colleges/engineering.json"></div>
+      </div>
+    </section>
+
+    <section id="process" class="guide-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Step-by-Step Guide</span>
+          <h2 class="section-title">TNEA Counselling Process</h2>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card"><div class="step-num">1</div><h3>Registration</h3><p>Apply online at tneaonline.org with valid email and mobile number.</p></div>
+          <div class="step-card"><div class="step-num">2</div><h3>Certificate Upload</h3><p>Upload Class 10/12 marksheets, TC, community, and special-category proofs.</p></div>
+          <div class="step-card"><div class="step-num">3</div><h3>Random Number</h3><p>Unique random number is assigned for tie-breaking.</p></div>
+          <div class="step-card"><div class="step-num">4</div><h3>Certificate Verification</h3><p>Online verification through TNEA Facilitation Centres (TFC).</p></div>
+          <div class="step-card"><div class="step-num">5</div><h3>Rank List</h3><p>Provisional overall and community ranks published on tneaonline.org.</p></div>
+          <div class="step-card"><div class="step-num">6</div><h3>Choice Filling &amp; Allotment</h3><p>Order college + branch choices across Rounds 1–3, confirm allotment, and report.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="guide-section" style="background:#FFFFFF; border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Student Guidance</span>
+          <h2 class="section-title">Engineering &amp; TNEA FAQs (English &amp; தமிழ்)</h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item"><button class="faq-question" type="button" aria-expanded="false"><span>1. Is there an entrance exam for TNEA?</span><span class="faq-icon">+</span></button><div class="faq-answer">No. Selection is based on Class 12 Maths, Physics, and Chemistry marks out of 200.<span class="ta-note">இல்லை. 12-ஆம் வகுப்பு கணிதம், இயற்பியல், வேதியியல் மதிப்பெண்கள் (200-க்கு) அடிப்படையில் சேர்க்கை.</span></div></div>
+          <div class="faq-item"><button class="faq-question" type="button" aria-expanded="false"><span>2. How is the TNEA cutoff calculated?</span><span class="faq-icon">+</span></button><div class="faq-answer">Mathematics (100) + Physics/2 (50) + Chemistry/2 (50) = 200.<span class="ta-note">கணிதம் (100) + இயற்பியல்/2 (50) + வேதியியல்/2 (50) = 200.</span></div></div>
+          <div class="faq-item"><button class="faq-question" type="button" aria-expanded="false"><span>3. What is the difference between Global and TNEA tags?</span><span class="faq-icon">+</span></button><div class="faq-answer">TNEA-tagged departments are offered in Tamil Nadu counselling; Global tags represent worldwide or specialised disciplines.<span class="ta-note">TNEA என்பது தமிழ்நாடு கலந்தாய்வில் உள்ள பிரிவுகள்; Global என்பது உலகளாவிய/சிறப்புப் பிரிவுகள்.</span></div></div>
+          <div class="faq-item"><button class="faq-question" type="button" aria-expanded="false"><span>4. When will TNEA 2027–28 applications open?</span><span class="faq-icon">+</span></button><div class="faq-answer">Official TNEA 2027–28 Admission Dates Not Announced Yet.<span class="ta-note">அதிகாரப்பூர்வ TNEA 2027–28 அறிவிப்பு இன்னும் வெளியாகவில்லை.</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="resources" class="guide-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Official Authorities</span>
+          <h2 class="section-title">Verified Engineering Resources</h2>
+        </div>
+        <div class="grid-3">
+          <div class="resource-card"><div><h3>TNEA Official Portal</h3><p>Applications, rank lists, and counselling updates.</p></div><a class="btn btn-secondary" href="https://www.tneaonline.org/" target="_blank" rel="noopener noreferrer">Visit Official Site →</a></div>
+          <div class="resource-card"><div><h3>TNEA Cutoff Portal</h3><p>Historical community-wise closing cutoffs.</p></div><a class="btn btn-secondary" href="https://cutoff.tneaonline.org/" target="_blank" rel="noopener noreferrer">View Cutoffs →</a></div>
+          <div class="resource-card"><div><h3>Anna University</h3><p>Regulations, syllabus, and affiliated colleges.</p></div><a class="btn btn-secondary" href="https://www.annauniv.edu/" target="_blank" rel="noopener noreferrer">Visit Anna Univ →</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none; padding-top:0;">
+        <span>© 2027 Study2Success · All Rights Reserved.</span>
+        <span>Independent educational guide — verify final dates on tneaonline.org.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/js/guide.js?v=5"></script>
+  <script src="../js/admission-calendar.js?v=5"></script>
+  <script src="../js/college-finder.js?v=6"></script>
+  <script src="../js/engineering-platform.js?v=1"></script>
+</body>
+</html>
