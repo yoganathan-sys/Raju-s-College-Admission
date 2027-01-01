@@ -1,6 +1,7 @@
 /* Study2Success — Unified Reusable College Finder & Cutoff Explorer */
 (function () {
-  const PAGE_SIZE = 6;
+  const DEFAULT_PAGE_SIZE = 20;
+  const DISTRICTS_URL = '../data/districts/tamil-nadu-districts.json';
 
   function escapeHtml(str) {
     return String(str || '')
@@ -10,21 +11,52 @@
       .replace(/"/g, '&quot;');
   }
 
+  function buildDistrictNormalizer(districtsList) {
+    const map = {};
+    (districtsList || []).forEach((d) => {
+      const canonical = d.name;
+      map[canonical.toLowerCase().trim()] = canonical;
+      map[d.id.toLowerCase().trim()] = canonical;
+      (d.aliases || []).forEach((alias) => {
+        map[alias.toLowerCase().trim()] = canonical;
+      });
+    });
+    return function normalizeDistrict(raw) {
+      if (!raw) return '';
+      const key = String(raw).toLowerCase().replace(/[.,]/g, '').replace(/\s+/g, ' ').trim();
+      return map[key] || String(raw).trim();
+    };
+  }
+
   function initCollegeFinder(root) {
     const src = root.getAttribute('data-colleges-src');
     if (!src) return;
 
-    fetch(src)
-      .then((res) => {
-        if (!res.ok) throw new Error('Failed to load college dataset');
-        return res.json();
-      })
-      .then((data) => {
-        const colleges = Array.isArray(data.colleges) ? data.colleges : [];
-        const allDistricts = Array.from(new Set(colleges.map((c) => c.district).filter(Boolean))).sort();
+    Promise.all([
+      fetch(src).then((r) => {
+        if (!r.ok) throw new Error('Failed to load college dataset');
+        return r.json();
+      }),
+      fetch(DISTRICTS_URL)
+        .then((r) => (r.ok ? r.json() : { districts: [] }))
+        .catch(() => ({ districts: [] })),
+    ])
+      .then(([data, distData]) => {
+        const districts = Array.isArray(distData.districts) ? distData.districts : [];
+        const normalizeDistrict = buildDistrictNormalizer(districts);
+        const allDistricts = districts.length > 0
+          ? districts.map((d) => d.name)
+          : Array.from(new Set((data.colleges || []).map((c) => normalizeDistrict(c.district)).filter(Boolean))).sort();
+
+        const colleges = (Array.isArray(data.colleges) ? data.colleges : []).map((c) => ({
+          ...c,
+          canonicalDistrict: normalizeDistrict(c.district),
+        }));
+
         const allTypes = Array.from(new Set(colleges.map((c) => c.collegeType).filter(Boolean))).sort();
         const allCourses = Array.from(new Set(colleges.flatMap((c) => c.courses || []))).sort();
         const cutoffCount = colleges.filter((c) => Array.isArray(c.cutoffs) && c.cutoffs.length > 0).length;
+        const verifiedCodeCount = colleges.filter((c) => Boolean(c.officialCounsellingCode)).length;
 
         const state = {
           query: '',
@@ -35,36 +67,48 @@
           sort: 'name',
           view: 'cards',
           page: 1,
+          pageSize: DEFAULT_PAGE_SIZE,
           detailId: null,
         };
 
         function getFiltered() {
-          const q = state.query.trim().toLowerCase();
+          const qRaw = state.query.trim().toLowerCase();
+          const qNormalizedDistrict = qRaw ? normalizeDistrict(qRaw).toLowerCase() : '';
           let list = colleges.filter((c) => {
-            if (state.district !== 'all' && c.district !== state.district) return false;
+            if (state.district !== 'all' && c.canonicalDistrict !== state.district) return false;
             if (state.type !== 'all' && c.collegeType !== state.type) return false;
             if (state.course !== 'all' && !(c.courses || []).includes(state.course)) return false;
-            if (q) {
+            if (qRaw) {
               const hay = [
                 c.collegeName,
-                c.collegeCode,
+                c.officialCounsellingCode || '',
+                c.collegeCode || '',
+                c.canonicalDistrict,
                 c.district,
                 c.city,
                 c.university,
                 c.collegeType,
                 (c.courses || []).join(' '),
               ].join(' ').toLowerCase();
-              if (!hay.includes(q)) return false;
+              const districtMatch = c.canonicalDistrict.toLowerCase() === qNormalizedDistrict;
+              if (!hay.includes(qRaw) && !districtMatch) return false;
             }
             return true;
           });
 
           list = list.slice().sort((a, b) => {
-            if (state.sort === 'district') return (a.district || '').localeCompare(b.district || '');
+            if (state.sort === 'district') return (a.canonicalDistrict || '').localeCompare(b.canonicalDistrict || '');
             if (state.sort === 'type') return (a.collegeType || '').localeCompare(b.collegeType || '');
             return (a.collegeName || '').localeCompare(b.collegeName || '');
           });
           return list;
+        }
+
+        function formatCode(college) {
+          if (college.officialCounsellingCode) {
+            return `Code: ${escapeHtml(college.officialCounsellingCode)}`;
+          }
+          return 'Not published by authority';
         }
 
         function getStatusBadge(status) {
@@ -91,21 +135,26 @@
 
         function render() {
           const filtered = getFiltered();
-          const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+          const effectiveSize = state.pageSize === 'all' ? Math.max(1, filtered.length) : Number(state.pageSize);
+          const totalPages = Math.max(1, Math.ceil(filtered.length / effectiveSize));
           if (state.page > totalPages) state.page = totalPages;
-          const start = (state.page - 1) * PAGE_SIZE;
-          const pageItems = filtered.slice(start, start + PAGE_SIZE);
+          const start = (state.page - 1) * effectiveSize;
+          const pageItems = filtered.slice(start, start + effectiveSize);
           const detailCollege = state.detailId ? colleges.find((c) => c.id === state.detailId) : null;
 
+          const emptyMessage = state.district !== 'all'
+            ? 'No verified participating colleges are currently listed for this district and course.'
+            : 'No matching colleges found. Try clearing a filter or broadening your search term.';
+
           const resultsHtml = pageItems.length === 0
-            ? '<div class="cf-empty">No matching colleges found. Try clearing a filter or broadening your search term.</div>'
+            ? `<div class="cf-empty">${emptyMessage}</div>`
             : state.view === 'table'
               ? `<div class="table-wrap"><table>
-                  <thead><tr><th>Code</th><th>College Name</th><th>District</th><th>Type</th><th>Courses</th><th>Cutoff Status</th><th>Action</th></tr></thead>
+                  <thead><tr><th>Official Code</th><th>College Name</th><th>District</th><th>Type</th><th>Courses</th><th>Cutoff Status</th><th>Action</th></tr></thead>
                   <tbody>${pageItems.map((c) => `<tr>
-                    <td><strong>${escapeHtml(c.collegeCode)}</strong></td>
+                    <td><strong>${formatCode(c)}</strong></td>
                     <td>${escapeHtml(c.collegeName)}</td>
-                    <td>${escapeHtml(c.district)}</td>
+                    <td>${escapeHtml(c.canonicalDistrict)}</td>
                     <td>${escapeHtml(c.collegeType)}</td>
                     <td>${escapeHtml((c.courses || []).slice(0, 3).join(', '))}${(c.courses || []).length > 3 ? ` +${c.courses.length - 3}` : ''}</td>
                     <td>${getCutoffStatusHtml(c)}</td>
@@ -115,11 +164,11 @@
               : `<div class="cf-grid">${pageItems.map((c) => `
                 <article class="cf-card">
                   <div class="cf-card-top">
-                    <span class="cf-code">${escapeHtml(c.collegeCode)}</span>
+                    <span class="cf-code">${formatCode(c)}</span>
                     ${getStatusBadge(c.status)}
                   </div>
                   <h3 class="cf-card-title">${escapeHtml(c.collegeName)}</h3>
-                  <div class="cf-card-meta">${escapeHtml(c.district)} · ${escapeHtml(c.collegeType)}</div>
+                  <div class="cf-card-meta">${escapeHtml(c.canonicalDistrict)} · ${escapeHtml(c.collegeType)}</div>
                   <div class="cf-courses">${(c.courses || []).slice(0, 4).map((crs) => `<span class="cf-chip">${escapeHtml(crs)}</span>`).join('')}${(c.courses || []).length > 4 ? `<span class="cf-chip cf-chip-more">+${c.courses.length - 4} more</span>` : ''}</div>
                   <div class="cf-cutoff-row">${getCutoffStatusHtml(c)}</div>
                   <div class="cf-card-actions">
@@ -141,13 +190,14 @@
               <div class="cf-modal" role="dialog" aria-modal="true" aria-label="${escapeHtml(detailCollege.collegeName)}">
                 <div class="cf-modal-head">
                   <div>
-                    <span class="cf-code">${escapeHtml(detailCollege.collegeCode)}</span>
+                    <span class="cf-code">${formatCode(detailCollege)}</span>
                     <h3 style="margin:6px 0 2px; color:var(--brand-deep);">${escapeHtml(detailCollege.collegeName)}</h3>
-                    <div class="cf-card-meta">${escapeHtml(detailCollege.city)}, ${escapeHtml(detailCollege.district)} · ${escapeHtml(detailCollege.collegeType)}</div>
+                    <div class="cf-card-meta">${escapeHtml(detailCollege.city)}, ${escapeHtml(detailCollege.canonicalDistrict)} · ${escapeHtml(detailCollege.collegeType)}</div>
                   </div>
                   <button type="button" class="cf-close-btn" data-close-modal="1" aria-label="Close details">✕</button>
                 </div>
                 <div class="cf-modal-body">
+                  <p><strong>Official Counselling Code:</strong> ${detailCollege.officialCounsellingCode ? escapeHtml(detailCollege.officialCounsellingCode) : 'Not published by authority'}</p>
                   <p><strong>University / Affiliation:</strong> ${escapeHtml(detailCollege.university || 'Verify on official portal')}</p>
                   <p><strong>Accreditation / Recognition:</strong> ${escapeHtml(detailCollege.accreditation || 'Verify on official portal')}</p>
                   <p><strong>Admission Authority:</strong> ${escapeHtml(data.authority)}</p>
@@ -172,15 +222,15 @@
             <div class="cf-wrap">
               <div class="cf-stats-bar">
                 <div class="cf-stat"><strong>${colleges.length}</strong><span>Colleges Loaded</span></div>
-                <div class="cf-stat"><strong>${allCourses.length}</strong><span>Unique Courses</span></div>
+                <div class="cf-stat"><strong>${allDistricts.length}</strong><span>TN Districts Supported</span></div>
+                <div class="cf-stat"><strong>${verifiedCodeCount}</strong><span>Verified Authority Codes</span></div>
                 <div class="cf-stat"><strong>${cutoffCount}</strong><span>With Verified Cutoffs</span></div>
-                <div class="cf-stat"><strong>${escapeHtml(data.lastUpdated)}</strong><span>Last Updated</span></div>
               </div>
               <div class="callout" style="margin:12px 0 16px;">
-                <strong>Data Coverage Note:</strong> ${escapeHtml(data.dataCoverageNote)}
+                <strong>Data Coverage Note:</strong> ${escapeHtml(data.dataCoverageNote)} Last updated: ${escapeHtml(data.lastUpdated)}.
               </div>
               <div class="cf-controls">
-                <input type="search" class="cf-input cf-search" data-role="query" value="${escapeHtml(state.query)}" placeholder="Search college name, code, district (e.g. Salem), or course..." aria-label="Search colleges" />
+                <input type="search" class="cf-input cf-search" data-role="query" value="${escapeHtml(state.query)}" placeholder="Search college name, code, district (e.g. Trichy, Salem), or course..." aria-label="Search colleges" />
                 <select class="cf-input" data-role="course" aria-label="Filter by course">
                   <option value="all">All Courses (${allCourses.length})</option>
                   ${allCourses.map((crs) => `<option value="${escapeHtml(crs)}" ${state.course === crs ? 'selected' : ''}>${escapeHtml(crs)}</option>`).join('')}
@@ -203,6 +253,12 @@
                     <option value="district" ${state.sort === 'district' ? 'selected' : ''}>Sort: District</option>
                     <option value="type" ${state.sort === 'type' ? 'selected' : ''}>Sort: College Type</option>
                   </select>
+                  <select class="cf-input cf-input-sm" data-role="pageSize" aria-label="Results per page">
+                    <option value="12" ${String(state.pageSize) === '12' ? 'selected' : ''}>12 / page</option>
+                    <option value="20" ${String(state.pageSize) === '20' ? 'selected' : ''}>20 / page</option>
+                    <option value="50" ${String(state.pageSize) === '50' ? 'selected' : ''}>50 / page</option>
+                    <option value="all" ${String(state.pageSize) === 'all' ? 'selected' : ''}>Show All</option>
+                  </select>
                   <button type="button" class="cf-view-btn ${state.view === 'cards' ? 'active' : ''}" data-view="cards">Cards</button>
                   <button type="button" class="cf-view-btn ${state.view === 'table' ? 'active' : ''}" data-view="table">Table</button>
                   <button type="button" class="cf-view-btn" data-role="reset">Reset</button>
@@ -220,7 +276,7 @@
             const inp = root.querySelector('[data-role="query"]');
             if (inp) { inp.focus(); inp.setSelectionRange(state.query.length, state.query.length); }
           });
-          ['course', 'district', 'type', 'sort'].forEach((role) => {
+          ['course', 'district', 'type', 'sort', 'pageSize'].forEach((role) => {
             root.querySelector(`[data-role="${role}"]`)?.addEventListener('change', (e) => {
               state[role] = e.target.value; state.page = 1; render();
             });
