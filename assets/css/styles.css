@@ -184,24 +184,16 @@ a:hover {
   font-weight: 500;
 }
 
-/* Hero Section */
+/* Hero Section — Clean editorial green band, no decorative blobs */
 .guide-hero {
-  background: linear-gradient(135deg, #00543E 0%, #006B50 55%, #008565 100%);
+  background: #005B44;
   color: #FFFFFF;
-  padding: 48px 0 44px;
-  position: relative;
-  overflow: hidden;
+  padding: 40px 0 36px;
+  border-bottom: 3px solid var(--brand-lime);
 }
 
 .guide-hero::after {
-  content: "";
-  position: absolute;
-  inset: auto -80px -120px auto;
-  width: 340px;
-  height: 340px;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(221, 245, 45, 0.18) 0%, rgba(221, 245, 45, 0) 70%);
-  pointer-events: none;
+  display: none;
 }
 
 .hero-badges {
@@ -1259,6 +1251,27 @@ tbody tr:nth-child(even) {
   font-size: 0.78rem;
   color: var(--text-muted);
   padding: 6px 0;
+}
+
+/* Human-crafted flat editorial polish */
+.card, .course-card, .cf-card, .hub-card, .step-card, .resource-card {
+  box-shadow: none;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+.card:hover, .course-card:hover, .cf-card:hover, .hub-card:hover {
+  transform: none;
+  box-shadow: 0 2px 10px rgba(18, 53, 43, 0.06);
+  border-color: var(--brand-fresh);
+}
+.btn {
+  border-radius: 8px;
+}
+.btn:hover {
+  transform: none;
+}
+table, .calc-score, .cf-stat strong {
+  font-variant-numeric: tabular-nums;
 }
 
 @media (max-width: 960px) {
