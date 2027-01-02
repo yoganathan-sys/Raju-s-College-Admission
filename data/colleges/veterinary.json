@@ -5,7 +5,7 @@
   "officialUrl": "https://adm.tanuvas.ac.in/",
   "metricLabel": "TANUVAS Cutoff (out of 200)",
   "metricMax": 200,
-  "dataCoverageNote": "10 institutions currently listed in TANUVAS official UG admission and campus sources: 7 veterinary colleges, 2 constituent technology colleges and 1 affiliated institute. Course-wise seat numbers are recorded only where the official UG course/seat table lists them. Academic year 2026-2027.",
+  "dataCoverageNote": "The TANUVAS official 2026-27 admission portal lists seven constituent Veterinary and Animal Sciences colleges, two constituent technology colleges and one affiliated technology college. Course labels are assigned from the official course category and vacancy notice; seat intake is not published in the accessible listing and is intentionally omitted.",
   "lastUpdated": "2027-01-02",
   "colleges": [
     {
@@ -18,11 +18,10 @@
       "courses": [
         "B.V.Sc. & A.H."
       ],
-      "intake": 120,
+      "intake": null,
       "courseOfferings": [
         {
           "course": "B.V.Sc. & A.H.",
-          "sanctionedIntake": 120,
           "academicYear": "2026-2027"
         }
       ],
@@ -46,11 +45,10 @@
       "courses": [
         "B.V.Sc. & A.H."
       ],
-      "intake": 100,
+      "intake": null,
       "courseOfferings": [
         {
           "course": "B.V.Sc. & A.H.",
-          "sanctionedIntake": 100,
           "academicYear": "2026-2027"
         }
       ],
@@ -74,11 +72,10 @@
       "courses": [
         "B.V.Sc. & A.H."
       ],
-      "intake": 100,
+      "intake": null,
       "courseOfferings": [
         {
           "course": "B.V.Sc. & A.H.",
-          "sanctionedIntake": 100,
           "academicYear": "2026-2027"
         }
       ],
@@ -102,11 +99,10 @@
       "courses": [
         "B.V.Sc. & A.H."
       ],
-      "intake": 100,
+      "intake": null,
       "courseOfferings": [
         {
           "course": "B.V.Sc. & A.H.",
-          "sanctionedIntake": 100,
           "academicYear": "2026-2027"
         }
       ],
@@ -130,11 +126,10 @@
       "courses": [
         "B.V.Sc. & A.H."
       ],
-      "intake": 80,
+      "intake": null,
       "courseOfferings": [
         {
           "course": "B.V.Sc. & A.H.",
-          "sanctionedIntake": 80,
           "academicYear": "2026-2027"
         }
       ],
@@ -158,11 +153,10 @@
       "courses": [
         "B.V.Sc. & A.H."
       ],
-      "intake": 80,
+      "intake": null,
       "courseOfferings": [
         {
           "course": "B.V.Sc. & A.H.",
-          "sanctionedIntake": 80,
           "academicYear": "2026-2027"
         }
       ],
@@ -186,11 +180,10 @@
       "courses": [
         "B.V.Sc. & A.H."
       ],
-      "intake": 80,
+      "intake": null,
       "courseOfferings": [
         {
           "course": "B.V.Sc. & A.H.",
-          "sanctionedIntake": 80,
           "academicYear": "2026-2027"
         }
       ],
@@ -212,19 +205,12 @@
       "city": "Koduveli, Alamathi, Chennai",
       "university": "TANUVAS",
       "courses": [
-        "B.Tech. Food Technology",
-        "B.Tech. Dairy Technology"
+        "B.Tech. Food Technology"
       ],
       "intake": null,
       "courseOfferings": [
         {
           "course": "B.Tech. Food Technology",
-          "sanctionedIntake": 60,
-          "academicYear": "2026-2027"
-        },
-        {
-          "course": "B.Tech. Dairy Technology",
-          "sanctionedIntake": 40,
           "academicYear": "2026-2027"
         }
       ],
@@ -246,19 +232,12 @@
       "city": "Mathigiri, Hosur",
       "university": "TANUVAS",
       "courses": [
-        "B.Tech. Food Technology",
         "B.Tech. Poultry Technology"
       ],
       "intake": null,
       "courseOfferings": [
         {
-          "course": "B.Tech. Food Technology",
-          "sanctionedIntake": 40,
-          "academicYear": "2026-2027"
-        },
-        {
           "course": "B.Tech. Poultry Technology",
-          "sanctionedIntake": 40,
           "academicYear": "2026-2027"
         }
       ],
@@ -280,19 +259,12 @@
       "city": "V. Koot Road, Thalaivasal, Salem",
       "university": "TANUVAS",
       "courses": [
-        "B.Tech. Food Technology",
         "B.Tech. Dairy Technology"
       ],
       "intake": null,
       "courseOfferings": [
         {
-          "course": "B.Tech. Food Technology",
-          "sanctionedIntake": null,
-          "academicYear": "2026-2027"
-        },
-        {
           "course": "B.Tech. Dairy Technology",
-          "sanctionedIntake": null,
           "academicYear": "2026-2027"
         }
       ],
