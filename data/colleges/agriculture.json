@@ -3,122 +3,1603 @@
   "label": "Agriculture Admissions (TNAU)",
   "authority": "Tamil Nadu Agricultural University (TNAU)",
   "officialUrl": "https://tnau.ucanapply.com/",
-  "metricLabel": "TNAU Aggregate Cutoff (out of 200)",
+  "metricLabel": "TNAU aggregate (out of 200)",
   "metricMax": 200,
-  "dataCoverageNote": "Verified constituent starter directory. Expand this JSON with all 18 constituent and 28 affiliated colleges from the latest official TNAU brochure.",
-  "lastUpdated": "2026-12-30",
+  "dataCoverageNote": "Official TNAU UG Information Brochure 2026-27 Tables 1-5 imported: 18 constituent campuses and 28 affiliated colleges (46 unique institution records), with course-specific sanctioned total, TNAU quota and management quota from Tables 2 and 3. Programme availability is mapped only where shown in the brochure.",
+  "lastUpdated": "2027-01-02",
   "colleges": [
     {
-      "id": "tnau-cbe",
-      "collegeCode": "TNAU-CBE",
-      "collegeName": "Agricultural College and Research Institute (AC&RI), Coimbatore",
+      "id": "tnau-const-acri-cbe",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Agricultural College and Research Institute, Coimbatore",
       "collegeType": "Constituent",
       "district": "Coimbatore",
       "city": "Coimbatore",
-      "university": "TNAU",
-      "courses": ["B.Sc. (Hons.) Agriculture", "B.Sc. (Hons.) Horticulture", "B.Sc. (Hons.) Agribusiness Management", "B.Tech. Biotechnology", "B.Tech. Bioinformatics", "B.Tech. Food Technology"],
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture",
+        "B.Sc. (Hons.) Agriculture – Tamil Medium"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 231,
+          "tnauQuota": 124,
+          "managementQuota": 40,
+          "academicYear": "2026-2027"
+        },
+        {
+          "course": "B.Sc. (Hons.) Agriculture – Tamil Medium",
+          "sanctionedIntake": 51,
+          "tnauQuota": 50,
+          "managementQuota": 0,
+          "academicYear": "2026-2027"
+        }
+      ],
       "intake": null,
-      "accreditation": "ICAR Accredited University Campus",
+      "accreditation": null,
       "officialWebsite": "https://tnau.ac.in/",
-      "sourceUrl": "https://tnau.ucanapply.com/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 2,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
       "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
       "cutoffs": []
     },
     {
-      "id": "tnau-mdu",
-      "collegeCode": "TNAU-MDU",
-      "collegeName": "AC&RI Madurai",
+      "id": "tnau-const-acri-mdu",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Agricultural College and Research Institute, Madurai",
       "collegeType": "Constituent",
       "district": "Madurai",
       "city": "Madurai",
-      "university": "TNAU",
-      "courses": ["B.Sc. (Hons.) Agriculture", "B.Sc. (Hons.) Food, Nutrition and Dietetics"],
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 230,
+          "tnauQuota": 126,
+          "managementQuota": 40,
+          "academicYear": "2026-2027"
+        }
+      ],
       "intake": null,
-      "accreditation": "TNAU Constituent College",
+      "accreditation": null,
       "officialWebsite": "https://tnau.ac.in/",
-      "sourceUrl": "https://tnau.ucanapply.com/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 2,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
       "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
       "cutoffs": []
     },
     {
-      "id": "tnau-kkm",
-      "collegeCode": "TNAU-KKM",
-      "collegeName": "AC&RI Killikulam",
+      "id": "tnau-const-voc-killikulam",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "V. O. Chidambaranar Agricultural College and Research Institute, Killikulam",
       "collegeType": "Constituent",
       "district": "Thoothukudi",
-      "city": "Killikulam",
-      "university": "TNAU",
-      "courses": ["B.Sc. (Hons.) Agriculture"],
+      "city": "Killikulam, Thoothukudi",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 240,
+          "tnauQuota": 170,
+          "managementQuota": 20,
+          "academicYear": "2026-2027"
+        }
+      ],
       "intake": null,
-      "accreditation": "TNAU Constituent College",
+      "accreditation": null,
       "officialWebsite": "https://tnau.ac.in/",
-      "sourceUrl": "https://tnau.ucanapply.com/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 2,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
       "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
       "cutoffs": []
     },
     {
-      "id": "tnau-try",
-      "collegeCode": "TNAU-TRY",
-      "collegeName": "Anbil Dharmalingam Agricultural College & Research Institute",
+      "id": "tnau-const-adac-trichy",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Anbil Dharmalingam Agricultural College and Research Institute",
       "collegeType": "Constituent",
       "district": "Tiruchirappalli",
-      "city": "Navalur Kuttapattu",
-      "university": "TNAU",
-      "courses": ["B.Sc. (Hons.) Agriculture"],
+      "city": "Navalur Kuttappattu, Tiruchirappalli",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 168,
+          "tnauQuota": 100,
+          "managementQuota": 25,
+          "academicYear": "2026-2027"
+        }
+      ],
       "intake": null,
-      "accreditation": "TNAU Constituent College",
+      "accreditation": null,
       "officialWebsite": "https://tnau.ac.in/",
-      "sourceUrl": "https://tnau.ucanapply.com/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 2,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
       "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
       "cutoffs": []
     },
     {
-      "id": "tnau-pkm",
-      "collegeCode": "TNAU-PKM",
+      "id": "tnau-const-acri-vazhavachanur",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Agricultural College and Research Institute, Vazhavachanur",
+      "collegeType": "Constituent",
+      "district": "Tiruvannamalai",
+      "city": "Vazhavachanur, Tiruvannamalai",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 159,
+          "tnauQuota": 125,
+          "managementQuota": 6,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://tnau.ac.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 3,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-const-acri-kudumiyanmalai",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Agricultural College and Research Institute, Kudumiyanmalai",
+      "collegeType": "Constituent",
+      "district": "Pudukkottai",
+      "city": "Kudumiyanmalai, Pudukkottai",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 159,
+          "tnauQuota": 125,
+          "managementQuota": 6,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://tnau.ac.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 3,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-const-mss-acri-eachangkottai",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Dr. M. S. Swaminathan Agricultural College and Research Institute, Eachangkottai",
+      "collegeType": "Constituent",
+      "district": "Thanjavur",
+      "city": "Eachangkottai, Thanjavur",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 163,
+          "tnauQuota": 125,
+          "managementQuota": 8,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://tnau.ac.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 3,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-const-hcri-cbe",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Horticultural College and Research Institute, Coimbatore",
+      "collegeType": "Constituent",
+      "district": "Coimbatore",
+      "city": "Coimbatore",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Horticulture",
+        "B.Sc. (Hons.) Horticulture – Tamil Medium"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Horticulture",
+          "sanctionedIntake": 103,
+          "tnauQuota": 60,
+          "managementQuota": 15,
+          "academicYear": "2026-2027"
+        },
+        {
+          "course": "B.Sc. (Hons.) Horticulture – Tamil Medium",
+          "sanctionedIntake": 51,
+          "tnauQuota": 50,
+          "managementQuota": 0,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://tnau.ac.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 3,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-const-hcri-periyakulam",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
       "collegeName": "Horticultural College and Research Institute, Periyakulam",
       "collegeType": "Constituent",
       "district": "Theni",
-      "city": "Periyakulam",
-      "university": "TNAU",
-      "courses": ["B.Sc. (Hons.) Horticulture"],
+      "city": "Periyakulam, Theni",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Horticulture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Horticulture",
+          "sanctionedIntake": 182,
+          "tnauQuota": 127,
+          "managementQuota": 15,
+          "academicYear": "2026-2027"
+        }
+      ],
       "intake": null,
-      "accreditation": "TNAU Constituent College",
+      "accreditation": null,
       "officialWebsite": "https://tnau.ac.in/",
-      "sourceUrl": "https://tnau.ucanapply.com/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 3,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
       "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
       "cutoffs": []
     },
     {
-      "id": "tnau-mtp",
-      "collegeCode": "TNAU-MTP",
-      "collegeName": "Forest College and Research Institute (FC&RI)",
-      "collegeType": "Constituent",
-      "district": "Coimbatore",
-      "city": "Mettupalayam",
-      "university": "TNAU",
-      "courses": ["B.Sc. (Hons.) Forestry", "B.Sc. (Hons.) Sericulture"],
-      "intake": null,
-      "accreditation": "TNAU Constituent College",
-      "officialWebsite": "https://tnau.ac.in/",
-      "sourceUrl": "https://tnau.ucanapply.com/",
-      "status": "officially_verified",
-      "cutoffs": []
-    },
-    {
-      "id": "tnau-kmu",
-      "collegeCode": "TNAU-KUM",
-      "collegeName": "Agricultural Engineering College & Research Institute, Kumulur",
+      "id": "tnau-const-hcri-women-trichy",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Horticultural College and Research Institute for Women, Tiruchirappalli",
       "collegeType": "Constituent",
       "district": "Tiruchirappalli",
-      "city": "Kumulur",
-      "university": "TNAU",
-      "courses": ["B.Tech. Agricultural Engineering"],
+      "city": "Navalur Kuttappattu, Tiruchirappalli",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Horticulture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Horticulture",
+          "sanctionedIntake": 118,
+          "tnauQuota": 70,
+          "managementQuota": 15,
+          "academicYear": "2026-2027"
+        }
+      ],
       "intake": null,
-      "accreditation": "TNAU Constituent College",
+      "accreditation": null,
       "officialWebsite": "https://tnau.ac.in/",
-      "sourceUrl": "https://tnau.ucanapply.com/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 3,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
       "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
       "cutoffs": []
+    },
+    {
+      "id": "tnau-const-aecri-cbe",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Agricultural Engineering College and Research Institute, Coimbatore",
+      "collegeType": "Constituent",
+      "district": "Coimbatore",
+      "city": "Coimbatore",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Tech. (Agricultural Engineering) – Self Supporting",
+        "B.Tech. (Food Technology) – Self Supporting",
+        "B.Tech. (Energy and Environmental Engineering) – Self Supporting",
+        "B.Tech. (Agricultural Information Technology) – Self Supporting"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Tech. (Agricultural Engineering) – Self Supporting",
+          "sanctionedIntake": 75,
+          "tnauQuota": 65,
+          "managementQuota": 5,
+          "academicYear": "2026-2027"
+        },
+        {
+          "course": "B.Tech. (Food Technology) – Self Supporting",
+          "sanctionedIntake": 125,
+          "tnauQuota": 86,
+          "managementQuota": 10,
+          "academicYear": "2026-2027"
+        },
+        {
+          "course": "B.Tech. (Energy and Environmental Engineering) – Self Supporting",
+          "sanctionedIntake": 90,
+          "tnauQuota": 76,
+          "managementQuota": 5,
+          "academicYear": "2026-2027"
+        },
+        {
+          "course": "B.Tech. (Agricultural Information Technology) – Self Supporting",
+          "sanctionedIntake": 40,
+          "tnauQuota": 30,
+          "managementQuota": 5,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://tnau.ac.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 3,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-const-aecri-kumulur",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Agricultural Engineering College and Research Institute, Kumulur",
+      "collegeType": "Constituent",
+      "district": "Tiruchirappalli",
+      "city": "Kumulur, Tiruchirappalli",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Tech. (Agricultural Engineering)"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Tech. (Agricultural Engineering)",
+          "sanctionedIntake": 104,
+          "tnauQuota": 75,
+          "managementQuota": 5,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://tnau.ac.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 3,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-const-fcri-mettupalayam",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Forest College and Research Institute, Mettupalayam",
+      "collegeType": "Constituent",
+      "district": "Coimbatore",
+      "city": "Mettupalayam, Coimbatore",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Forestry",
+        "B.Sc. (Hons.) Sericulture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Forestry",
+          "sanctionedIntake": 127,
+          "tnauQuota": 79,
+          "managementQuota": 15,
+          "academicYear": "2026-2027"
+        },
+        {
+          "course": "B.Sc. (Hons.) Sericulture",
+          "sanctionedIntake": 62,
+          "tnauQuota": 42,
+          "managementQuota": 5,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://tnau.ac.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 3,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-const-cscri-madurai",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Community Science College and Research Institute, Madurai",
+      "collegeType": "Constituent",
+      "district": "Madurai",
+      "city": "Madurai",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Food, Nutrition and Dietetics"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Food, Nutrition and Dietetics",
+          "sanctionedIntake": 81,
+          "tnauQuota": 67,
+          "managementQuota": 0,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://tnau.ac.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 3,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-const-hcri-paiyur",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Horticultural College and Research Institute, Paiyur",
+      "collegeType": "Constituent",
+      "district": "Krishnagiri",
+      "city": "Paiyur, Krishnagiri",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Horticulture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Horticulture",
+          "sanctionedIntake": 143,
+          "tnauQuota": 140,
+          "managementQuota": 0,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://tnau.ac.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 3,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-const-acri-chettinad",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Agricultural College and Research Institute, Chettinad",
+      "collegeType": "Constituent",
+      "district": "Sivaganga",
+      "city": "Chettinad, Sivaganga",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 261,
+          "tnauQuota": 260,
+          "managementQuota": 0,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://tnau.ac.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 3,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-const-acri-keezhvelur",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Agricultural College and Research Institute, Keezhvelur",
+      "collegeType": "Constituent",
+      "district": "Nagapattinam",
+      "city": "Keezhvelur, Nagapattinam",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 91,
+          "tnauQuota": 90,
+          "managementQuota": 0,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://tnau.ac.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 4,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-const-acri-karur",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Agricultural College and Research Institute, Karur",
+      "collegeType": "Constituent",
+      "district": "Karur",
+      "city": "Karur",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 91,
+          "tnauQuota": 90,
+          "managementQuota": 0,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://tnau.ac.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 4,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-aff-apac",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Adhiparasakthi Agricultural College, Kalavai",
+      "collegeType": "Affiliated",
+      "district": "Ranipet",
+      "city": "Kalavai, Ranipet",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 180,
+          "tnauQuota": 117,
+          "managementQuota": 63,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.apachc.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 11,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-aff-triard",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Thanthai Roever Institute of Agriculture and Rural Development",
+      "collegeType": "Affiliated",
+      "district": "Perambalur",
+      "city": "Valikandapuram, Perambalur",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 120,
+          "tnauQuota": 60,
+          "managementQuota": 60,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.roeveragri.ac.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 11,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-aff-via",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Vanavarayar Institute of Agriculture",
+      "collegeType": "Affiliated",
+      "district": "Coimbatore",
+      "city": "Manakkadavu, Pollachi, Coimbatore",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 200,
+          "tnauQuota": 131,
+          "managementQuota": 69,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.via.ac.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 11,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-aff-cat",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "College of Agricultural Technology, Theni",
+      "collegeType": "Affiliated",
+      "district": "Theni",
+      "city": "Kullapuram, Theni",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 188,
+          "tnauQuota": 122,
+          "managementQuota": 66,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.cattheni.edu.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 11,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-aff-pgpcas",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "PGP College of Agricultural Sciences",
+      "collegeType": "Affiliated",
+      "district": "Namakkal",
+      "city": "Vettambadi, Namakkal",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 166,
+          "tnauQuota": 109,
+          "managementQuota": 57,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.pgpagricollege.ac.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 11,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-aff-iiat",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Imayam Institute of Agriculture and Technology",
+      "collegeType": "Affiliated",
+      "district": "Tiruchirappalli",
+      "city": "Kannanur, Thuraiyur, Tiruchirappalli",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture",
+        "B.Sc. (Hons.) Horticulture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 166,
+          "tnauQuota": 108,
+          "managementQuota": 58,
+          "academicYear": "2026-2027"
+        },
+        {
+          "course": "B.Sc. (Hons.) Horticulture",
+          "sanctionedIntake": 60,
+          "tnauQuota": 39,
+          "managementQuota": 21,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.imayamagri.org/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 11,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-aff-rvsac",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "RVS Agriculture College",
+      "collegeType": "Affiliated",
+      "district": "Thanjavur",
+      "city": "Manayeripatti, Sengipatti, Thanjavur",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 120,
+          "tnauQuota": 78,
+          "managementQuota": 42,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.rvsagri.ac.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 11,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-aff-dbca",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Don Bosco College of Agriculture",
+      "collegeType": "Affiliated",
+      "district": "Ranipet",
+      "city": "Sagayathottam, Arakkonam, Ranipet",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 159,
+          "tnauQuota": 103,
+          "managementQuota": 56,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.dbca.ac.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 11,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-aff-jkkmcas",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "J.K.K. Munirajah College of Agricultural Sciences",
+      "collegeType": "Affiliated",
+      "district": "Erode",
+      "city": "T.N. Palayam, Gobichettipalayam, Erode",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture",
+        "B.Sc. (Hons.) Horticulture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 180,
+          "tnauQuota": 118,
+          "managementQuota": 62,
+          "academicYear": "2026-2027"
+        },
+        {
+          "course": "B.Sc. (Hons.) Horticulture",
+          "sanctionedIntake": 60,
+          "tnauQuota": 39,
+          "managementQuota": 21,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.jkkmcas.org/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 11,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-aff-kia",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Kumaraguru Institute of Agriculture",
+      "collegeType": "Affiliated",
+      "district": "Erode",
+      "city": "Nachimuthupuram Colony, Erode",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 180,
+          "tnauQuota": 118,
+          "managementQuota": 62,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.kia.ac.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 11,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-aff-jsacat",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "JSA College of Agriculture and Technology",
+      "collegeType": "Affiliated",
+      "district": "Cuddalore",
+      "city": "Tholudur, Cuddalore",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture",
+        "B.Sc. (Hons.) Horticulture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 175,
+          "tnauQuota": 114,
+          "managementQuota": 61,
+          "academicYear": "2026-2027"
+        },
+        {
+          "course": "B.Sc. (Hons.) Horticulture",
+          "sanctionedIntake": 60,
+          "tnauQuota": 39,
+          "managementQuota": 21,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.jsaagri.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 11,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-aff-ncat",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Nammazhvar College of Agriculture and Technology",
+      "collegeType": "Affiliated",
+      "district": "Ramanathapuram",
+      "city": "Peraiyur, Kamuthi, Ramanathapuram",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 120,
+          "tnauQuota": 61,
+          "managementQuota": 59,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.ncatagri.com/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 11,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-aff-sbacrf",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Sethu Bhaskara Agricultural College and Research Foundation",
+      "collegeType": "Affiliated",
+      "district": "Sivaganga",
+      "city": "Visalayankottai, Kallupatti, Karaikudi",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 150,
+          "tnauQuota": 97,
+          "managementQuota": 53,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.sethubhaskaraagri.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 11,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-aff-srsiat",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "SRS Institute of Agriculture and Technology",
+      "collegeType": "Affiliated",
+      "district": "Dindigul",
+      "city": "Vedasandur, Dindigul",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture",
+        "B.Sc. (Hons.) Horticulture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 175,
+          "tnauQuota": 114,
+          "managementQuota": 61,
+          "academicYear": "2026-2027"
+        },
+        {
+          "course": "B.Sc. (Hons.) Horticulture",
+          "sanctionedIntake": 60,
+          "tnauQuota": 39,
+          "managementQuota": 21,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.srsiat.org/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 11,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-aff-stac",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "S. Thangapazham Agricultural College",
+      "collegeType": "Affiliated",
+      "district": "Tenkasi",
+      "city": "Athuvazhi, Vasudevanallur, Tenkasi",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture",
+        "B.Sc. (Hons.) Horticulture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 166,
+          "tnauQuota": 109,
+          "managementQuota": 57,
+          "academicYear": "2026-2027"
+        },
+        {
+          "course": "B.Sc. (Hons.) Horticulture",
+          "sanctionedIntake": 60,
+          "tnauQuota": 39,
+          "managementQuota": 21,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.stagri.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 11,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-aff-acar",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Adhiyamaan College of Agriculture and Research",
+      "collegeType": "Affiliated",
+      "district": "Krishnagiri",
+      "city": "Athimugam, Shoolagiri, Krishnagiri",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 166,
+          "tnauQuota": 108,
+          "managementQuota": 58,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.acar.ac.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 11,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-aff-krisat",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Krishna College of Agriculture and Technology",
+      "collegeType": "Affiliated",
+      "district": "Madurai",
+      "city": "Srirengapuram, Usilampatti, Madurai",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 150,
+          "tnauQuota": 97,
+          "managementQuota": 53,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.krisat.edu.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 11,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-aff-nca",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Nalanda College of Agriculture",
+      "collegeType": "Affiliated",
+      "district": "Tiruchirappalli",
+      "city": "Sanamangalam, Mannachanallur, Tiruchirappalli",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 100,
+          "tnauQuota": 66,
+          "managementQuota": 34,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.nalandaagri.com/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 11,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-aff-tiac",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "The Indian Agriculture College",
+      "collegeType": "Affiliated",
+      "district": "Tirunelveli",
+      "city": "Radhapuram, Tirunelveli",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 127,
+          "tnauQuota": 82,
+          "managementQuota": 45,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://tiac.rajas.edu/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 12,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-aff-pac",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Palar Agricultural College",
+      "collegeType": "Affiliated",
+      "district": "Vellore",
+      "city": "Kothamarikuppam, Melpatti, Vellore",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 120,
+          "tnauQuota": 78,
+          "managementQuota": 42,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.palaragri.ac.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 12,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-aff-aait",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Aravindhar Agricultural Institute of Technology",
+      "collegeType": "Affiliated",
+      "district": "Tiruvannamalai",
+      "city": "Thenpallipattu, Kalasapakkam, Tiruvannamalai",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 166,
+          "tnauQuota": 109,
+          "managementQuota": 57,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.aait.org.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 12,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-aff-dsac",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Dhanalakshmi Srinivasan Agriculture College",
+      "collegeType": "Affiliated",
+      "district": "Perambalur",
+      "city": "Thuraiyur Main Road, Perambalur",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 173,
+          "tnauQuota": 113,
+          "managementQuota": 60,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.dsagri.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 12,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-aff-mtca",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Mother Terasa College of Agriculture",
+      "collegeType": "Affiliated",
+      "district": "Pudukkottai",
+      "city": "Iluppur, Mettusalai, Pudukkottai",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture",
+        "B.Sc. (Hons.) Horticulture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 166,
+          "tnauQuota": 108,
+          "managementQuota": 58,
+          "academicYear": "2026-2027"
+        },
+        {
+          "course": "B.Sc. (Hons.) Horticulture",
+          "sanctionedIntake": 60,
+          "tnauQuota": 39,
+          "managementQuota": 21,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.motherterasaagricollege.com/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 12,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-aff-pcas",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Pushkaram College of Agriculture Sciences",
+      "collegeType": "Affiliated",
+      "district": "Pudukkottai",
+      "city": "Thiruvarankulam, Pudukkottai",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture",
+        "B.Sc. (Hons.) Horticulture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 120,
+          "tnauQuota": 78,
+          "managementQuota": 42,
+          "academicYear": "2026-2027"
+        },
+        {
+          "course": "B.Sc. (Hons.) Horticulture",
+          "sanctionedIntake": 60,
+          "tnauQuota": 39,
+          "managementQuota": 21,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.pushkaramagricollege.ac.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 12,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-aff-mitcat",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "MIT College of Agriculture and Technology",
+      "collegeType": "Affiliated",
+      "district": "Tiruchirappalli",
+      "city": "Vellalappatti, Musiri, Tiruchirappalli",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture",
+        "B.Sc. (Hons.) Agri-Business Management"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 166,
+          "tnauQuota": 108,
+          "managementQuota": 58,
+          "academicYear": "2026-2027"
+        },
+        {
+          "course": "B.Sc. (Hons.) Agri-Business Management",
+          "sanctionedIntake": 60,
+          "tnauQuota": 39,
+          "managementQuota": 21,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.mitcat.ac.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 12,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-aff-jac",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Jaya Agricultural College",
+      "collegeType": "Affiliated",
+      "district": "Tiruvallur",
+      "city": "Vyasapuram, Tiruttani, Tiruvallur",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Agriculture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Agriculture",
+          "sanctionedIntake": 106,
+          "tnauQuota": 70,
+          "managementQuota": 36,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.jayaagri.edu.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 12,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-aff-aphc",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Adhiparasakthi Horticultural College",
+      "collegeType": "Affiliated",
+      "district": "Ranipet",
+      "city": "Kalavai, Ranipet",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Horticulture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Horticulture",
+          "sanctionedIntake": 159,
+          "tnauQuota": 103,
+          "managementQuota": 56,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.apachc.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 13,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "tnau-aff-rvspch",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "RVS Padmavathy College of Horticulture",
+      "collegeType": "Affiliated",
+      "district": "Dindigul",
+      "city": "S. Paraipatty, Sempatti, Dindigul",
+      "university": "Tamil Nadu Agricultural University (TNAU)",
+      "courses": [
+        "B.Sc. (Hons.) Horticulture"
+      ],
+      "courseOfferings": [
+        {
+          "course": "B.Sc. (Hons.) Horticulture",
+          "sanctionedIntake": 92,
+          "tnauQuota": 60,
+          "managementQuota": 32,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.rvshorti.ac.in/",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourcePage": 13,
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNAU UG counselling / applicable management quota as specified in the prospectus",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    }
+  ],
+  "sourceReferences": [
+    {
+      "academicYear": "2026-2027",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "sourceTitle": "TNAU UG Information Brochure 2026-27, Tables 1-5",
+      "sourcePages": "Printed pages 2-13",
+      "verifiedAt": "2027-01-02"
     }
   ]
 }
