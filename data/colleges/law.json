@@ -5,104 +5,1118 @@
   "officialUrl": "https://tndalu.ac.in/",
   "metricLabel": "Qualifying Aggregate (%)",
   "metricMax": 100,
-  "dataCoverageNote": "Verified SOEL & Government Law Colleges starter directory. Add affiliated private law colleges from the latest TNDALU list.",
-  "lastUpdated": "2026-12-30",
+  "dataCoverageNote": "31 law-institution records: the current TNDALU affiliated-college page lists 15 government and 14 private colleges (29 affiliated institutions); the dataset also includes the School of Excellence in Law (separate TNDALU route) and TNNLU (separate CLAT route). The 3 private colleges not present in the 2026-27 prospectus table are listed for discovery with programmes/intakes pending confirmation; do not imply they are open for current counselling until verified.",
+  "lastUpdated": "2027-01-02",
   "colleges": [
     {
-      "id": "law-soel",
-      "collegeCode": "TNDALU-SOEL",
-      "collegeName": "School of Excellence in Law (SOEL)",
-      "collegeType": "University Dept. (Hons.)",
-      "district": "Chennai",
-      "city": "Perungudi, Chennai",
-      "university": "TNDALU",
-      "courses": ["B.A. LL.B. (Hons.)", "B.B.A. LL.B. (Hons.)", "B.Com. LL.B. (Hons.)", "B.C.A. LL.B. (Hons.)", "3-Year LL.B. (Hons.)", "LL.M."],
-      "intake": null,
-      "accreditation": "BCI Approved",
-      "officialWebsite": "https://tndalu.ac.in/",
-      "sourceUrl": "https://tndalu.ac.in/",
-      "status": "officially_verified",
-      "cutoffs": []
-    },
-    {
-      "id": "law-glc-pudu",
-      "collegeCode": "GLC-PUDU",
-      "collegeName": "Dr. Ambedkar Government Law College, Pudupakkam",
+      "id": "glc-pudupakkam",
+      "collegeCode": null,
+      "collegeName": "Chennai Dr. Ambedkar Government Law College, Pudupakkam",
       "collegeType": "Government",
       "district": "Chengalpattu",
       "city": "Pudupakkam",
-      "university": "TNDALU",
-      "courses": ["B.A. LL.B.", "3-Year LL.B."],
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [
+        "5-Year B.A. LL.B.",
+        "3-Year LL.B."
+      ],
+      "courseOfferings": [
+        {
+          "course": "5-Year B.A. LL.B.",
+          "sanctionedIntake": 121,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        },
+        {
+          "course": "3-Year LL.B.",
+          "sanctionedIntake": 160,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        }
+      ],
       "intake": null,
-      "accreditation": "BCI Approved",
-      "officialWebsite": "https://tndalu.ac.in/",
-      "sourceUrl": "https://tndalu.ac.in/",
+      "accreditation": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://tndalu.emsecure.in/5YearsLaw2026/Documents/Prospectus%20for%205%20Year%20B.A.LL.B.%20%26%203%20Year%20LL.B.%20Degree%20Courses%20%28Affiliated%20Law%20Colleges%29%20-%202026-2027%20.pdf",
+      "sourcePage": "Printed page 6",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated-college admission",
       "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
       "cutoffs": []
     },
     {
-      "id": "law-glc-mdu",
-      "collegeCode": "GLC-MDU",
-      "collegeName": "Government Law College, Madurai",
+      "id": "glc-chengalpattu",
+      "collegeCode": null,
+      "collegeName": "Government Law College, Chengalpattu",
       "collegeType": "Government",
-      "district": "Madurai",
-      "city": "Madurai",
-      "university": "TNDALU",
-      "courses": ["B.A. LL.B.", "3-Year LL.B."],
+      "district": "Chengalpattu",
+      "city": "Chengalpattu",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [
+        "5-Year B.A. LL.B.",
+        "3-Year LL.B."
+      ],
+      "courseOfferings": [
+        {
+          "course": "5-Year B.A. LL.B.",
+          "sanctionedIntake": 160,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        },
+        {
+          "course": "3-Year LL.B.",
+          "sanctionedIntake": 120,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        }
+      ],
       "intake": null,
-      "accreditation": "BCI Approved",
-      "officialWebsite": "https://tndalu.ac.in/",
-      "sourceUrl": "https://tndalu.ac.in/",
+      "accreditation": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://tndalu.emsecure.in/5YearsLaw2026/Documents/Prospectus%20for%205%20Year%20B.A.LL.B.%20%26%203%20Year%20LL.B.%20Degree%20Courses%20%28Affiliated%20Law%20Colleges%29%20-%202026-2027%20.pdf",
+      "sourcePage": "Printed page 8",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated-college admission",
       "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
       "cutoffs": []
     },
     {
-      "id": "law-glc-cbe",
-      "collegeCode": "GLC-CBE",
+      "id": "law-soel",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "School of Excellence in Law, Tamil Nadu Dr. Ambedkar Law University",
+      "collegeType": "University Department",
+      "district": "Chennai",
+      "city": "Perungudi, Chennai",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [
+        "5-Year B.A. LL.B. (Hons.)",
+        "5-Year B.B.A. LL.B. (Hons.)",
+        "5-Year B.Com. LL.B. (Hons.)",
+        "5-Year B.C.A. LL.B. (Hons.)",
+        "3-Year LL.B. (Hons.)"
+      ],
+      "courseOfferings": [],
+      "intake": null,
+      "accreditation": "University law school; verify current BCI course recognition and intake by programme",
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://tndalu.ac.in/storage/cms/6a4231e7763c0.pdf",
+      "sourcePage": "TNDALU 2026-2027 admission notification; separate SOEL admission route",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU School of Excellence in Law university admission",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "glc-coimbatore",
+      "collegeCode": null,
       "collegeName": "Government Law College, Coimbatore",
       "collegeType": "Government",
       "district": "Coimbatore",
       "city": "Coimbatore",
-      "university": "TNDALU",
-      "courses": ["B.A. LL.B.", "3-Year LL.B."],
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [
+        "5-Year B.A. LL.B.",
+        "3-Year LL.B."
+      ],
+      "courseOfferings": [
+        {
+          "course": "5-Year B.A. LL.B.",
+          "sanctionedIntake": 160,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        },
+        {
+          "course": "3-Year LL.B.",
+          "sanctionedIntake": 200,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        }
+      ],
       "intake": null,
-      "accreditation": "BCI Approved",
-      "officialWebsite": "https://tndalu.ac.in/",
-      "sourceUrl": "https://tndalu.ac.in/",
+      "accreditation": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://tndalu.emsecure.in/5YearsLaw2026/Documents/Prospectus%20for%205%20Year%20B.A.LL.B.%20%26%203%20Year%20LL.B.%20Degree%20Courses%20%28Affiliated%20Law%20Colleges%29%20-%202026-2027%20.pdf",
+      "sourcePage": "Printed page 7",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated-college admission",
       "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
       "cutoffs": []
     },
     {
-      "id": "law-glc-try",
-      "collegeCode": "GLC-TRY",
+      "id": "glc-dharmapuri",
+      "collegeCode": null,
+      "collegeName": "Government Law College, Dharmapuri",
+      "collegeType": "Government",
+      "district": "Dharmapuri",
+      "city": "Dharmapuri",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [
+        "5-Year B.A. LL.B.",
+        "3-Year LL.B."
+      ],
+      "courseOfferings": [
+        {
+          "course": "5-Year B.A. LL.B.",
+          "sanctionedIntake": 160,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        },
+        {
+          "course": "3-Year LL.B.",
+          "sanctionedIntake": 160,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://tndalu.emsecure.in/5YearsLaw2026/Documents/Prospectus%20for%205%20Year%20B.A.LL.B.%20%26%203%20Year%20LL.B.%20Degree%20Courses%20%28Affiliated%20Law%20Colleges%29%20-%202026-2027%20.pdf",
+      "sourcePage": "Printed page 8",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated-college admission",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "private-gtn",
+      "collegeCode": null,
+      "collegeName": "GTN Law College, Dindigul",
+      "collegeType": "Private",
+      "district": "Dindigul",
+      "city": "Dindigul",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [
+        "5-Year B.A. LL.B.",
+        "3-Year LL.B."
+      ],
+      "courseOfferings": [
+        {
+          "course": "5-Year B.A. LL.B.",
+          "sanctionedIntake": 78,
+          "academicYear": "2026-2027",
+          "seatStatus": "Provisional; subject to annual affiliation extension and Bar Council of India approval"
+        },
+        {
+          "course": "3-Year LL.B.",
+          "sanctionedIntake": 78,
+          "academicYear": "2026-2027",
+          "seatStatus": "Provisional; subject to annual affiliation extension and Bar Council of India approval"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://tndalu.emsecure.in/5YearsLaw2026/Documents/Prospectus%20for%205%20Year%20B.A.LL.B.%20%26%203%20Year%20LL.B.%20Degree%20Courses%20%28Affiliated%20Law%20Colleges%29%20-%202026-2027%20.pdf",
+      "sourcePage": "Printed page 9",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated-college admission",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "private-erode",
+      "collegeCode": null,
+      "collegeName": "Erode College of Law, Erode",
+      "collegeType": "Private",
+      "district": "Erode",
+      "city": "Perundurai, Erode",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [
+        "5-Year B.A. LL.B.",
+        "3-Year LL.B."
+      ],
+      "courseOfferings": [
+        {
+          "course": "5-Year B.A. LL.B.",
+          "sanctionedIntake": 78,
+          "academicYear": "2026-2027",
+          "seatStatus": "Provisional; subject to annual affiliation extension and Bar Council of India approval"
+        },
+        {
+          "course": "3-Year LL.B.",
+          "sanctionedIntake": 78,
+          "academicYear": "2026-2027",
+          "seatStatus": "Provisional; subject to annual affiliation extension and Bar Council of India approval"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://tndalu.emsecure.in/5YearsLaw2026/Documents/Prospectus%20for%205%20Year%20B.A.LL.B.%20%26%203%20Year%20LL.B.%20Degree%20Courses%20%28Affiliated%20Law%20Colleges%29%20-%202026-2027%20.pdf",
+      "sourcePage": "Printed page 9",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated-college admission",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "private-mugil",
+      "collegeCode": null,
+      "collegeName": "Mugil College of Law, Kanyakumari",
+      "collegeType": "Private",
+      "district": "Kanniyakumari",
+      "city": "Killiyoor, Kanyakumari",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [
+        "5-Year B.A. LL.B.",
+        "3-Year LL.B."
+      ],
+      "courseOfferings": [
+        {
+          "course": "5-Year B.A. LL.B.",
+          "sanctionedIntake": 78,
+          "academicYear": "2026-2027",
+          "seatStatus": "Provisional; subject to annual affiliation extension and Bar Council of India approval"
+        },
+        {
+          "course": "3-Year LL.B.",
+          "sanctionedIntake": 78,
+          "academicYear": "2026-2027",
+          "seatStatus": "Provisional; subject to annual affiliation extension and Bar Council of India approval"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://tndalu.emsecure.in/5YearsLaw2026/Documents/Prospectus%20for%205%20Year%20B.A.LL.B.%20%26%203%20Year%20LL.B.%20Degree%20Courses%20%28Affiliated%20Law%20Colleges%29%20-%202026-2027%20.pdf",
+      "sourcePage": "Printed page 9",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated-college admission",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "law-dhanvanth-karur",
+      "collegeName": "Dhanvanth Law College",
+      "district": "Karur",
+      "city": "Karur District",
+      "collegeType": "Private Affiliated",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [],
+      "courseOfferings": [],
+      "intake": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://www.tndalu.ac.in/affiliated-college",
+      "sourcePage": "Official private college list, item 14",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated private law college; current programme intake pending confirmation",
+      "status": "affiliated_list_verified_programme_details_pending",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "glc-madurai",
+      "collegeCode": null,
+      "collegeName": "Government Law College, Madurai",
+      "collegeType": "Government",
+      "district": "Madurai",
+      "city": "Madurai",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [
+        "5-Year B.A. LL.B.",
+        "3-Year LL.B."
+      ],
+      "courseOfferings": [
+        {
+          "course": "5-Year B.A. LL.B.",
+          "sanctionedIntake": 171,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        },
+        {
+          "course": "3-Year LL.B.",
+          "sanctionedIntake": 181,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://tndalu.emsecure.in/5YearsLaw2026/Documents/Prospectus%20for%205%20Year%20B.A.LL.B.%20%26%203%20Year%20LL.B.%20Degree%20Courses%20%28Affiliated%20Law%20Colleges%29%20-%202026-2027%20.pdf",
+      "sourcePage": "Printed page 7",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated-college admission",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "private-sir-issac-newton",
+      "collegeCode": null,
+      "collegeName": "Sir Issac Newton Law College, Nagapattinam",
+      "collegeType": "Private",
+      "district": "Nagapattinam",
+      "city": "Papakovil, Nagapattinam",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [
+        "5-Year B.A. LL.B.",
+        "3-Year LL.B."
+      ],
+      "courseOfferings": [
+        {
+          "course": "5-Year B.A. LL.B.",
+          "sanctionedIntake": 78,
+          "academicYear": "2026-2027",
+          "seatStatus": "Provisional; subject to annual affiliation extension and Bar Council of India approval"
+        },
+        {
+          "course": "3-Year LL.B.",
+          "sanctionedIntake": 78,
+          "academicYear": "2026-2027",
+          "seatStatus": "Provisional; subject to annual affiliation extension and Bar Council of India approval"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://tndalu.emsecure.in/5YearsLaw2026/Documents/Prospectus%20for%205%20Year%20B.A.LL.B.%20%26%203%20Year%20LL.B.%20Degree%20Courses%20%28Affiliated%20Law%20Colleges%29%20-%202026-2027%20.pdf",
+      "sourcePage": "Printed page 9",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated-college admission",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "glc-namakkal",
+      "collegeCode": null,
+      "collegeName": "Government Law College, Namakkal",
+      "collegeType": "Government",
+      "district": "Namakkal",
+      "city": "Namakkal",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [
+        "5-Year B.A. LL.B.",
+        "3-Year LL.B."
+      ],
+      "courseOfferings": [
+        {
+          "course": "5-Year B.A. LL.B.",
+          "sanctionedIntake": 160,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        },
+        {
+          "course": "3-Year LL.B.",
+          "sanctionedIntake": 160,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://tndalu.emsecure.in/5YearsLaw2026/Documents/Prospectus%20for%205%20Year%20B.A.LL.B.%20%26%203%20Year%20LL.B.%20Degree%20Courses%20%28Affiliated%20Law%20Colleges%29%20-%202026-2027%20.pdf",
+      "sourcePage": "Printed page 8",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated-college admission",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "private-mother-terasa",
+      "collegeCode": null,
+      "collegeName": "Mother Terasa Law College, Pudukottai",
+      "collegeType": "Private",
+      "district": "Pudukkottai",
+      "city": "Iluppur, Pudukkottai",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [
+        "5-Year B.A. LL.B.",
+        "3-Year LL.B."
+      ],
+      "courseOfferings": [
+        {
+          "course": "5-Year B.A. LL.B.",
+          "sanctionedIntake": 78,
+          "academicYear": "2026-2027",
+          "seatStatus": "Provisional; subject to annual affiliation extension and Bar Council of India approval"
+        },
+        {
+          "course": "3-Year LL.B.",
+          "sanctionedIntake": 78,
+          "academicYear": "2026-2027",
+          "seatStatus": "Provisional; subject to annual affiliation extension and Bar Council of India approval"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://tndalu.emsecure.in/5YearsLaw2026/Documents/Prospectus%20for%205%20Year%20B.A.LL.B.%20%26%203%20Year%20LL.B.%20Degree%20Courses%20%28Affiliated%20Law%20Colleges%29%20-%202026-2027%20.pdf",
+      "sourcePage": "Printed page 9",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated-college admission",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "glc-ramanathapuram",
+      "collegeCode": null,
+      "collegeName": "Government Law College, Ramanathapuram",
+      "collegeType": "Government",
+      "district": "Ramanathapuram",
+      "city": "Ramanathapuram",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [
+        "5-Year B.A. LL.B.",
+        "3-Year LL.B."
+      ],
+      "courseOfferings": [
+        {
+          "course": "5-Year B.A. LL.B.",
+          "sanctionedIntake": 160,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        },
+        {
+          "course": "3-Year LL.B.",
+          "sanctionedIntake": 160,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://tndalu.emsecure.in/5YearsLaw2026/Documents/Prospectus%20for%205%20Year%20B.A.LL.B.%20%26%203%20Year%20LL.B.%20Degree%20Courses%20%28Affiliated%20Law%20Colleges%29%20-%202026-2027%20.pdf",
+      "sourcePage": "Printed page 8",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated-college admission",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "law-central-salem",
+      "collegeName": "Central Law College, Salem",
+      "district": "Salem",
+      "city": "Salem",
+      "collegeType": "Private Affiliated",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [],
+      "courseOfferings": [],
+      "intake": null,
+      "officialWebsite": "https://www.centrallawcollege.com/",
+      "sourceUrl": "https://www.tndalu.ac.in/affiliated-college",
+      "sourcePage": "Official private college list, item 3",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated private law college; current programme intake pending confirmation",
+      "status": "affiliated_list_verified_programme_details_pending",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "glc-salem",
+      "collegeCode": null,
+      "collegeName": "Government Law College, Salem",
+      "collegeType": "Government",
+      "district": "Salem",
+      "city": "Salem",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [
+        "5-Year B.A. LL.B.",
+        "3-Year LL.B."
+      ],
+      "courseOfferings": [
+        {
+          "course": "5-Year B.A. LL.B.",
+          "sanctionedIntake": 160,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        },
+        {
+          "course": "3-Year LL.B.",
+          "sanctionedIntake": 160,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://tndalu.emsecure.in/5YearsLaw2026/Documents/Prospectus%20for%205%20Year%20B.A.LL.B.%20%26%203%20Year%20LL.B.%20Degree%20Courses%20%28Affiliated%20Law%20Colleges%29%20-%202026-2027%20.pdf",
+      "sourcePage": "Printed page 8",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated-college admission",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "glc-karaikudi",
+      "collegeCode": null,
+      "collegeName": "Government Law College, Karaikudi",
+      "collegeType": "Government",
+      "district": "Sivaganga",
+      "city": "Karaikudi",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [
+        "5-Year B.A. LL.B.",
+        "3-Year LL.B."
+      ],
+      "courseOfferings": [
+        {
+          "course": "5-Year B.A. LL.B.",
+          "sanctionedIntake": 160,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        },
+        {
+          "course": "3-Year LL.B.",
+          "sanctionedIntake": 160,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://tndalu.emsecure.in/5YearsLaw2026/Documents/Prospectus%20for%205%20Year%20B.A.LL.B.%20%26%203%20Year%20LL.B.%20Degree%20Courses%20%28Affiliated%20Law%20Colleges%29%20-%202026-2027%20.pdf",
+      "sourcePage": "Printed page 8",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated-college admission",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "private-thangapazham",
+      "collegeCode": null,
+      "collegeName": "S. Thangapazham Law College, Tenkasi",
+      "collegeType": "Private",
+      "district": "Tenkasi",
+      "city": "Vasudevanallur, Tenkasi",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [
+        "5-Year B.A. LL.B.",
+        "3-Year LL.B."
+      ],
+      "courseOfferings": [
+        {
+          "course": "5-Year B.A. LL.B.",
+          "sanctionedIntake": 78,
+          "academicYear": "2026-2027",
+          "seatStatus": "Provisional; subject to annual affiliation extension and Bar Council of India approval"
+        },
+        {
+          "course": "3-Year LL.B.",
+          "sanctionedIntake": 78,
+          "academicYear": "2026-2027",
+          "seatStatus": "Provisional; subject to annual affiliation extension and Bar Council of India approval"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://tndalu.emsecure.in/5YearsLaw2026/Documents/Prospectus%20for%205%20Year%20B.A.LL.B.%20%26%203%20Year%20LL.B.%20Degree%20Courses%20%28Affiliated%20Law%20Colleges%29%20-%202026-2027%20.pdf",
+      "sourcePage": "Printed page 9",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated-college admission",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "private-anandam",
+      "collegeCode": null,
+      "collegeName": "Anandam Law College, Thanjavur",
+      "collegeType": "Private",
+      "district": "Thanjavur",
+      "city": "Sengipatti, Thanjavur",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [
+        "5-Year B.A. LL.B.",
+        "3-Year LL.B."
+      ],
+      "courseOfferings": [
+        {
+          "course": "5-Year B.A. LL.B.",
+          "sanctionedIntake": 78,
+          "academicYear": "2026-2027",
+          "seatStatus": "Provisional; subject to annual affiliation extension and Bar Council of India approval"
+        },
+        {
+          "course": "3-Year LL.B.",
+          "sanctionedIntake": 78,
+          "academicYear": "2026-2027",
+          "seatStatus": "Provisional; subject to annual affiliation extension and Bar Council of India approval"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://tndalu.emsecure.in/5YearsLaw2026/Documents/Prospectus%20for%205%20Year%20B.A.LL.B.%20%26%203%20Year%20LL.B.%20Degree%20Courses%20%28Affiliated%20Law%20Colleges%29%20-%202026-2027%20.pdf",
+      "sourcePage": "Printed page 9",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated-college admission",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "law-annai",
+      "collegeName": "Annai College of Law",
+      "district": "Thanjavur",
+      "city": "Thanjavur District",
+      "collegeType": "Private Affiliated",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [],
+      "courseOfferings": [],
+      "intake": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://www.tndalu.ac.in/affiliated-college",
+      "sourcePage": "Official private college list, item 1",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated private law college; current programme intake pending confirmation",
+      "status": "affiliated_list_verified_programme_details_pending",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "glc-theni",
+      "collegeCode": null,
+      "collegeName": "Government Law College, Theni",
+      "collegeType": "Government",
+      "district": "Theni",
+      "city": "Theni",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [
+        "5-Year B.A. LL.B.",
+        "3-Year LL.B."
+      ],
+      "courseOfferings": [
+        {
+          "course": "5-Year B.A. LL.B.",
+          "sanctionedIntake": 160,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        },
+        {
+          "course": "3-Year LL.B.",
+          "sanctionedIntake": 160,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://tndalu.emsecure.in/5YearsLaw2026/Documents/Prospectus%20for%205%20Year%20B.A.LL.B.%20%26%203%20Year%20LL.B.%20Degree%20Courses%20%28Affiliated%20Law%20Colleges%29%20-%202026-2027%20.pdf",
+      "sourcePage": "Printed page 8",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated-college admission",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "private-thulasi",
+      "collegeCode": null,
+      "collegeName": "Thulasi College of Law for Women, Thoothukudi",
+      "collegeType": "Private",
+      "district": "Thoothukudi",
+      "city": "Srivaikuntam, Thoothukudi",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [
+        "5-Year B.A. LL.B.",
+        "3-Year LL.B."
+      ],
+      "courseOfferings": [
+        {
+          "course": "5-Year B.A. LL.B.",
+          "sanctionedIntake": 78,
+          "academicYear": "2026-2027",
+          "seatStatus": "Provisional; subject to annual affiliation extension and Bar Council of India approval"
+        },
+        {
+          "course": "3-Year LL.B.",
+          "sanctionedIntake": 78,
+          "academicYear": "2026-2027",
+          "seatStatus": "Provisional; subject to annual affiliation extension and Bar Council of India approval"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://tndalu.emsecure.in/5YearsLaw2026/Documents/Prospectus%20for%205%20Year%20B.A.LL.B.%20%26%203%20Year%20LL.B.%20Degree%20Courses%20%28Affiliated%20Law%20Colleges%29%20-%202026-2027%20.pdf",
+      "sourcePage": "Printed page 9",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated-college admission",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "glc-trichy",
+      "collegeCode": null,
       "collegeName": "Government Law College, Tiruchirappalli",
       "collegeType": "Government",
       "district": "Tiruchirappalli",
       "city": "Tiruchirappalli",
-      "university": "TNDALU",
-      "courses": ["B.A. LL.B.", "3-Year LL.B."],
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [
+        "5-Year B.A. LL.B.",
+        "3-Year LL.B."
+      ],
+      "courseOfferings": [
+        {
+          "course": "5-Year B.A. LL.B.",
+          "sanctionedIntake": 160,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        },
+        {
+          "course": "3-Year LL.B.",
+          "sanctionedIntake": 200,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        }
+      ],
       "intake": null,
-      "accreditation": "BCI Approved",
-      "officialWebsite": "https://tndalu.ac.in/",
-      "sourceUrl": "https://tndalu.ac.in/",
+      "accreditation": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://tndalu.emsecure.in/5YearsLaw2026/Documents/Prospectus%20for%205%20Year%20B.A.LL.B.%20%26%203%20Year%20LL.B.%20Degree%20Courses%20%28Affiliated%20Law%20Colleges%29%20-%202026-2027%20.pdf",
+      "sourcePage": "Printed page 7",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated-college admission",
       "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
       "cutoffs": []
     },
     {
-      "id": "law-glc-tvl",
-      "collegeCode": "GLC-TVL",
+      "id": "law-tnnlu",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "collegeName": "Tamil Nadu National Law University (TNNLU)",
+      "collegeType": "National Law University",
+      "district": "Tiruchirappalli",
+      "city": "Navalurkuttapattu, Srirangam, Tiruchirappalli",
+      "university": "Tamil Nadu National Law University",
+      "courses": [
+        "5-Year B.A. LL.B. (Hons.)",
+        "5-Year B.Com. LL.B. (Hons.)"
+      ],
+      "courseOfferings": [
+        {
+          "course": "5-Year B.A. LL.B. (Hons.)",
+          "sanctionedIntake": 60,
+          "academicYear": "2026-2027"
+        },
+        {
+          "course": "5-Year B.Com. LL.B. (Hons.)",
+          "sanctionedIntake": 60,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "intake": null,
+      "accreditation": "UGC included university; BCI recognised Centre for Legal Education",
+      "officialWebsite": "https://www.tnnlu.ac.in/",
+      "sourceUrl": "https://www.tnnlu.ac.in/Course/Undergraduate-Programmes",
+      "sourcePage": "Official TNNLU Undergraduate Programmes and seat distribution",
+      "academicYear": "2026-2027",
+      "admissionRoute": "CLAT",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "glc-tirunelveli",
+      "collegeCode": null,
       "collegeName": "Government Law College, Tirunelveli",
       "collegeType": "Government",
       "district": "Tirunelveli",
       "city": "Tirunelveli",
-      "university": "TNDALU",
-      "courses": ["B.A. LL.B.", "3-Year LL.B."],
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [
+        "5-Year B.A. LL.B.",
+        "3-Year LL.B."
+      ],
+      "courseOfferings": [
+        {
+          "course": "5-Year B.A. LL.B.",
+          "sanctionedIntake": 160,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        },
+        {
+          "course": "3-Year LL.B.",
+          "sanctionedIntake": 200,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        }
+      ],
       "intake": null,
-      "accreditation": "BCI Approved",
-      "officialWebsite": "https://tndalu.ac.in/",
-      "sourceUrl": "https://tndalu.ac.in/",
+      "accreditation": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://tndalu.emsecure.in/5YearsLaw2026/Documents/Prospectus%20for%205%20Year%20B.A.LL.B.%20%26%203%20Year%20LL.B.%20Degree%20Courses%20%28Affiliated%20Law%20Colleges%29%20-%202026-2027%20.pdf",
+      "sourcePage": "Printed page 7",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated-college admission",
       "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
       "cutoffs": []
+    },
+    {
+      "id": "private-kmc",
+      "collegeCode": null,
+      "collegeName": "KMC College of Law, Tiruppur",
+      "collegeType": "Private",
+      "district": "Tiruppur",
+      "city": "Perumanallur, Tiruppur",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [
+        "5-Year B.A. LL.B.",
+        "3-Year LL.B."
+      ],
+      "courseOfferings": [
+        {
+          "course": "5-Year B.A. LL.B.",
+          "sanctionedIntake": 117,
+          "academicYear": "2026-2027",
+          "seatStatus": "Provisional; subject to annual affiliation extension and Bar Council of India approval"
+        },
+        {
+          "course": "3-Year LL.B.",
+          "sanctionedIntake": 117,
+          "academicYear": "2026-2027",
+          "seatStatus": "Provisional; subject to annual affiliation extension and Bar Council of India approval"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://tndalu.emsecure.in/5YearsLaw2026/Documents/Prospectus%20for%205%20Year%20B.A.LL.B.%20%26%203%20Year%20LL.B.%20Degree%20Courses%20%28Affiliated%20Law%20Colleges%29%20-%202026-2027%20.pdf",
+      "sourcePage": "Printed page 9",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated-college admission",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "glc-pattaraiperumpudur",
+      "collegeCode": null,
+      "collegeName": "Chennai Dr. Ambedkar Government Law College, Pattaraiperumpudur",
+      "collegeType": "Government",
+      "district": "Tiruvallur",
+      "city": "Pattaraiperumpudur",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [
+        "5-Year B.A. LL.B.",
+        "3-Year LL.B."
+      ],
+      "courseOfferings": [
+        {
+          "course": "5-Year B.A. LL.B.",
+          "sanctionedIntake": 120,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        },
+        {
+          "course": "3-Year LL.B.",
+          "sanctionedIntake": 161,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://tndalu.emsecure.in/5YearsLaw2026/Documents/Prospectus%20for%205%20Year%20B.A.LL.B.%20%26%203%20Year%20LL.B.%20Degree%20Courses%20%28Affiliated%20Law%20Colleges%29%20-%202026-2027%20.pdf",
+      "sourcePage": "Printed page 6",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated-college admission",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "private-skp",
+      "collegeCode": null,
+      "collegeName": "SKP Law College, Tiruvannamalai",
+      "collegeType": "Private",
+      "district": "Tiruvannamalai",
+      "city": "Chinnakangiyanur, Tiruvannamalai",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [
+        "5-Year B.A. LL.B.",
+        "3-Year LL.B."
+      ],
+      "courseOfferings": [
+        {
+          "course": "5-Year B.A. LL.B.",
+          "sanctionedIntake": 78,
+          "academicYear": "2026-2027",
+          "seatStatus": "Provisional; subject to annual affiliation extension and Bar Council of India approval"
+        },
+        {
+          "course": "3-Year LL.B.",
+          "sanctionedIntake": 78,
+          "academicYear": "2026-2027",
+          "seatStatus": "Provisional; subject to annual affiliation extension and Bar Council of India approval"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://tndalu.emsecure.in/5YearsLaw2026/Documents/Prospectus%20for%205%20Year%20B.A.LL.B.%20%26%203%20Year%20LL.B.%20Degree%20Courses%20%28Affiliated%20Law%20Colleges%29%20-%202026-2027%20.pdf",
+      "sourcePage": "Printed page 9",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated-college admission",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "glc-vellore",
+      "collegeCode": null,
+      "collegeName": "Government Law College, Vellore",
+      "collegeType": "Government",
+      "district": "Vellore",
+      "city": "Vellore",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [
+        "5-Year B.A. LL.B.",
+        "3-Year LL.B."
+      ],
+      "courseOfferings": [
+        {
+          "course": "5-Year B.A. LL.B.",
+          "sanctionedIntake": 160,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        },
+        {
+          "course": "3-Year LL.B.",
+          "sanctionedIntake": 160,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://tndalu.emsecure.in/5YearsLaw2026/Documents/Prospectus%20for%205%20Year%20B.A.LL.B.%20%26%203%20Year%20LL.B.%20Degree%20Courses%20%28Affiliated%20Law%20Colleges%29%20-%202026-2027%20.pdf",
+      "sourcePage": "Printed page 8",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated-college admission",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "glc-villupuram",
+      "collegeCode": null,
+      "collegeName": "Government Law College, Villupuram",
+      "collegeType": "Government",
+      "district": "Viluppuram",
+      "city": "Villupuram",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [
+        "5-Year B.A. LL.B.",
+        "3-Year LL.B."
+      ],
+      "courseOfferings": [
+        {
+          "course": "5-Year B.A. LL.B.",
+          "sanctionedIntake": 160,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        },
+        {
+          "course": "3-Year LL.B.",
+          "sanctionedIntake": 160,
+          "academicYear": "2026-2027",
+          "seatStatus": "As listed in TNDALU 2026-2027 admission information bulletin"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://tndalu.emsecure.in/5YearsLaw2026/Documents/Prospectus%20for%205%20Year%20B.A.LL.B.%20%26%203%20Year%20LL.B.%20Degree%20Courses%20%28Affiliated%20Law%20Colleges%29%20-%202026-2027%20.pdf",
+      "sourcePage": "Printed page 8",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated-college admission",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "private-saraswathy",
+      "collegeCode": null,
+      "collegeName": "Saraswathy Law College, Tindivanam",
+      "collegeType": "Private",
+      "district": "Viluppuram",
+      "city": "Tindivanam",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [
+        "5-Year B.A. LL.B.",
+        "3-Year LL.B."
+      ],
+      "courseOfferings": [
+        {
+          "course": "5-Year B.A. LL.B.",
+          "sanctionedIntake": 78,
+          "academicYear": "2026-2027",
+          "seatStatus": "Provisional; subject to annual affiliation extension and Bar Council of India approval"
+        },
+        {
+          "course": "3-Year LL.B.",
+          "sanctionedIntake": 78,
+          "academicYear": "2026-2027",
+          "seatStatus": "Provisional; subject to annual affiliation extension and Bar Council of India approval"
+        }
+      ],
+      "intake": null,
+      "accreditation": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://tndalu.emsecure.in/5YearsLaw2026/Documents/Prospectus%20for%205%20Year%20B.A.LL.B.%20%26%203%20Year%20LL.B.%20Degree%20Courses%20%28Affiliated%20Law%20Colleges%29%20-%202026-2027%20.pdf",
+      "sourcePage": "Printed page 9",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated-college admission",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    }
+  ],
+  "sourceReferences": [
+    {
+      "academicYear": "2026-2027",
+      "sourceUrl": "https://tndalu.emsecure.in/5YearsLaw2026/Documents/Prospectus%20for%205%20Year%20B.A.LL.B.%20%26%203%20Year%20LL.B.%20Degree%20Courses%20%28Affiliated%20Law%20Colleges%29%20-%202026-2027%20.pdf",
+      "sourceTitle": "TNDALU Information Bulletin 2026-2027 – Affiliated Law Colleges",
+      "sourcePages": "Printed pages 5-9 and 38-40",
+      "verifiedAt": "2027-01-02"
+    },
+    {
+      "academicYear": "2026-2027",
+      "sourceUrl": "https://tndalu.ac.in/storage/cms/6a4231e7763c0.pdf",
+      "sourceTitle": "TNDALU 2026-2027 admission notification – 3-year LL.B. and SOEL",
+      "verifiedAt": "2027-01-02"
+    },
+    {
+      "academicYear": "2026-2027",
+      "sourceUrl": "https://www.tnnlu.ac.in/Course/Undergraduate-Programmes",
+      "sourceTitle": "TNNLU Official Undergraduate Programmes and seat information",
+      "verifiedAt": "2027-01-02"
+    },
+    {
+      "academicYear": "2026-2027",
+      "sourceUrl": "https://www.tndalu.ac.in/affiliated-college",
+      "sourceTitle": "TNDALU official current affiliated college directory (15 government, 14 private)",
+      "verifiedAt": "2027-01-02"
     }
   ]
 }

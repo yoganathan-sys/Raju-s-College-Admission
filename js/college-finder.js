@@ -13,19 +13,50 @@
 
   function buildDistrictNormalizer(districtsList) {
     const map = {};
+    const aliasesByName = {};
     (districtsList || []).forEach((d) => {
       const canonical = d.name;
       map[canonical.toLowerCase().trim()] = canonical;
       map[d.id.toLowerCase().trim()] = canonical;
+      aliasesByName[canonical] = [canonical, d.id, ...(d.aliases || [])].filter(Boolean);
       (d.aliases || []).forEach((alias) => {
         map[alias.toLowerCase().trim()] = canonical;
       });
     });
-    return function normalizeDistrict(raw) {
+    const normalizeDistrict = function (raw) {
       if (!raw) return '';
       const key = String(raw).toLowerCase().replace(/[.,]/g, '').replace(/\s+/g, ' ').trim();
       return map[key] || String(raw).trim();
     };
+    normalizeDistrict.aliasesFor = (district) => aliasesByName[district] || [district];
+    return normalizeDistrict;
+  }
+
+  function normalizeSearchText(value) {
+    return String(value || '')
+      .normalize('NFKD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase()
+      .replace(/&/g, ' and ')
+      .replace(/[^a-z0-9]+/g, ' ')
+      .trim()
+      .replace(/\s+/g, ' ');
+  }
+
+  function getCollegeCourses(college) {
+    const listed = Array.isArray(college.courses) ? college.courses : [];
+    const offerings = Array.isArray(college.courseOfferings) ? college.courseOfferings : [];
+    return Array.from(new Set([
+      ...listed,
+      ...offerings.map((o) => o && (o.course || o.programme || o.program)).filter(Boolean),
+    ]));
+  }
+
+  function matchesAllSearchTerms(query, fields) {
+    const queryTerms = normalizeSearchText(query).split(' ').filter(Boolean);
+    if (!queryTerms.length) return true;
+    const haystack = normalizeSearchText(fields.join(' '));
+    return queryTerms.every((term) => haystack.includes(term));
   }
 
   function initCollegeFinder(root) {
@@ -51,10 +82,11 @@
         const colleges = (Array.isArray(data.colleges) ? data.colleges : []).map((c) => ({
           ...c,
           canonicalDistrict: normalizeDistrict(c.district),
+          searchableCourses: getCollegeCourses(c),
         }));
 
         const allTypes = Array.from(new Set(colleges.map((c) => c.collegeType).filter(Boolean))).sort();
-        const allCourses = Array.from(new Set(colleges.flatMap((c) => c.courses || []))).sort();
+        const allCourses = Array.from(new Set(colleges.flatMap((c) => c.searchableCourses))).sort();
         const cutoffCount = colleges.filter((c) => Array.isArray(c.cutoffs) && c.cutoffs.length > 0).length;
         const verifiedCodeCount = colleges.filter((c) => Boolean(c.officialCounsellingCode)).length;
 
@@ -72,13 +104,14 @@
         };
 
         function getFiltered() {
-          const qRaw = state.query.trim().toLowerCase();
+          const qRaw = state.query.trim();
           const qNormalizedDistrict = qRaw ? normalizeDistrict(qRaw).toLowerCase() : '';
           let list = colleges.filter((c) => {
             if (state.district !== 'all' && c.canonicalDistrict !== state.district) return false;
             if (state.type !== 'all' && c.collegeType !== state.type) return false;
-            if (state.course !== 'all' && !(c.courses || []).includes(state.course)) return false;
+            if (state.course !== 'all' && !c.searchableCourses.includes(state.course)) return false;
             if (qRaw) {
+              const districtAliases = normalizeDistrict.aliasesFor(c.canonicalDistrict);
               const hay = [
                 c.collegeName,
                 c.officialCounsellingCode || '',
@@ -88,10 +121,13 @@
                 c.city,
                 c.university,
                 c.collegeType,
-                (c.courses || []).join(' '),
-              ].join(' ').toLowerCase();
-              const districtMatch = c.canonicalDistrict.toLowerCase() === qNormalizedDistrict;
-              if (!hay.includes(qRaw) && !districtMatch) return false;
+                c.admissionRoute || '',
+                ...(Array.isArray(c.aliases) ? c.aliases : []),
+                ...districtAliases,
+                ...c.searchableCourses,
+                ...(Array.isArray(c.courseOfferings) ? c.courseOfferings.map((o) => o.courseCode || '') : []),
+              ].join(' ');
+              if (!matchesAllSearchTerms(qRaw, [hay])) return false;
             }
             return true;
           });
@@ -112,25 +148,46 @@
         }
 
         function getStatusBadge(status) {
-          if (status === 'officially_verified') return '<span class="cf-badge cf-badge-verified">Verified</span>';
+          if (status === 'officially_verified') return '<span class="cf-badge cf-badge-verified">Officially listed</span>';
           if (status === 'historical') return '<span class="cf-badge cf-badge-hist">Historical</span>';
-          return '<span class="cf-badge cf-badge-warn">Needs Verification</span>';
+          if (status === 'official_directory_verified_courses_pending') return '<span class="cf-badge cf-badge-warn">College listed · Courses pending</span>';
+          if (status === 'affiliated_list_verified_programme_details_pending') return '<span class="cf-badge cf-badge-warn">Affiliation listed · Details pending</span>';
+          if (status === 'official_source_imported_needs_review') return '<span class="cf-badge cf-badge-warn">Imported · Review pending</span>';
+          return '<span class="cf-badge cf-badge-warn">Needs verification</span>';
         }
 
         function getCutoffStatusHtml(college) {
-          if (!college.cutoffs || college.cutoffs.length === 0) {
-            return '<span class="cf-cutoff-na">Official historical cutoff data not available</span>';
+          const records = Array.isArray(college.cutoffs) ? college.cutoffs : [];
+          if (!records.length) {
+            return '<span class="cf-cutoff-na">No verified historical cutoff record available</span>';
           }
-          const latest = college.cutoffs[0];
-          const studentScore = state.score !== '' ? Number(state.score) : null;
-          let label = '';
-          if (studentScore !== null && !Number.isNaN(studentScore) && latest.cutoffValue != null) {
-            const diff = studentScore - Number(latest.cutoffValue);
-            if (diff >= 2) label = '<span class="cf-bench cf-bench-above">Above previous closing benchmark</span>';
-            else if (diff >= -2) label = '<span class="cf-bench cf-bench-near">Near previous closing benchmark</span>';
-            else label = '<span class="cf-bench cf-bench-below">Below previous closing benchmark</span>';
+          if (state.course === 'all') {
+            return `<span class="cf-cutoff-na">${records.length} historical branch/category cutoff records available; select a branch to inspect relevant records.</span>`;
           }
-          return `<div><strong>${escapeHtml(latest.cutoffValue)}</strong> (${escapeHtml(latest.academicYear)} · ${escapeHtml(latest.category || 'OC')}) ${label}</div>`;
+          const selected = normalizeSearchText(state.course);
+          const relevant = records.filter((record) => {
+            const branch = normalizeSearchText(record.branchName || '');
+            return branch && (branch === selected || branch.includes(selected) || selected.includes(branch));
+          });
+          if (!relevant.length) {
+            return '<span class="cf-cutoff-na">No verified cutoff record for this selected branch.</span>';
+          }
+          const years = relevant.map((r) => String(r.academicYear || '')).sort().reverse();
+          const latestYear = years[0];
+          const latestRecords = relevant.filter((r) => String(r.academicYear || '') === latestYear).slice(0, 4);
+          return latestRecords.map((r) => {
+            const score = state.score !== '' ? Number(state.score) : null;
+            let benchmark = '';
+            if (score !== null && Number.isFinite(score) && r.cutoffValue != null) {
+              const difference = score - Number(r.cutoffValue);
+              benchmark = difference >= 2
+                ? '<span class="cf-bench cf-bench-above">Above this historical category benchmark</span>'
+                : difference >= -2
+                  ? '<span class="cf-bench cf-bench-near">Near this historical category benchmark</span>'
+                  : '<span class="cf-bench cf-bench-below">Below this historical category benchmark</span>';
+            }
+            return `<div><strong>${escapeHtml(r.cutoffValue)}</strong> · ${escapeHtml(r.academicYear)} · ${escapeHtml(r.category || 'Category not stated')} ${benchmark}</div>`;
+          }).join('');
         }
 
         function render() {
@@ -156,7 +213,7 @@
                     <td>${escapeHtml(c.collegeName)}</td>
                     <td>${escapeHtml(c.canonicalDistrict)}</td>
                     <td>${escapeHtml(c.collegeType)}</td>
-                    <td>${escapeHtml((c.courses || []).slice(0, 3).join(', '))}${(c.courses || []).length > 3 ? ` +${c.courses.length - 3}` : ''}</td>
+                    <td>${escapeHtml((c.searchableCourses || []).slice(0, 3).join(', '))}${(c.searchableCourses || []).length > 3 ? ` +${c.searchableCourses.length - 3}` : ''}</td>
                     <td>${getCutoffStatusHtml(c)}</td>
                     <td><button type="button" class="btn btn-secondary cf-detail-btn" data-detail="${escapeHtml(c.id)}" style="padding:6px 10px; font-size:0.8rem;">View Details</button></td>
                   </tr>`).join('')}</tbody>
@@ -169,7 +226,7 @@
                   </div>
                   <h3 class="cf-card-title">${escapeHtml(c.collegeName)}</h3>
                   <div class="cf-card-meta">${escapeHtml(c.canonicalDistrict)} · ${escapeHtml(c.collegeType)}</div>
-                  <div class="cf-courses">${(c.courses || []).slice(0, 4).map((crs) => `<span class="cf-chip">${escapeHtml(crs)}</span>`).join('')}${(c.courses || []).length > 4 ? `<span class="cf-chip cf-chip-more">+${c.courses.length - 4} more</span>` : ''}</div>
+                  <div class="cf-courses">${(c.searchableCourses || []).slice(0, 4).map((crs) => `<span class="cf-chip">${escapeHtml(crs)}</span>`).join('')}${(c.searchableCourses || []).length > 4 ? `<span class="cf-chip cf-chip-more">+${c.searchableCourses.length - 4} more</span>` : ''}</div>
                   <div class="cf-cutoff-row">${getCutoffStatusHtml(c)}</div>
                   <div class="cf-card-actions">
                     <button type="button" class="btn btn-primary cf-detail-btn" data-detail="${escapeHtml(c.id)}" style="padding:8px 12px; font-size:0.84rem;">View Details</button>
@@ -204,7 +261,7 @@
                   <p><strong>Approved Intake:</strong> ${detailCollege.intake != null ? escapeHtml(detailCollege.intake) : 'Refer to latest official seat matrix'}</p>
                   <div style="margin:12px 0;">
                     <strong>Courses Offered:</strong>
-                    <div class="cf-courses" style="margin-top:6px;">${(detailCollege.courses || []).map((crs) => `<span class="cf-chip">${escapeHtml(crs)}</span>`).join('')}</div>
+                    <div class="cf-courses" style="margin-top:6px;">${(detailCollege.searchableCourses || getCollegeCourses(detailCollege)).map((crs) => `<span class="cf-chip">${escapeHtml(crs)}</span>`).join('')}</div>
                   </div>
                   <div style="margin:12px 0;">
                     <strong>Historical Cutoff Benchmark:</strong>
@@ -272,9 +329,19 @@
           `;
 
           root.querySelector('[data-role="query"]')?.addEventListener('input', (e) => {
-            state.query = e.target.value; state.page = 1; render();
-            const inp = root.querySelector('[data-role="query"]');
-            if (inp) { inp.focus(); inp.setSelectionRange(state.query.length, state.query.length); }
+            const input = e.target;
+            const selectionStart = input.selectionStart;
+            const selectionEnd = input.selectionEnd;
+            state.query = input.value;
+            state.page = 1;
+            render();
+            const nextInput = root.querySelector('[data-role="query"]');
+            if (nextInput) {
+              nextInput.focus();
+              const start = Math.min(selectionStart ?? state.query.length, state.query.length);
+              const end = Math.min(selectionEnd ?? state.query.length, state.query.length);
+              nextInput.setSelectionRange(start, end);
+            }
           });
           ['course', 'district', 'type', 'sort', 'pageSize'].forEach((role) => {
             root.querySelector(`[data-role="${role}"]`)?.addEventListener('change', (e) => {
@@ -288,7 +355,7 @@
             btn.addEventListener('click', () => { state.view = btn.getAttribute('data-view'); render(); });
           });
           root.querySelector('[data-role="reset"]')?.addEventListener('click', () => {
-            state.query = ''; state.district = 'all'; state.type = 'all'; state.course = 'all'; state.score = ''; state.sort = 'name'; state.page = 1; render();
+            state.query = ''; state.district = 'all'; state.type = 'all'; state.course = 'all'; state.score = ''; state.sort = 'name'; state.page = 1; state.pageSize = DEFAULT_PAGE_SIZE; render();
           });
           root.querySelectorAll('[data-page]').forEach((btn) => {
             btn.addEventListener('click', () => {

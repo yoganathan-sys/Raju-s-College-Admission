@@ -5,120 +5,163 @@
   "officialUrl": "https://tnmedicalselection.net/",
   "metricLabel": "Paramedical Cutoff (out of 200)",
   "metricMax": 200,
-  "dataCoverageNote": "Verified government & participating starter directory. Expand this JSON with the complete 2026–27 / 2027–28 DMER seat matrix when published.",
-  "lastUpdated": "2026-12-30",
+  "dataCoverageNote": "Partial discovery list of six individually named government institutions. Invented DMER-* identifiers have been removed. This is not the complete 2026-27 course-wise DMER participating-college and seat matrix; institution/course availability remains pending official row-level reconciliation.",
+  "lastUpdated": "2027-01-02",
   "colleges": [
     {
       "id": "para-mmc",
-      "collegeCode": "DMER-MMC",
+      "collegeCode": null,
       "collegeName": "Madras Medical College (MMC)",
       "collegeType": "Government",
       "district": "Chennai",
       "city": "Chennai",
       "university": "The Tamil Nadu Dr. M.G.R. Medical University",
-      "courses": ["B.Sc. Nursing", "B.Pharm.", "BPT", "B.Sc. MLT", "B.Sc. Radiography & Imaging", "B.Sc. Cardiac Technology", "B.Sc. Dialysis Technology", "B.Sc. OT & Anaesthesia"],
+      "courses": [
+        "B.Sc. Nursing",
+        "B.Pharm.",
+        "BPT",
+        "B.Sc. MLT",
+        "B.Sc. Radiography & Imaging",
+        "B.Sc. Cardiac Technology",
+        "B.Sc. Dialysis Technology",
+        "B.Sc. OT & Anaesthesia"
+      ],
       "intake": null,
       "accreditation": "Government Medical College",
       "officialWebsite": "https://www.mmc.ac.in/",
       "sourceUrl": "https://tnmedicalselection.net/",
-      "status": "officially_verified",
-      "cutoffs": []
+      "status": "needs_verification",
+      "cutoffs": [],
+      "officialCounsellingCode": null,
+      "codeAuthority": null,
+      "verificationNote": "DMER-* was an internal placeholder rather than an official college code. Reconfirm this institution's course participation and seat count from the current DMER course-wise seat matrix before treating the listing as verified."
     },
     {
       "id": "para-smc",
-      "collegeCode": "DMER-SMC",
+      "collegeCode": null,
       "collegeName": "Stanley Medical College",
       "collegeType": "Government",
       "district": "Chennai",
       "city": "Chennai",
       "university": "The Tamil Nadu Dr. M.G.R. Medical University",
-      "courses": ["B.Sc. Nursing", "B.Sc. MLT", "B.Sc. Radiography & Imaging", "B.Sc. Cardiac Technology", "B.Sc. Dialysis Technology", "B.Sc. OT & Anaesthesia"],
+      "courses": [
+        "B.Sc. Nursing",
+        "B.Sc. MLT",
+        "B.Sc. Radiography & Imaging",
+        "B.Sc. Cardiac Technology",
+        "B.Sc. Dialysis Technology",
+        "B.Sc. OT & Anaesthesia"
+      ],
       "intake": null,
       "accreditation": "Government Medical College",
       "officialWebsite": "https://www.stanleymedicalcollege.in/",
       "sourceUrl": "https://tnmedicalselection.net/",
-      "status": "officially_verified",
-      "cutoffs": []
+      "status": "needs_verification",
+      "cutoffs": [],
+      "officialCounsellingCode": null,
+      "codeAuthority": null,
+      "verificationNote": "DMER-* was an internal placeholder rather than an official college code. Reconfirm this institution's course participation and seat count from the current DMER course-wise seat matrix before treating the listing as verified."
     },
     {
       "id": "para-mmc-mdu",
-      "collegeCode": "DMER-MDU",
+      "collegeCode": null,
       "collegeName": "Madurai Medical College",
       "collegeType": "Government",
       "district": "Madurai",
       "city": "Madurai",
       "university": "The Tamil Nadu Dr. M.G.R. Medical University",
-      "courses": ["B.Sc. Nursing", "B.Pharm.", "B.Sc. MLT", "B.Sc. Radiography & Imaging", "B.Sc. Cardiac Technology"],
+      "courses": [
+        "B.Sc. Nursing",
+        "B.Pharm.",
+        "B.Sc. MLT",
+        "B.Sc. Radiography & Imaging",
+        "B.Sc. Cardiac Technology"
+      ],
       "intake": null,
       "accreditation": "Government Medical College",
       "officialWebsite": "https://tnmedicalselection.net/",
       "sourceUrl": "https://tnmedicalselection.net/",
-      "status": "officially_verified",
-      "cutoffs": []
+      "status": "needs_verification",
+      "cutoffs": [],
+      "officialCounsellingCode": null,
+      "codeAuthority": null,
+      "verificationNote": "DMER-* was an internal placeholder rather than an official college code. Reconfirm this institution's course participation and seat count from the current DMER course-wise seat matrix before treating the listing as verified."
     },
     {
       "id": "para-cmc",
-      "collegeCode": "DMER-CBE",
+      "collegeCode": null,
       "collegeName": "Coimbatore Medical College",
       "collegeType": "Government",
       "district": "Coimbatore",
       "city": "Coimbatore",
       "university": "The Tamil Nadu Dr. M.G.R. Medical University",
-      "courses": ["B.Sc. Nursing", "B.Sc. MLT", "B.Sc. Dialysis Technology", "B.Sc. OT & Anaesthesia"],
+      "courses": [
+        "B.Sc. Nursing",
+        "B.Sc. MLT",
+        "B.Sc. Dialysis Technology",
+        "B.Sc. OT & Anaesthesia"
+      ],
       "intake": null,
       "accreditation": "Government Medical College",
       "officialWebsite": "https://tnmedicalselection.net/",
       "sourceUrl": "https://tnmedicalselection.net/",
-      "status": "officially_verified",
-      "cutoffs": []
+      "status": "needs_verification",
+      "cutoffs": [],
+      "officialCounsellingCode": null,
+      "codeAuthority": null,
+      "verificationNote": "DMER-* was an internal placeholder rather than an official college code. Reconfirm this institution's course participation and seat count from the current DMER course-wise seat matrix before treating the listing as verified."
     },
     {
       "id": "para-tmc",
-      "collegeCode": "DMER-TNJ",
+      "collegeCode": null,
       "collegeName": "Thanjavur Medical College",
       "collegeType": "Government",
       "district": "Thanjavur",
       "city": "Thanjavur",
       "university": "The Tamil Nadu Dr. M.G.R. Medical University",
-      "courses": ["B.Sc. Nursing", "B.Sc. MLT", "B.Sc. Radiography & Imaging"],
+      "courses": [
+        "B.Sc. Nursing",
+        "B.Sc. MLT",
+        "B.Sc. Radiography & Imaging"
+      ],
       "intake": null,
       "accreditation": "Government Medical College",
       "officialWebsite": "https://tnmedicalselection.net/",
       "sourceUrl": "https://tnmedicalselection.net/",
-      "status": "officially_verified",
-      "cutoffs": []
+      "status": "needs_verification",
+      "cutoffs": [],
+      "officialCounsellingCode": null,
+      "codeAuthority": null,
+      "verificationNote": "DMER-* was an internal placeholder rather than an official college code. Reconfirm this institution's course participation and seat count from the current DMER course-wise seat matrix before treating the listing as verified."
     },
     {
       "id": "para-gcop-mdu",
-      "collegeCode": "DMER-GCOP",
+      "collegeCode": null,
       "collegeName": "Government College of Physiotherapy",
       "collegeType": "Government",
       "district": "Tiruchirappalli",
       "city": "Tiruchirappalli",
       "university": "The Tamil Nadu Dr. M.G.R. Medical University",
-      "courses": ["BPT"],
+      "courses": [
+        "BPT"
+      ],
       "intake": null,
       "accreditation": "Government Institution",
       "officialWebsite": "https://tnmedicalselection.net/",
       "sourceUrl": "https://tnmedicalselection.net/",
-      "status": "officially_verified",
-      "cutoffs": []
-    },
-    {
-      "id": "para-kg-ahs",
-      "collegeCode": "DMER-PRIV",
-      "collegeName": "Government-Quota Self-Financing Colleges (DMER List)",
-      "collegeType": "Private (Govt. Quota)",
-      "district": "Across Tamil Nadu",
-      "city": "Various",
-      "university": "The Tamil Nadu Dr. M.G.R. Medical University",
-      "courses": ["B.Sc. Nursing", "B.Pharm.", "BPT", "B.Optom.", "B.O.T.", "B.ASLP", "B.Sc. MLT", "B.Sc. Cardiac Technology", "B.Sc. Dialysis Technology"],
-      "intake": null,
-      "accreditation": "Verify in DMER prospectus",
-      "officialWebsite": "https://tnmedicalselection.net/",
-      "sourceUrl": "https://tnmedicalselection.net/",
       "status": "needs_verification",
-      "cutoffs": []
+      "cutoffs": [],
+      "officialCounsellingCode": null,
+      "codeAuthority": null,
+      "verificationNote": "DMER-* was an internal placeholder rather than an official college code. Reconfirm this institution's course participation and seat count from the current DMER course-wise seat matrix before treating the listing as verified."
+    }
+  ],
+  "sourceReferences": [
+    {
+      "academicYear": "2026-2027",
+      "sourceUrl": "https://tnmedicalselection.net/Notification.aspx",
+      "sourceTitle": "Tamil Nadu Medical Selection Committee official notifications and 2026-27 prospectuses",
+      "verifiedAt": "2027-01-02"
     }
   ]
 }

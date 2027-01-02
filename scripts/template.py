@@ -444,9 +444,9 @@ def render_page(data: dict) -> str:
       </div>
     </div>
   </footer>
-  <script src="../assets/js/guide.js?v=7"></script>
-  <script src="../js/admission-calendar.js?v=7"></script>
-  <script src="../js/college-finder.js?v=7"></script>
+  <script src="../assets/js/guide.js?v=8"></script>
+  <script src="../js/admission-calendar.js?v=8"></script>
+  <script src="../js/college-finder.js?v=8"></script>
 </body>
 </html>
 """

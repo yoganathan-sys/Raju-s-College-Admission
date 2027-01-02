@@ -1,0 +1,69 @@
+{
+  "academicYear": "2026-2027",
+  "lastReviewed": "2027-01-01",
+  "policy": "Only import institutions and course offerings explicitly listed in the cited official source. Do not invent college codes, course availability, intake, district, recognition, or website. Keep admission-route scope explicit. A source register is not proof that every record has been imported.",
+  "departments": {
+    "agriculture": {
+      "authority": "Tamil Nadu Agricultural University",
+      "sourceUrl": "https://ucanapplym.s3.ap-south-1.amazonaws.com/TNAU%20UG%20Brochure%202026-2027%20-%20%2813.05.2026%29.pdf",
+      "landingUrl": "https://tnau.ucanapply.com/",
+      "sourceTitle": "TNAU UG Information Brochure 2026-27",
+      "sourceType": "official_pdf",
+      "scope": "Constituent and affiliated colleges with programme-wise undergraduate offerings and sanctioned strength.",
+      "expectedScopeNote": "The university admission announcement states 18 constituent and 28 affiliated colleges across 14 undergraduate programmes. The brochure's individual course tables must be reconciled by unique institution; do not assume every college offers every course.",
+      "status": "source_identified_import_pending"
+    },
+    "arts-science": {
+      "authority": "TNGASA / Directorate of Collegiate Education",
+      "sourceUrl": "https://static.tneaonline.org/docs/arts/District-wise-college-list.pdf",
+      "landingUrl": "https://www.tngasa.in/",
+      "additionalSourceUrl": "https://tndce.tn.gov.in/Home",
+      "sourceTitle": "TNGASA UG Admissions 2026 District-wise Colleges",
+      "sourceType": "official_pdf",
+      "scope": "Institutions included in the published TNGASA district-wise UG list. DCE directory records outside TNGASA must be separately labelled and must not be presented as TNGASA counselling participants.",
+      "status": "source_identified_import_pending"
+    },
+    "law": {
+      "authority": "Tamil Nadu Dr. Ambedkar Law University",
+      "sourceUrl": "https://www.tndalu.ac.in/affiliated-college",
+      "landingUrl": "https://www.tndalu.ac.in/",
+      "sourceTitle": "TNDALU Affiliated Colleges",
+      "sourceType": "official_html",
+      "scope": "Current government and private affiliated college lists. University School of Excellence in Law and TNNLU admission route must be represented separately.",
+      "additionalSourceUrl": "https://tnnlu.ac.in/",
+      "status": "source_identified_import_pending"
+    },
+    "medical": {
+      "authority": "Tamil Nadu Medical Selection Committee / NMC / MCC / DCI",
+      "sourceUrl": "https://tnmedicalselection.net/Notification.aspx",
+      "landingUrl": "https://tnmedicalselection.net/",
+      "additionalSourceUrls": [
+        "https://www.nmc.org.in/",
+        "https://www.mcc.nic.in/",
+        "https://www.dciindia.gov.in/"
+      ],
+      "sourceTitle": "2026-27 MBBS/BDS counselling notifications and vacancy/seat matrices",
+      "sourceType": "official_portal_and_pdf",
+      "scope": "MBBS and BDS institutions relevant to each separate state counselling, MCC AIQ and deemed-university admission route. Preserve quota distinctions without duplicating institutions.",
+      "status": "source_identified_import_pending"
+    },
+    "paramedical": {
+      "authority": "Tamil Nadu Directorate of Medical Education and Research / Selection Committee",
+      "sourceUrl": "https://tnmedicalselection.net/Notification.aspx",
+      "landingUrl": "https://tnmedicalselection.net/",
+      "sourceTitle": "2026-27 Allied and Healthcare UG, Nursing, Pharmacy and related prospectuses and seat matrices",
+      "sourceType": "official_portal_and_pdf",
+      "scope": "Import separate course-wise participating institution rows from the correct prospectus/seat matrix. Do not infer that a college offers all allied courses.",
+      "status": "source_identified_import_pending"
+    },
+    "veterinary": {
+      "authority": "Tamil Nadu Veterinary and Animal Sciences University",
+      "sourceUrl": "https://www.adm.tanuvas.ac.in/menudoc/New%20Doc/TANUVAS%20UG%20Prospectus%2022.05.2026.pdf",
+      "landingUrl": "https://www.tanuvas.ac.in/ce_ug.php",
+      "sourceTitle": "TANUVAS UG Prospectus 2026-27",
+      "sourceType": "official_pdf",
+      "scope": "Constituent campuses and affiliated institute only where included for the relevant undergraduate programmes; preserve course-to-campus mapping and seat counts.",
+      "status": "source_identified_import_pending"
+    }
+  }
+}

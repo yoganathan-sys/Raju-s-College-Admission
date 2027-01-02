@@ -3,106 +3,2620 @@
   "label": "Medical Admissions (NEET UG)",
   "authority": "TN Medical Selection Committee / MCC",
   "officialUrl": "https://tnmedicalselection.net/",
-  "metricLabel": "NEET UG Score (out of 720)",
+  "metricLabel": "NEET UG score (out of 720)",
   "metricMax": 720,
-  "dataCoverageNote": "Verified starter directory of Tamil Nadu government medical/dental institutions. Expand with NMC-verified private & deemed colleges and official closing ranks.",
-  "lastUpdated": "2026-12-30",
+  "dataCoverageNote": "NMC AY 2026-27 MBBS seat matrix as on 18.09.2026: 37 government colleges (5,349 approved seats) and 41 private colleges (8,950 approved seats), 78 institutions and 14,299 MBBS seats. The NMC New Establishment line is retained separately as a needs-verification record without a fabricated code or district. BDS is not complete in this MBBS source and requires a separate DCI/TN counselling import.",
+  "lastUpdated": "2027-01-02",
   "colleges": [
     {
-      "id": "med-mmc",
-      "collegeCode": "NMC-MMC",
-      "collegeName": "Madras Medical College (MMC)",
+      "id": "nmc-tn-006-g-1",
+      "collegeCode": "TN/006/G/1",
+      "officialCounsellingCode": "TN/006/G/1",
+      "nmcSerialNumber": 549,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Chengalpattu Medical College, Chengalpattu",
       "collegeType": "Government",
-      "district": "Chennai",
-      "city": "Chennai",
-      "university": "The Tamil Nadu Dr. M.G.R. Medical University",
-      "courses": ["MBBS"],
-      "intake": null,
-      "accreditation": "NMC Recognised · AIQ 15% + State 85%",
-      "officialWebsite": "https://www.mmc.ac.in/",
-      "sourceUrl": "https://tnmedicalselection.net/",
+      "district": "Chengalpattu",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 100,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 100,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 549",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
       "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
       "cutoffs": []
     },
     {
-      "id": "med-smc",
-      "collegeCode": "NMC-SMC",
-      "collegeName": "Stanley Medical College",
-      "collegeType": "Government",
-      "district": "Chennai",
-      "city": "Chennai",
-      "university": "The Tamil Nadu Dr. M.G.R. Medical University",
-      "courses": ["MBBS"],
-      "intake": null,
-      "accreditation": "NMC Recognised · AIQ 15% + State 85%",
-      "officialWebsite": "https://www.stanleymedicalcollege.in/",
-      "sourceUrl": "https://tnmedicalselection.net/",
-      "status": "officially_verified",
-      "cutoffs": []
-    },
-    {
-      "id": "med-kmc",
-      "collegeCode": "NMC-KMC",
-      "collegeName": "Kilpauk Medical College",
-      "collegeType": "Government",
-      "district": "Chennai",
-      "city": "Chennai",
-      "university": "The Tamil Nadu Dr. M.G.R. Medical University",
-      "courses": ["MBBS"],
-      "intake": null,
-      "accreditation": "NMC Recognised · AIQ 15% + State 85%",
-      "officialWebsite": "https://tnmedicalselection.net/",
-      "sourceUrl": "https://tnmedicalselection.net/",
-      "status": "officially_verified",
-      "cutoffs": []
-    },
-    {
-      "id": "med-mdu",
-      "collegeCode": "NMC-MDU",
-      "collegeName": "Madurai Medical College",
-      "collegeType": "Government",
-      "district": "Madurai",
-      "city": "Madurai",
-      "university": "The Tamil Nadu Dr. M.G.R. Medical University",
-      "courses": ["MBBS"],
-      "intake": null,
-      "accreditation": "NMC Recognised · AIQ 15% + State 85%",
-      "officialWebsite": "https://tnmedicalselection.net/",
-      "sourceUrl": "https://tnmedicalselection.net/",
-      "status": "officially_verified",
-      "cutoffs": []
-    },
-    {
-      "id": "med-cbe",
-      "collegeCode": "NMC-CBE",
-      "collegeName": "Coimbatore Medical College",
+      "id": "nmc-tn-009-g-1",
+      "collegeCode": "TN/009/G/1",
+      "officialCounsellingCode": "TN/009/G/1",
+      "nmcSerialNumber": 550,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Coimbatore Medical College, Coimbatore",
       "collegeType": "Government",
       "district": "Coimbatore",
-      "city": "Coimbatore",
-      "university": "The Tamil Nadu Dr. M.G.R. Medical University",
-      "courses": ["MBBS"],
-      "intake": null,
-      "accreditation": "NMC Recognised · AIQ 15% + State 85%",
-      "officialWebsite": "https://tnmedicalselection.net/",
-      "sourceUrl": "https://tnmedicalselection.net/",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 200,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 200,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 550",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
       "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-012-g-1",
+      "collegeCode": "TN/012/G/1",
+      "officialCounsellingCode": "TN/012/G/1",
+      "nmcSerialNumber": 551,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "ESIC Medical College & PGIMSR, K.K. Nagar, Chennai",
+      "collegeType": "Government",
+      "district": "Chennai",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 149,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 149,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 551",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-014-g-1",
+      "collegeCode": "TN/014/G/1",
+      "officialCounsellingCode": "TN/014/G/1",
+      "nmcSerialNumber": 552,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Government Dharmapuri Medical College, Dharmapuri",
+      "collegeType": "Government",
+      "district": "Dharmapuri",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 100,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 100,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 552",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-015-g-1",
+      "collegeCode": "TN/015/G/1",
+      "officialCounsellingCode": "TN/015/G/1",
+      "nmcSerialNumber": 553,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Government Erode Medical College & Hospital, Perundurai (Formerly IRT Perundurai Medical College)",
+      "collegeType": "Government",
+      "district": "Erode",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 100,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 100,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 553",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-016-g-1",
+      "collegeCode": "TN/016/G/1",
+      "officialCounsellingCode": "TN/016/G/1",
+      "nmcSerialNumber": 554,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Government Medical College & ESIC Hospital, Coimbatore",
+      "collegeType": "Government",
+      "district": "Coimbatore",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 100,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 100,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 554",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-017-g-1",
+      "collegeCode": "TN/017/G/1",
+      "officialCounsellingCode": "TN/017/G/1",
+      "nmcSerialNumber": 555,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Government Medical College, Ariyalur",
+      "collegeType": "Government",
+      "district": "Ariyalur",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 150,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 150,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 555",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-018-g-1",
+      "collegeCode": "TN/018/G/1",
+      "officialCounsellingCode": "TN/018/G/1",
+      "nmcSerialNumber": 556,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Government Medical College, Dindigul",
+      "collegeType": "Government",
+      "district": "Dindigul",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 150,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 150,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 556",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-019-g-1",
+      "collegeCode": "TN/019/G/1",
+      "officialCounsellingCode": "TN/019/G/1",
+      "nmcSerialNumber": 557,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Government Medical College, Kallakurichi",
+      "collegeType": "Government",
+      "district": "Kallakurichi",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 150,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 150,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 557",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-020-g-1",
+      "collegeCode": "TN/020/G/1",
+      "officialCounsellingCode": "TN/020/G/1",
+      "nmcSerialNumber": 558,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Government Medical College, Karur",
+      "collegeType": "Government",
+      "district": "Karur",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 150,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 150,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 558",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-021-g-1",
+      "collegeCode": "TN/021/G/1",
+      "officialCounsellingCode": "TN/021/G/1",
+      "nmcSerialNumber": 559,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Government Medical College, Krishnagiri",
+      "collegeType": "Government",
+      "district": "Krishnagiri",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 150,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 150,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 559",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-022-g-1",
+      "collegeCode": "TN/022/G/1",
+      "officialCounsellingCode": "TN/022/G/1",
+      "nmcSerialNumber": 560,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Government Medical College, Nagapattinam",
+      "collegeType": "Government",
+      "district": "Nagapattinam",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 150,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 150,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 560",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-023-g-1",
+      "collegeCode": "TN/023/G/1",
+      "officialCounsellingCode": "TN/023/G/1",
+      "nmcSerialNumber": 561,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Government Medical College, Namakkal",
+      "collegeType": "Government",
+      "district": "Namakkal",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 150,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 150,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 561",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-024-g-1",
+      "collegeCode": "TN/024/G/1",
+      "officialCounsellingCode": "TN/024/G/1",
+      "nmcSerialNumber": 562,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Government Medical College, Omandurar, Chennai",
+      "collegeType": "Government",
+      "district": "Chennai",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 100,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 100,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 562",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-025-g-1",
+      "collegeCode": "TN/025/G/1",
+      "officialCounsellingCode": "TN/025/G/1",
+      "nmcSerialNumber": 563,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Government Medical College, Pudukkottai",
+      "collegeType": "Government",
+      "district": "Pudukkottai",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 150,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 150,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 563",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-026-g-1",
+      "collegeCode": "TN/026/G/1",
+      "officialCounsellingCode": "TN/026/G/1",
+      "nmcSerialNumber": 564,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Government Medical College, Ramanathapuram",
+      "collegeType": "Government",
+      "district": "Ramanathapuram",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 100,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 100,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 564",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-027-g-1",
+      "collegeCode": "TN/027/G/1",
+      "officialCounsellingCode": "TN/027/G/1",
+      "nmcSerialNumber": 565,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Government Medical College, The Nilgiris",
+      "collegeType": "Government",
+      "district": "The Nilgiris",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 150,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 150,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 565",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-028-g-1",
+      "collegeCode": "TN/028/G/1",
+      "officialCounsellingCode": "TN/028/G/1",
+      "nmcSerialNumber": 566,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Government Medical College, Tiruvallur",
+      "collegeType": "Government",
+      "district": "Tiruvallur",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 150,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 150,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 566",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-029-g-1",
+      "collegeCode": "TN/029/G/1",
+      "officialCounsellingCode": "TN/029/G/1",
+      "nmcSerialNumber": 567,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Government Medical College, Tiruppur",
+      "collegeType": "Government",
+      "district": "Tiruppur",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 150,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 150,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 567",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-030-g-1",
+      "collegeCode": "TN/030/G/1",
+      "officialCounsellingCode": "TN/030/G/1",
+      "nmcSerialNumber": 568,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Government Medical College, Virudhunagar",
+      "collegeType": "Government",
+      "district": "Virudhunagar",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 150,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 150,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 568",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-031-g-1",
+      "collegeCode": "TN/031/G/1",
+      "officialCounsellingCode": "TN/031/G/1",
+      "nmcSerialNumber": 569,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Government Sivagangai Medical College, Sivaganga",
+      "collegeType": "Government",
+      "district": "Sivaganga",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 100,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 100,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 569",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-032-g-1",
+      "collegeCode": "TN/032/G/1",
+      "officialCounsellingCode": "TN/032/G/1",
+      "nmcSerialNumber": 570,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Government Thiruvannamalai Medical College, Tiruvannamalai",
+      "collegeType": "Government",
+      "district": "Tiruvannamalai",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 100,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 100,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 570",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-033-g-1",
+      "collegeCode": "TN/033/G/1",
+      "officialCounsellingCode": "TN/033/G/1",
+      "nmcSerialNumber": 571,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Government Vellore Medical College, Vellore",
+      "collegeType": "Government",
+      "district": "Vellore",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 100,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 100,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 571",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-034-g-1",
+      "collegeCode": "TN/034/G/1",
+      "officialCounsellingCode": "TN/034/G/1",
+      "nmcSerialNumber": 572,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Government Villupuram Medical College, Villupuram",
+      "collegeType": "Government",
+      "district": "Viluppuram",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 100,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 100,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 572",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-035-g-1",
+      "collegeCode": "TN/035/G/1",
+      "officialCounsellingCode": "TN/035/G/1",
+      "nmcSerialNumber": 573,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Government Mohan Kumaramangalam Medical College, Salem",
+      "collegeType": "Government",
+      "district": "Salem",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 100,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 100,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 573",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-038-g-1",
+      "collegeCode": "TN/038/G/1",
+      "officialCounsellingCode": "TN/038/G/1",
+      "nmcSerialNumber": 574,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "K.A.P. Viswanathan Government Medical College, Tiruchirappalli",
+      "collegeType": "Government",
+      "district": "Tiruchirappalli",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 150,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 150,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 574",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-039-g-1",
+      "collegeCode": "TN/039/G/1",
+      "officialCounsellingCode": "TN/039/G/1",
+      "nmcSerialNumber": 575,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Kanyakumari Government Medical College, Asaripallam",
+      "collegeType": "Government",
+      "district": "Kanniyakumari",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 150,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 150,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 575",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-043-g-1",
+      "collegeCode": "TN/043/G/1",
+      "officialCounsellingCode": "TN/043/G/1",
+      "nmcSerialNumber": 576,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Kilpauk Medical College, Chennai",
+      "collegeType": "Government",
+      "district": "Chennai",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 150,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 150,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 576",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-046-g-1",
+      "collegeCode": "TN/046/G/1",
+      "officialCounsellingCode": "TN/046/G/1",
+      "nmcSerialNumber": 577,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Madras Medical College, Chennai",
+      "collegeType": "Government",
+      "district": "Chennai",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 577",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-047-g-1",
+      "collegeCode": "TN/047/G/1",
+      "officialCounsellingCode": "TN/047/G/1",
+      "nmcSerialNumber": 578,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Madurai Medical College, Madurai",
+      "collegeType": "Government",
+      "district": "Madurai",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 578",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-054-g-1",
+      "collegeCode": "TN/054/G/1",
+      "officialCounsellingCode": "TN/054/G/1",
+      "nmcSerialNumber": 579,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Government Medical College & Hospital, Cuddalore (formerly Rajah Muthiah Medical College)",
+      "collegeType": "Government",
+      "district": "Cuddalore",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 150,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 150,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 579",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-065-g-1",
+      "collegeCode": "TN/065/G/1",
+      "officialCounsellingCode": "TN/065/G/1",
+      "nmcSerialNumber": 580,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Stanley Medical College, Chennai",
+      "collegeType": "Government",
+      "district": "Chennai",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 580",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-069-g-1",
+      "collegeCode": "TN/069/G/1",
+      "officialCounsellingCode": "TN/069/G/1",
+      "nmcSerialNumber": 581,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Thanjavur Medical College, Thanjavur",
+      "collegeType": "Government",
+      "district": "Thanjavur",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 150,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 150,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 581",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-070-g-1",
+      "collegeCode": "TN/070/G/1",
+      "officialCounsellingCode": "TN/070/G/1",
+      "nmcSerialNumber": 582,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Theni Government Medical College, Theni",
+      "collegeType": "Government",
+      "district": "Theni",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 100,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 100,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 582",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-071-g-1",
+      "collegeCode": "TN/071/G/1",
+      "officialCounsellingCode": "TN/071/G/1",
+      "nmcSerialNumber": 583,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Thiruvarur Government Medical College, Tiruvarur",
+      "collegeType": "Government",
+      "district": "Tiruvarur",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 100,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 100,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 583",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-072-g-1",
+      "collegeCode": "TN/072/G/1",
+      "officialCounsellingCode": "TN/072/G/1",
+      "nmcSerialNumber": 584,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Thoothukudi Medical College, Thoothukudi",
+      "collegeType": "Government",
+      "district": "Thoothukudi",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 150,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 150,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 584",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-073-g-1",
+      "collegeCode": "TN/073/G/1",
+      "officialCounsellingCode": "TN/073/G/1",
+      "nmcSerialNumber": 585,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Tirunelveli Medical College, Tirunelveli",
+      "collegeType": "Government",
+      "district": "Tirunelveli",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 585",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu State Quota and MCC AIQ; quota allocation is defined by the relevant counselling authority",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-new-aps",
+      "collegeCode": null,
+      "officialCounsellingCode": null,
+      "nmcSerialNumber": 586,
+      "nmcCodeStatus": "New Establishment",
+      "collegeName": "APS Medical College Hospital and Research Institute",
+      "collegeType": "Private",
+      "district": null,
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 150,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 150,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC seat matrix rows 586",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "needs_verification",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": [],
+      "verificationNote": "NMC AY 2026-27 MBBS seat matrix lists a New Establishment entry, but the current source row does not supply a college code. The exact district/address and institution identity have not been independently reconciled. Keep searchable by its source label, but exclude from district-verified counts until confirmed."
+    },
+    {
+      "id": "nmc-tn-001-p-3",
+      "collegeCode": "TN/001/P/3",
+      "officialCounsellingCode": "TN/001/P/3",
+      "nmcSerialNumber": 587,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "ACS Medical College and Hospital, Chennai",
+      "collegeType": "Private",
+      "district": "Chennai",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 587",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-002-p-3",
+      "collegeCode": "TN/002/P/3",
+      "officialCounsellingCode": "TN/002/P/3",
+      "nmcSerialNumber": 588,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Rajalakshmi Medical College Hospital and Research Institute",
+      "collegeType": "Private",
+      "district": "Kancheepuram",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 588",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-003-p-3",
+      "collegeCode": "TN/003/P/3",
+      "officialCounsellingCode": "TN/003/P/3",
+      "nmcSerialNumber": 589,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Annapoorna Medical College & Hospital, Salem",
+      "collegeType": "Private",
+      "district": "Salem",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 150,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 150,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 589",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-004-p-3",
+      "collegeCode": "TN/004/P/3",
+      "officialCounsellingCode": "TN/004/P/3",
+      "nmcSerialNumber": 590,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Arunai Medical College and Hospital",
+      "collegeType": "Private",
+      "district": "Tiruvannamalai",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 590",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-005-p-3",
+      "collegeCode": "TN/005/P/3",
+      "officialCounsellingCode": "TN/005/P/3",
+      "nmcSerialNumber": 591,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Bhaarat Medical College & Hospital",
+      "collegeType": "Private",
+      "district": "Chengalpattu",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 591",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-007-p-3",
+      "collegeCode": "TN/007/P/3",
+      "officialCounsellingCode": "TN/007/P/3",
+      "nmcSerialNumber": 592,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Chettinad Hospital & Research Institute, Kanchipuram",
+      "collegeType": "Private",
+      "district": "Chengalpattu",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 592",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-008-p-4",
+      "collegeCode": "TN/008/P/4",
+      "officialCounsellingCode": "TN/008/P/4",
+      "nmcSerialNumber": 593,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Christian Medical College, Vellore",
+      "collegeType": "Private",
+      "district": "Vellore",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 100,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 100,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 593",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-010-p-3",
+      "collegeCode": "TN/010/P/3",
+      "officialCounsellingCode": "TN/010/P/3",
+      "nmcSerialNumber": 594,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Dhanalakshmi Srinivasan Institute of Medical Sciences and Hospital, Thuraiyur Road, Perambalur",
+      "collegeType": "Private",
+      "district": "Perambalur",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 594",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-011-p-3",
+      "collegeCode": "TN/011/P/3",
+      "officialCounsellingCode": "TN/011/P/3",
+      "nmcSerialNumber": 595,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Dhanalakshmi Srinivasan Medical College and Hospital, Perambalur",
+      "collegeType": "Private",
+      "district": "Perambalur",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 595",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-013-p-3",
+      "collegeCode": "TN/013/P/3",
+      "officialCounsellingCode": "TN/013/P/3",
+      "nmcSerialNumber": 596,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Faculty of Medicine, Sri Lalithambigai Medical College and Hospital",
+      "collegeType": "Private",
+      "district": "Chennai",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 596",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-036-p-3",
+      "collegeCode": "TN/036/P/3",
+      "officialCounsellingCode": "TN/036/P/3",
+      "nmcSerialNumber": 597,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Indira Medical College & Hospitals, Thiruvallur",
+      "collegeType": "Private",
+      "district": "Tiruvallur",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 597",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-037-p-4",
+      "collegeCode": "TN/037/P/4",
+      "officialCounsellingCode": "TN/037/P/4",
+      "nmcSerialNumber": 598,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "J.R. Medical College and Hospital, Villupuram District",
+      "collegeType": "Private",
+      "district": "Viluppuram",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 598",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-040-p-3",
+      "collegeCode": "TN/040/P/3",
+      "officialCounsellingCode": "TN/040/P/3",
+      "nmcSerialNumber": 599,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Kanyakumari Medical Mission Research Centre, Kanyakumari District",
+      "collegeType": "Private",
+      "district": "Kanniyakumari",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 200,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 200,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 599",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-041-p-3",
+      "collegeCode": "TN/041/P/3",
+      "officialCounsellingCode": "TN/041/P/3",
+      "nmcSerialNumber": 600,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Karpaga Vinayaga Institute of Medical Sciences, Maduranthagam",
+      "collegeType": "Private",
+      "district": "Chengalpattu",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 150,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 150,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 600",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-042-p-3",
+      "collegeCode": "TN/042/P/3",
+      "officialCounsellingCode": "TN/042/P/3",
+      "nmcSerialNumber": 601,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Karpagam Faculty of Medical Sciences & Research, Coimbatore",
+      "collegeType": "Private",
+      "district": "Coimbatore",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 150,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 150,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 601",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-044-p-5",
+      "collegeCode": "TN/044/P/5",
+      "officialCounsellingCode": "TN/044/P/5",
+      "nmcSerialNumber": 602,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "KMCH Institute of Health Sciences and Research, Coimbatore",
+      "collegeType": "Private",
+      "district": "Coimbatore",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 150,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 150,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 602",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-045-p-3",
+      "collegeCode": "TN/045/P/3",
+      "officialCounsellingCode": "TN/045/P/3",
+      "nmcSerialNumber": 603,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Madha Medical College and Hospital, Thandalam, Chennai",
+      "collegeType": "Private",
+      "district": "Kancheepuram",
+      "city": "Kovur, Thandalam, Sriperumbudur Taluk",
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 200,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 200,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": "https://www.madhaeducation.com/",
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 603",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-048-p-3",
+      "collegeCode": "TN/048/P/3",
+      "officialCounsellingCode": "TN/048/P/3",
+      "nmcSerialNumber": 604,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Meenakshi Medical College and Research Institute, Enathur, Kanchipuram",
+      "collegeType": "Private",
+      "district": "Kancheepuram",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 604",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-049-p-3",
+      "collegeCode": "TN/049/P/3",
+      "officialCounsellingCode": "TN/049/P/3",
+      "nmcSerialNumber": 605,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Melmaruvathur Adiparasakthi Institute of Medical Sciences and Research",
+      "collegeType": "Private",
+      "district": "Chengalpattu",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 200,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 200,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 605",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-050-p-3",
+      "collegeCode": "TN/050/P/3",
+      "officialCounsellingCode": "TN/050/P/3",
+      "nmcSerialNumber": 606,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Nandha Medical College & Hospital, Erode",
+      "collegeType": "Private",
+      "district": "Erode",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 150,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 150,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 606",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-051-p-3",
+      "collegeCode": "TN/051/P/3",
+      "officialCounsellingCode": "TN/051/P/3",
+      "nmcSerialNumber": 607,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Panimalar Medical College Hospital & Research Institute, Chennai",
+      "collegeType": "Private",
+      "district": "Tiruvallur",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 200,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 200,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 607",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-052-p-3",
+      "collegeCode": "TN/052/P/3",
+      "officialCounsellingCode": "TN/052/P/3",
+      "nmcSerialNumber": 608,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "PSG Institute of Medical Sciences, Coimbatore",
+      "collegeType": "Private",
+      "district": "Coimbatore",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 608",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-053-p-3",
+      "collegeCode": "TN/053/P/3",
+      "officialCounsellingCode": "TN/053/P/3",
+      "nmcSerialNumber": 609,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "PSP Medical College Hospital and Research Institute, Chennai",
+      "collegeType": "Private",
+      "district": "Kancheepuram",
+      "city": "Oragadam, Panruti, Sriperumbudur Taluk",
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": "https://pspmchri.ac.in/",
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 609",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-055-p-3",
+      "collegeCode": "TN/055/P/3",
+      "officialCounsellingCode": "TN/055/P/3",
+      "nmcSerialNumber": 610,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Saveetha Medical College and Hospital, Kanchipuram",
+      "collegeType": "Private",
+      "district": "Chengalpattu",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 610",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-056-p-3",
+      "collegeCode": "TN/056/P/3",
+      "officialCounsellingCode": "TN/056/P/3",
+      "nmcSerialNumber": 611,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Shri Sathya Sai Medical College and Research Institute, Kancheepuram",
+      "collegeType": "Private",
+      "district": "Chengalpattu",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 611",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-057-p-3",
+      "collegeCode": "TN/057/P/3",
+      "officialCounsellingCode": "TN/057/P/3",
+      "nmcSerialNumber": 612,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Sree Balaji Medical College and Hospital, Chennai",
+      "collegeType": "Private",
+      "district": "Chennai",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 612",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-058-p-3",
+      "collegeCode": "TN/058/P/3",
+      "officialCounsellingCode": "TN/058/P/3",
+      "nmcSerialNumber": 613,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Sree Mookambika Institute of Medical Sciences, Kanyakumari",
+      "collegeType": "Private",
+      "district": "Kanniyakumari",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 150,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 150,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 613",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-059-p-3",
+      "collegeCode": "TN/059/P/3",
+      "officialCounsellingCode": "TN/059/P/3",
+      "nmcSerialNumber": 614,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Sri Muthukumaran Medical College, Chennai",
+      "collegeType": "Private",
+      "district": "Chennai",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 200,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 200,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 614",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-060-p-3",
+      "collegeCode": "TN/060/P/3",
+      "officialCounsellingCode": "TN/060/P/3",
+      "nmcSerialNumber": 615,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Sri Ramachandra Medical College & Research Institute, Chennai",
+      "collegeType": "Private",
+      "district": "Chennai",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 615",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-061-p-3",
+      "collegeCode": "TN/061/P/3",
+      "officialCounsellingCode": "TN/061/P/3",
+      "nmcSerialNumber": 616,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Sri Venkateswaraa Medical College Hospital and Research Institute, Chennai",
+      "collegeType": "Private",
+      "district": "Tiruvallur",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 616",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-062-p-3",
+      "collegeCode": "TN/062/P/3",
+      "officialCounsellingCode": "TN/062/P/3",
+      "nmcSerialNumber": 617,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Srinivasan Medical College and Hospital, Tiruchirappalli",
+      "collegeType": "Private",
+      "district": "Tiruchirappalli",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 617",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-063-p-3",
+      "collegeCode": "TN/063/P/3",
+      "officialCounsellingCode": "TN/063/P/3",
+      "nmcSerialNumber": 618,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "SRM Medical College Hospital & Research Centre, Kancheepuram",
+      "collegeType": "Private",
+      "district": "Chengalpattu",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 618",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-064-p-3",
+      "collegeCode": "TN/064/P/3",
+      "officialCounsellingCode": "TN/064/P/3",
+      "nmcSerialNumber": 619,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "St. Peter's Medical College, Hospital & Research Institute, Hosur",
+      "collegeType": "Private",
+      "district": "Krishnagiri",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 619",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-066-p-3",
+      "collegeCode": "TN/066/P/3",
+      "officialCounsellingCode": "TN/066/P/3",
+      "nmcSerialNumber": 620,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Swamy Vivekanandha Medical College Hospital and Research Institute",
+      "collegeType": "Private",
+      "district": "Namakkal",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 620",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-067-p-3",
+      "collegeCode": "TN/067/P/3",
+      "officialCounsellingCode": "TN/067/P/3",
+      "nmcSerialNumber": 621,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Tagore Medical College and Hospital, Chennai",
+      "collegeType": "Private",
+      "district": "Chengalpattu",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 621",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-068-p-5",
+      "collegeCode": "TN/068/P/5",
+      "officialCounsellingCode": "TN/068/P/5",
+      "nmcSerialNumber": 622,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Takshashila Medical College",
+      "collegeType": "Private",
+      "district": "Viluppuram",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 200,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 200,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 622",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-074-p-3",
+      "collegeCode": "TN/074/P/3",
+      "officialCounsellingCode": "TN/074/P/3",
+      "nmcSerialNumber": 623,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Trichy SRM Medical College Hospital & Research Centre, Tiruchirappalli",
+      "collegeType": "Private",
+      "district": "Tiruchirappalli",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 623",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-075-p-3",
+      "collegeCode": "TN/075/P/3",
+      "officialCounsellingCode": "TN/075/P/3",
+      "nmcSerialNumber": 624,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Velammal Medical College Hospital and Research Institute, Madurai",
+      "collegeType": "Private",
+      "district": "Madurai",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 150,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 150,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 624",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-076-p-3",
+      "collegeCode": "TN/076/P/3",
+      "officialCounsellingCode": "TN/076/P/3",
+      "nmcSerialNumber": 625,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "VELS Medical College & Hospital",
+      "collegeType": "Private",
+      "district": "Tiruvallur",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 250,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 250,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 625",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "nmc-tn-077-p-3",
+      "collegeCode": "TN/077/P/3",
+      "officialCounsellingCode": "TN/077/P/3",
+      "nmcSerialNumber": 626,
+      "nmcCodeStatus": "Listed in NMC 2026-27 MBBS seat matrix",
+      "collegeName": "Vinayaka Missions Kirupananda Variyar Medical College, Salem",
+      "collegeType": "Private",
+      "district": "Salem",
+      "city": null,
+      "university": null,
+      "courses": [
+        "MBBS"
+      ],
+      "courseOfferings": [
+        {
+          "course": "MBBS",
+          "sanctionedIntake": 200,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://nmc.org.in/final-seat-matrix"
+        }
+      ],
+      "intake": 200,
+      "accreditation": "Listed in NMC 2026-27 MBBS seat matrix",
+      "officialWebsite": null,
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourcePage": "NMC MBBS AY 2026-27 seat matrix, serial 626",
+      "academicYear": "2026-2027",
+      "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
+      "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
       "cutoffs": []
     },
     {
       "id": "med-tgdc",
-      "collegeCode": "DCI-TGDC",
+      "collegeCode": null,
       "collegeName": "Tamil Nadu Government Dental College & Hospital",
       "collegeType": "Government",
       "district": "Chennai",
       "city": "Chennai",
       "university": "The Tamil Nadu Dr. M.G.R. Medical University",
-      "courses": ["BDS"],
+      "courses": [
+        "BDS"
+      ],
       "intake": null,
       "accreditation": "DCI Recognised · AIQ 15% + State 85%",
       "officialWebsite": "https://tnmedicalselection.net/",
-      "sourceUrl": "https://tnmedicalselection.net/",
-      "status": "officially_verified",
-      "cutoffs": []
+      "sourceUrl": "https://tnmedicalselection.net/Notification.aspx",
+      "status": "needs_reverification",
+      "cutoffs": [],
+      "officialCounsellingCode": null,
+      "sourcePage": "BDS list requires separate DCI and Tamil Nadu counselling matrix import",
+      "courseOfferings": []
+    }
+  ],
+  "sourceReferences": [
+    {
+      "academicYear": "2026-2027",
+      "sourceUrl": "https://nmc.org.in/final-seat-matrix",
+      "sourceTitle": "NMC Seat Matrix for AY 2026-27 for UG Course (MBBS), as on 18.09.2026",
+      "governmentColleges": 37,
+      "governmentSeats": 5349,
+      "privateColleges": 41,
+      "privateSeats": 8950,
+      "totalColleges": 78,
+      "totalSeats": 14299,
+      "verifiedAt": "2027-01-02"
     }
   ]
 }
