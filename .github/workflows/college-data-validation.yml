@@ -1,0 +1,45 @@
+name: College data and site validation
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main, data/official-directory-import-pipeline]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Validate JSON and college datasets
+        run: |
+          python -m json.tool data/districts/tamil-nadu-districts.json > /dev/null
+          for file in data/colleges/*.json data/sources/*.json; do
+            python -m json.tool "$file" > /dev/null
+          done
+          python scripts/validate_college_datasets.py
+
+      - name: Check JavaScript syntax
+        run: |
+          node --check js/college-finder.js
+          node --check js/global-college-search.js
+          node --check js/admission-calendar.js
+          node --check assets/js/guide.js
+
+      - name: Build generated admission pages
+        run: python scripts/build_all.py
+
+      - name: Check whitespace errors
+        run: git diff --check
