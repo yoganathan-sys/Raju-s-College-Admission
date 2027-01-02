@@ -5,8 +5,8 @@
   "officialUrl": "https://tnmedicalselection.net/",
   "metricLabel": "Paramedical Cutoff (out of 200)",
   "metricMax": 200,
-  "dataCoverageNote": "Verified government & participating starter directory. Expand this JSON with the complete 2026–27 / 2027–28 DMER seat matrix when published.",
-  "lastUpdated": "2026-12-30",
+  "dataCoverageNote": "Partial verified starter list: 6 individually named government institutions/programme listings. The previous synthetic 'Government-Quota Self-Financing Colleges (Across Tamil Nadu)' placeholder was removed because it was not an institution. This is not the complete 2026-27 DMER course-wise participating-college/seat matrix. Course availability and intake for additional self-financing colleges remain pending import from the official prospectus and seat matrix.",
+  "lastUpdated": "2027-01-02",
   "colleges": [
     {
       "id": "para-mmc",
@@ -16,7 +16,16 @@
       "district": "Chennai",
       "city": "Chennai",
       "university": "The Tamil Nadu Dr. M.G.R. Medical University",
-      "courses": ["B.Sc. Nursing", "B.Pharm.", "BPT", "B.Sc. MLT", "B.Sc. Radiography & Imaging", "B.Sc. Cardiac Technology", "B.Sc. Dialysis Technology", "B.Sc. OT & Anaesthesia"],
+      "courses": [
+        "B.Sc. Nursing",
+        "B.Pharm.",
+        "BPT",
+        "B.Sc. MLT",
+        "B.Sc. Radiography & Imaging",
+        "B.Sc. Cardiac Technology",
+        "B.Sc. Dialysis Technology",
+        "B.Sc. OT & Anaesthesia"
+      ],
       "intake": null,
       "accreditation": "Government Medical College",
       "officialWebsite": "https://www.mmc.ac.in/",
@@ -32,7 +41,14 @@
       "district": "Chennai",
       "city": "Chennai",
       "university": "The Tamil Nadu Dr. M.G.R. Medical University",
-      "courses": ["B.Sc. Nursing", "B.Sc. MLT", "B.Sc. Radiography & Imaging", "B.Sc. Cardiac Technology", "B.Sc. Dialysis Technology", "B.Sc. OT & Anaesthesia"],
+      "courses": [
+        "B.Sc. Nursing",
+        "B.Sc. MLT",
+        "B.Sc. Radiography & Imaging",
+        "B.Sc. Cardiac Technology",
+        "B.Sc. Dialysis Technology",
+        "B.Sc. OT & Anaesthesia"
+      ],
       "intake": null,
       "accreditation": "Government Medical College",
       "officialWebsite": "https://www.stanleymedicalcollege.in/",
@@ -48,7 +64,13 @@
       "district": "Madurai",
       "city": "Madurai",
       "university": "The Tamil Nadu Dr. M.G.R. Medical University",
-      "courses": ["B.Sc. Nursing", "B.Pharm.", "B.Sc. MLT", "B.Sc. Radiography & Imaging", "B.Sc. Cardiac Technology"],
+      "courses": [
+        "B.Sc. Nursing",
+        "B.Pharm.",
+        "B.Sc. MLT",
+        "B.Sc. Radiography & Imaging",
+        "B.Sc. Cardiac Technology"
+      ],
       "intake": null,
       "accreditation": "Government Medical College",
       "officialWebsite": "https://tnmedicalselection.net/",
@@ -64,7 +86,12 @@
       "district": "Coimbatore",
       "city": "Coimbatore",
       "university": "The Tamil Nadu Dr. M.G.R. Medical University",
-      "courses": ["B.Sc. Nursing", "B.Sc. MLT", "B.Sc. Dialysis Technology", "B.Sc. OT & Anaesthesia"],
+      "courses": [
+        "B.Sc. Nursing",
+        "B.Sc. MLT",
+        "B.Sc. Dialysis Technology",
+        "B.Sc. OT & Anaesthesia"
+      ],
       "intake": null,
       "accreditation": "Government Medical College",
       "officialWebsite": "https://tnmedicalselection.net/",
@@ -80,7 +107,11 @@
       "district": "Thanjavur",
       "city": "Thanjavur",
       "university": "The Tamil Nadu Dr. M.G.R. Medical University",
-      "courses": ["B.Sc. Nursing", "B.Sc. MLT", "B.Sc. Radiography & Imaging"],
+      "courses": [
+        "B.Sc. Nursing",
+        "B.Sc. MLT",
+        "B.Sc. Radiography & Imaging"
+      ],
       "intake": null,
       "accreditation": "Government Medical College",
       "officialWebsite": "https://tnmedicalselection.net/",
@@ -96,29 +127,23 @@
       "district": "Tiruchirappalli",
       "city": "Tiruchirappalli",
       "university": "The Tamil Nadu Dr. M.G.R. Medical University",
-      "courses": ["BPT"],
+      "courses": [
+        "BPT"
+      ],
       "intake": null,
       "accreditation": "Government Institution",
       "officialWebsite": "https://tnmedicalselection.net/",
       "sourceUrl": "https://tnmedicalselection.net/",
       "status": "officially_verified",
       "cutoffs": []
-    },
+    }
+  ],
+  "sourceReferences": [
     {
-      "id": "para-kg-ahs",
-      "collegeCode": "DMER-PRIV",
-      "collegeName": "Government-Quota Self-Financing Colleges (DMER List)",
-      "collegeType": "Private (Govt. Quota)",
-      "district": "Across Tamil Nadu",
-      "city": "Various",
-      "university": "The Tamil Nadu Dr. M.G.R. Medical University",
-      "courses": ["B.Sc. Nursing", "B.Pharm.", "BPT", "B.Optom.", "B.O.T.", "B.ASLP", "B.Sc. MLT", "B.Sc. Cardiac Technology", "B.Sc. Dialysis Technology"],
-      "intake": null,
-      "accreditation": "Verify in DMER prospectus",
-      "officialWebsite": "https://tnmedicalselection.net/",
-      "sourceUrl": "https://tnmedicalselection.net/",
-      "status": "needs_verification",
-      "cutoffs": []
+      "academicYear": "2026-2027",
+      "sourceUrl": "https://tnmedicalselection.net/Notification.aspx",
+      "sourceTitle": "Tamil Nadu Medical Selection Committee official notifications and 2026-27 prospectuses",
+      "verifiedAt": "2027-01-02"
     }
   ]
 }
