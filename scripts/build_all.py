@@ -111,7 +111,7 @@ def build_hub() -> Path:
     </div>
   </footer>
   <script src="assets/js/guide.js?v=8"></script>
-  <script src="js/global-college-search.js?v=3"></script>
+  <script src="js/global-college-search.js?v=4"></script>
 </body>
 </html>
 """
