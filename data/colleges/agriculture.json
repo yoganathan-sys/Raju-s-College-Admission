@@ -5,7 +5,7 @@
   "officialUrl": "https://tnau.ucanapply.com/",
   "metricLabel": "TNAU aggregate (out of 200)",
   "metricMax": 200,
-  "dataCoverageNote": "Official TNAU UG Information Brochure 2026-27 Tables 1-5 imported: 18 constituent campuses and 28 affiliated colleges (46 unique institution records), with course-specific sanctioned total, TNAU quota and management quota from Tables 2 and 3. Programme availability is mapped only where shown in the brochure.",
+  "dataCoverageNote": "46 unique TNAU institutions (18 constituent and 28 affiliated) from the 2026-2027 UG brochure. Constituent college course-seat rows distinguish General Quota from supernumerary seats; affiliated college rows distinguish TNAU Quota from Management Quota. Course and quota fields are not interchangeable.",
   "lastUpdated": "2027-01-02",
   "colleges": [
     {
@@ -19,22 +19,111 @@
       "university": "Tamil Nadu Agricultural University (TNAU)",
       "courses": [
         "B.Sc. (Hons.) Agriculture",
-        "B.Sc. (Hons.) Agriculture – Tamil Medium"
+        "B.Sc. (Hons.) Agriculture – Tamil Medium",
+        "B.Tech. (Agricultural Engineering) – Self Supporting",
+        "B.Tech. (Food Technology) – Self Supporting",
+        "B.Tech. (Energy and Environmental Engineering) – Self Supporting",
+        "B.Tech. (Agricultural Information Technology) – Self Supporting",
+        "B.Tech. (Biotechnology)",
+        "B.Tech. (Bioinformatics)",
+        "B.Sc. (Hons.) Agri-Business Management"
       ],
       "courseOfferings": [
         {
           "course": "B.Sc. (Hons.) Agriculture",
           "sanctionedIntake": 231,
-          "tnauQuota": 124,
-          "managementQuota": 40,
-          "academicYear": "2026-2027"
+          "generalQuota": 124,
+          "supernumeraryQuotaTotal": 107,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
         },
         {
           "course": "B.Sc. (Hons.) Agriculture – Tamil Medium",
           "sanctionedIntake": 51,
-          "tnauQuota": 50,
-          "managementQuota": 0,
-          "academicYear": "2026-2027"
+          "generalQuota": 50,
+          "supernumeraryQuotaTotal": 1,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
+        },
+        {
+          "course": "B.Tech. (Agricultural Engineering) – Self Supporting",
+          "sanctionedIntake": 75,
+          "generalQuota": 65,
+          "supernumeraryQuotaTotal": 10,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
+        },
+        {
+          "course": "B.Tech. (Food Technology) – Self Supporting",
+          "sanctionedIntake": 125,
+          "generalQuota": 86,
+          "supernumeraryQuotaTotal": 39,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
+        },
+        {
+          "course": "B.Tech. (Energy and Environmental Engineering) – Self Supporting",
+          "sanctionedIntake": 90,
+          "generalQuota": 76,
+          "supernumeraryQuotaTotal": 14,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
+        },
+        {
+          "course": "B.Tech. (Agricultural Information Technology) – Self Supporting",
+          "sanctionedIntake": 40,
+          "generalQuota": 30,
+          "supernumeraryQuotaTotal": 10,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
+        },
+        {
+          "course": "B.Tech. (Biotechnology)",
+          "sanctionedIntake": 104,
+          "generalQuota": 78,
+          "supernumeraryQuotaTotal": 26,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
+        },
+        {
+          "course": "B.Tech. (Bioinformatics)",
+          "sanctionedIntake": 40,
+          "generalQuota": 30,
+          "supernumeraryQuotaTotal": 10,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
+        },
+        {
+          "course": "B.Sc. (Hons.) Agri-Business Management",
+          "sanctionedIntake": 78,
+          "generalQuota": 56,
+          "supernumeraryQuotaTotal": 22,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
+        },
+        {
+          "course": "B.Tech. (Biotechnology)",
+          "sanctionedIntake": 104,
+          "generalQuota": 78,
+          "supernumeraryQuotaTotal": 26,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
+        },
+        {
+          "course": "B.Tech. (Bioinformatics)",
+          "sanctionedIntake": 40,
+          "generalQuota": 30,
+          "supernumeraryQuotaTotal": 10,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
+        },
+        {
+          "course": "B.Sc. (Hons.) Agri-Business Management",
+          "sanctionedIntake": 78,
+          "generalQuota": 56,
+          "supernumeraryQuotaTotal": 22,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
         }
       ],
       "intake": null,
@@ -64,9 +153,10 @@
         {
           "course": "B.Sc. (Hons.) Agriculture",
           "sanctionedIntake": 230,
-          "tnauQuota": 126,
-          "managementQuota": 40,
-          "academicYear": "2026-2027"
+          "generalQuota": 126,
+          "supernumeraryQuotaTotal": 104,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
         }
       ],
       "intake": null,
@@ -96,9 +186,10 @@
         {
           "course": "B.Sc. (Hons.) Agriculture",
           "sanctionedIntake": 240,
-          "tnauQuota": 170,
-          "managementQuota": 20,
-          "academicYear": "2026-2027"
+          "generalQuota": 170,
+          "supernumeraryQuotaTotal": 70,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
         }
       ],
       "intake": null,
@@ -128,9 +219,10 @@
         {
           "course": "B.Sc. (Hons.) Agriculture",
           "sanctionedIntake": 168,
-          "tnauQuota": 100,
-          "managementQuota": 25,
-          "academicYear": "2026-2027"
+          "generalQuota": 100,
+          "supernumeraryQuotaTotal": 68,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
         }
       ],
       "intake": null,
@@ -160,9 +252,10 @@
         {
           "course": "B.Sc. (Hons.) Agriculture",
           "sanctionedIntake": 159,
-          "tnauQuota": 125,
-          "managementQuota": 6,
-          "academicYear": "2026-2027"
+          "generalQuota": 125,
+          "supernumeraryQuotaTotal": 34,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
         }
       ],
       "intake": null,
@@ -192,9 +285,10 @@
         {
           "course": "B.Sc. (Hons.) Agriculture",
           "sanctionedIntake": 159,
-          "tnauQuota": 125,
-          "managementQuota": 6,
-          "academicYear": "2026-2027"
+          "generalQuota": 125,
+          "supernumeraryQuotaTotal": 34,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
         }
       ],
       "intake": null,
@@ -224,9 +318,10 @@
         {
           "course": "B.Sc. (Hons.) Agriculture",
           "sanctionedIntake": 163,
-          "tnauQuota": 125,
-          "managementQuota": 8,
-          "academicYear": "2026-2027"
+          "generalQuota": 125,
+          "supernumeraryQuotaTotal": 38,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
         }
       ],
       "intake": null,
@@ -257,16 +352,18 @@
         {
           "course": "B.Sc. (Hons.) Horticulture",
           "sanctionedIntake": 103,
-          "tnauQuota": 60,
-          "managementQuota": 15,
-          "academicYear": "2026-2027"
+          "generalQuota": 60,
+          "supernumeraryQuotaTotal": 43,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
         },
         {
           "course": "B.Sc. (Hons.) Horticulture – Tamil Medium",
           "sanctionedIntake": 51,
-          "tnauQuota": 50,
-          "managementQuota": 0,
-          "academicYear": "2026-2027"
+          "generalQuota": 50,
+          "supernumeraryQuotaTotal": 1,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
         }
       ],
       "intake": null,
@@ -296,9 +393,10 @@
         {
           "course": "B.Sc. (Hons.) Horticulture",
           "sanctionedIntake": 182,
-          "tnauQuota": 127,
-          "managementQuota": 15,
-          "academicYear": "2026-2027"
+          "generalQuota": 127,
+          "supernumeraryQuotaTotal": 55,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
         }
       ],
       "intake": null,
@@ -328,9 +426,10 @@
         {
           "course": "B.Sc. (Hons.) Horticulture",
           "sanctionedIntake": 118,
-          "tnauQuota": 70,
-          "managementQuota": 15,
-          "academicYear": "2026-2027"
+          "generalQuota": 70,
+          "supernumeraryQuotaTotal": 48,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
         }
       ],
       "intake": null,
@@ -363,30 +462,34 @@
         {
           "course": "B.Tech. (Agricultural Engineering) – Self Supporting",
           "sanctionedIntake": 75,
-          "tnauQuota": 65,
-          "managementQuota": 5,
-          "academicYear": "2026-2027"
+          "generalQuota": 65,
+          "supernumeraryQuotaTotal": 10,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
         },
         {
           "course": "B.Tech. (Food Technology) – Self Supporting",
           "sanctionedIntake": 125,
-          "tnauQuota": 86,
-          "managementQuota": 10,
-          "academicYear": "2026-2027"
+          "generalQuota": 86,
+          "supernumeraryQuotaTotal": 39,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
         },
         {
           "course": "B.Tech. (Energy and Environmental Engineering) – Self Supporting",
           "sanctionedIntake": 90,
-          "tnauQuota": 76,
-          "managementQuota": 5,
-          "academicYear": "2026-2027"
+          "generalQuota": 76,
+          "supernumeraryQuotaTotal": 14,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
         },
         {
           "course": "B.Tech. (Agricultural Information Technology) – Self Supporting",
           "sanctionedIntake": 40,
-          "tnauQuota": 30,
-          "managementQuota": 5,
-          "academicYear": "2026-2027"
+          "generalQuota": 30,
+          "supernumeraryQuotaTotal": 10,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
         }
       ],
       "intake": null,
@@ -416,9 +519,10 @@
         {
           "course": "B.Tech. (Agricultural Engineering)",
           "sanctionedIntake": 104,
-          "tnauQuota": 75,
-          "managementQuota": 5,
-          "academicYear": "2026-2027"
+          "generalQuota": 75,
+          "supernumeraryQuotaTotal": 29,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
         }
       ],
       "intake": null,
@@ -449,16 +553,18 @@
         {
           "course": "B.Sc. (Hons.) Forestry",
           "sanctionedIntake": 127,
-          "tnauQuota": 79,
-          "managementQuota": 15,
-          "academicYear": "2026-2027"
+          "generalQuota": 79,
+          "supernumeraryQuotaTotal": 48,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
         },
         {
           "course": "B.Sc. (Hons.) Sericulture",
           "sanctionedIntake": 62,
-          "tnauQuota": 42,
-          "managementQuota": 5,
-          "academicYear": "2026-2027"
+          "generalQuota": 42,
+          "supernumeraryQuotaTotal": 20,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
         }
       ],
       "intake": null,
@@ -488,9 +594,10 @@
         {
           "course": "B.Sc. (Hons.) Food, Nutrition and Dietetics",
           "sanctionedIntake": 81,
-          "tnauQuota": 67,
-          "managementQuota": 0,
-          "academicYear": "2026-2027"
+          "generalQuota": 67,
+          "supernumeraryQuotaTotal": 14,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
         }
       ],
       "intake": null,
@@ -520,9 +627,10 @@
         {
           "course": "B.Sc. (Hons.) Horticulture",
           "sanctionedIntake": 143,
-          "tnauQuota": 140,
-          "managementQuota": 0,
-          "academicYear": "2026-2027"
+          "generalQuota": 140,
+          "supernumeraryQuotaTotal": 3,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
         }
       ],
       "intake": null,
@@ -552,9 +660,10 @@
         {
           "course": "B.Sc. (Hons.) Agriculture",
           "sanctionedIntake": 261,
-          "tnauQuota": 260,
-          "managementQuota": 0,
-          "academicYear": "2026-2027"
+          "generalQuota": 260,
+          "supernumeraryQuotaTotal": 1,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
         }
       ],
       "intake": null,
@@ -584,9 +693,10 @@
         {
           "course": "B.Sc. (Hons.) Agriculture",
           "sanctionedIntake": 91,
-          "tnauQuota": 90,
-          "managementQuota": 0,
-          "academicYear": "2026-2027"
+          "generalQuota": 90,
+          "supernumeraryQuotaTotal": 1,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
         }
       ],
       "intake": null,
@@ -616,9 +726,10 @@
         {
           "course": "B.Sc. (Hons.) Agriculture",
           "sanctionedIntake": 91,
-          "tnauQuota": 90,
-          "managementQuota": 0,
-          "academicYear": "2026-2027"
+          "generalQuota": 90,
+          "supernumeraryQuotaTotal": 1,
+          "academicYear": "2026-2027",
+          "quotaLabel": "General quota plus separately specified supernumerary categories in the TNAU prospectus"
         }
       ],
       "intake": null,
