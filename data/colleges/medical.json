@@ -5,7 +5,7 @@
   "officialUrl": "https://tnmedicalselection.net/",
   "metricLabel": "NEET UG score (out of 720)",
   "metricMax": 720,
-  "dataCoverageNote": "NMC AY 2026-27 MBBS seat matrix as on 18.09.2026: 37 government colleges (5,349 approved seats) and 41 private colleges (8,950 approved seats), 78 institutions and 14,299 MBBS seats total. All 77 coded colleges carry exact NMC code and total intake; APS Medical College is a New Establishment entry with no NMC college code, so it is represented without a fabricated code. BDS is a separate programme and has not been fully imported from the dental/DMER seat lists.",
+  "dataCoverageNote": "NMC AY 2026-27 MBBS seat matrix as on 18.09.2026: 37 government colleges (5,349 approved seats) and 41 private colleges (8,950 approved seats), 78 institutions and 14,299 MBBS seats. The NMC New Establishment line is retained separately as a needs-verification record without a fabricated code or district. BDS is not complete in this MBBS source and requires a separate DCI/TN counselling import.",
   "lastUpdated": "2027-01-02",
   "colleges": [
     {
@@ -1258,9 +1258,10 @@
       "sourcePage": "NMC seat matrix rows 586",
       "academicYear": "2026-2027",
       "admissionRoute": "Tamil Nadu Management / Government Quota as applicable and MCC AIQ; verify route-specific seat matrix",
-      "status": "officially_verified",
+      "status": "needs_verification",
       "verifiedAt": "2027-01-02",
-      "cutoffs": []
+      "cutoffs": [],
+      "verificationNote": "NMC AY 2026-27 MBBS seat matrix lists a New Establishment entry, but the current source row does not supply a college code. The exact district/address and institution identity have not been independently reconciled. Keep searchable by its source label, but exclude from district-verified counts until confirmed."
     },
     {
       "id": "nmc-tn-001-p-3",
