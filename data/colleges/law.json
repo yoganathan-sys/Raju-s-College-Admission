@@ -5,7 +5,7 @@
   "officialUrl": "https://tndalu.ac.in/",
   "metricLabel": "Qualifying Aggregate (%)",
   "metricMax": 100,
-  "dataCoverageNote": "Includes the 26 institutions in the TNDALU 2026-2027 Affiliated Law Colleges Information Bulletin plus the School of Excellence in Law (separate TNDALU admission) and TNNLU (separate CLAT route). Private affiliated college intake remains provisional subject to annual affiliation extension and BCI approval. Total 28 unique institution records across separate admission routes.",
+  "dataCoverageNote": "31 law-institution records: the current TNDALU affiliated-college page lists 15 government and 14 private colleges (29 affiliated institutions); the dataset also includes the School of Excellence in Law (separate TNDALU route) and TNNLU (separate CLAT route). The 3 private colleges not present in the 2026-27 prospectus table are listed for discovery with programmes/intakes pending confirmation; do not imply they are open for current counselling until verified.",
   "lastUpdated": "2027-01-02",
   "colleges": [
     {
@@ -296,6 +296,25 @@
       "cutoffs": []
     },
     {
+      "id": "law-dhanvanth-karur",
+      "collegeName": "Dhanvanth Law College",
+      "district": "Karur",
+      "city": "Karur District",
+      "collegeType": "Private Affiliated",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [],
+      "courseOfferings": [],
+      "intake": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://www.tndalu.ac.in/affiliated-college",
+      "sourcePage": "Official private college list, item 14",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated private law college; current programme intake pending confirmation",
+      "status": "affiliated_list_verified_programme_details_pending",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
       "id": "glc-madurai",
       "collegeCode": null,
       "collegeName": "Government Law College, Madurai",
@@ -481,6 +500,25 @@
       "cutoffs": []
     },
     {
+      "id": "law-central-salem",
+      "collegeName": "Central Law College, Salem",
+      "district": "Salem",
+      "city": "Salem",
+      "collegeType": "Private Affiliated",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [],
+      "courseOfferings": [],
+      "intake": null,
+      "officialWebsite": "https://www.centrallawcollege.com/",
+      "sourceUrl": "https://www.tndalu.ac.in/affiliated-college",
+      "sourcePage": "Official private college list, item 3",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated private law college; current programme intake pending confirmation",
+      "status": "affiliated_list_verified_programme_details_pending",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
       "id": "glc-salem",
       "collegeCode": null,
       "collegeName": "Government Law College, Salem",
@@ -625,6 +663,25 @@
       "academicYear": "2026-2027",
       "admissionRoute": "TNDALU affiliated-college admission",
       "status": "officially_verified",
+      "verifiedAt": "2027-01-02",
+      "cutoffs": []
+    },
+    {
+      "id": "law-annai",
+      "collegeName": "Annai College of Law",
+      "district": "Thanjavur",
+      "city": "Thanjavur District",
+      "collegeType": "Private Affiliated",
+      "university": "Tamil Nadu Dr. Ambedkar Law University",
+      "courses": [],
+      "courseOfferings": [],
+      "intake": null,
+      "officialWebsite": "https://www.tndalu.ac.in/",
+      "sourceUrl": "https://www.tndalu.ac.in/affiliated-college",
+      "sourcePage": "Official private college list, item 1",
+      "academicYear": "2026-2027",
+      "admissionRoute": "TNDALU affiliated private law college; current programme intake pending confirmation",
+      "status": "affiliated_list_verified_programme_details_pending",
       "verifiedAt": "2027-01-02",
       "cutoffs": []
     },
@@ -1053,6 +1110,12 @@
       "academicYear": "2026-2027",
       "sourceUrl": "https://www.tnnlu.ac.in/Course/Undergraduate-Programmes",
       "sourceTitle": "TNNLU Official Undergraduate Programmes and seat information",
+      "verifiedAt": "2027-01-02"
+    },
+    {
+      "academicYear": "2026-2027",
+      "sourceUrl": "https://www.tndalu.ac.in/affiliated-college",
+      "sourceTitle": "TNDALU official current affiliated college directory (15 government, 14 private)",
       "verifiedAt": "2027-01-02"
     }
   ]
