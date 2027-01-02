@@ -1,76 +1,87 @@
-# Study2Success — Tamil Nadu College Admission Guides
+# Study2Success — Tamil Nadu College Admissions Directory
 
-Standalone, responsive HTML/CSS/JS implementations of the six remaining Tamil Nadu higher education admission guide pages and the Admissions Hub for [Study2Success](https://study2success.com/).
+Study2Success is an independent student-facing guide to Tamil Nadu admission routes. The project contains seven department-specific guides and a cross-department college search. Official college records are stored in `data/colleges/*.json`; guide prose and the generated HTML tables are not the source of truth for the searchable directory.
 
-## Key Features
+## Admission pathways
 
-- **Six Complete Admission Guides** (Paramedical, Agriculture, Veterinary, Law, Arts & Science, Medical) matching the Study2Success design system (`#006B50`, `#008565`, `#DDF52D`, `#F4F8F5`).
-- **Compact Admission Important Dates Calendar** inside the right side of every green hero section:
-  - Cycle selector (`2027–28 Upcoming` / `2026–27 Archive`) and department-specific course-group filters.
-  - 7-column Sunday–Saturday month grid with `‹`, `›`, and `Today` controls.
-  - Next 2 important events shown by default with an expandable **View All Events** section.
-  - `Asia/Kolkata` countdown (only computed from confirmed future official dates).
-- **Unified College Finder & Cutoff Explorer** replacing the static institutions table in Section G:
-  - Global search by college name, code, district, city, university, or course.
-  - Domain-specific filters, score/cutoff benchmark input, Cards/Table toggle, sorting, pagination, and **View Details** modal.
-  - Starter verified JSON datasets clearly labeled with data coverage notes (no fabricated fees, seat counts, or cutoffs).
-- **20+ Bilingual FAQs (English & தமிழ்)** and verified **200-mark Cutoff Calculators** for Paramedical and TNAU Agriculture.
-
-## Included Routes & Guides
-
-| Pathway | Route | Conducting Authority | Calendar & College Data |
+| Department | Admission authority / route | Directory dataset | Official source |
 |---|---|---|---|
-| **Admissions Hub** | `/index.html` | Study2Success | Links to all 7 pathways |
-| **Engineering** | `https://study2success.com/engineering/` | TNEA (Existing Live Page) | Linked directly, not modified |
-| **Paramedical** | `/paramedical-admission-2026/` | TN Medical Selection Committee | `paramedical.json` |
-| **Agriculture** | `/agriculture-admissions-2026/` | TNAU — Coimbatore | `agriculture.json` |
-| **Veterinary** | `/veterinary-admission-2026/` | TANUVAS — Chennai | `veterinary.json` |
-| **Law** | `/law-admissions-2026/` | TNDALU — Chennai | `law.json` |
-| **Arts & Science** | `/arts-science-admissions-2026/` | TNGASA / DCE | `arts-science.json` |
-| **Medical** | `/medical-admissions-doctor-2026/` | NTA / MCC / TN Medical Selection | `medical.json` |
+| Engineering | TNEA / DoTE | `data/colleges/engineering.json` | [TNEA](https://www.tneaonline.org/) · [Cutoff Portal](https://cutoff.tneaonline.org/) |
+| Medical | TN Medical Selection Committee, MCC / NMC | `data/colleges/medical.json` | [TN Medical Selection](https://tnmedicalselection.net/) · [NMC](https://www.nmc.org.in/) · [MCC](https://mcc.nic.in/) |
+| Paramedical | TN Medical Selection Committee / DMER course-wise counselling | `data/colleges/paramedical.json` | [TN Medical Selection](https://tnmedicalselection.net/) |
+| Agriculture | TNAU UG admission | `data/colleges/agriculture.json` | [TNAU](https://tnau.ac.in/) · [TNAU Admissions](https://tnau.ucanapply.com/) |
+| Veterinary and allied technology | TANUVAS UG admission | `data/colleges/veterinary.json` | [TANUVAS UG](https://www.tanuvas.ac.in/ce_ug.php) · [TANUVAS Admissions](https://adm.tanuvas.ac.in/) |
+| Law | TNDALU affiliated-college route, SOEL university route, TNNLU CLAT route | `data/colleges/law.json` | [TNDALU](https://www.tndalu.ac.in/) · [TNNLU](https://www.tnnlu.ac.in/) |
+| Arts & Science | TNGASA government-college admission | `data/colleges/arts-science.json` | [TNGASA](https://www.tngasa.in/) · [DCE](https://tndce.tn.gov.in/) |
 
-## Project Structure
+## Current dataset coverage — 2026–27 source baseline
 
-```text
-.
-├── index.html                          # Admissions Hub
-├── assets/
-│   ├── css/styles.css                  # Shared Study2Success design system
-│   └── js/guide.js                     # Mobile menu, FAQ accordion, calculators
-├── js/
-│   ├── admission-calendar.js           # Reusable hero Admission Dates Calendar
-│   └── college-finder.js               # Reusable College Finder & Cutoff Explorer
-├── data/
-│   ├── admission-calendars/            # Domain-specific calendar JSON + README
-│   └── colleges/                       # Domain-specific college JSON datasets
-├── paramedical-admission-2026/
-├── agriculture-admissions-2026/
-├── veterinary-admission-2026/
-├── law-admissions-2026/
-├── arts-science-admissions-2026/
-├── medical-admissions-doctor-2026/
-└── scripts/
-    ├── template.py                     # Shared HTML page generator
-    ├── data_*.py                       # Category-specific content data
-    └── build_all.py                    # Builds hub + all 6 guides
-```
+The following figures describe records currently present on this development branch. They are not a claim that every course, quota, or counselling route in Tamil Nadu has been fully imported.
 
-## Run Locally
+| Department | Directory records | Verified course mapping | Current scope / limitation |
+|---|---:|---|---|
+| Engineering | 420 | Yes for imported TNEA 2025 branch rows | 18 records remain flagged for district/name review, including five source rows labelled “Unknown College”. Cutoff records are historical 2025 General Academic records, not 2027 cutoffs. |
+| Agriculture | 46 | Yes | 18 TNAU constituent + 28 affiliated institutions from the 2026–27 TNAU UG brochure; course-level intake and quota fields are preserved by campus. |
+| Arts & Science | 181 | Pending | TNGASA 2026 official government-college directory with college codes and all 38 district labels. Individual programme mappings are pending transcription from college profiles; course filters should not imply course availability until mapped. |
+| Law | 31 | Partly pending | 15 government + 14 private in the current TNDALU affiliated-college directory, plus SOEL and TNNLU on separate admission routes. Three newly listed private affiliates have programme/intake details pending current prospectus reconciliation. |
+| Medical | 79 | MBBS verified; BDS pending | 78 MBBS institutions from the NMC AY 2026–27 seat matrix (37 government + 41 private; 14,299 MBBS seats) plus one BDS directory record awaiting separate DCI/DMER seat verification. APS Medical College is a New Establishment entry whose district/code needs verification. |
+| Paramedical | 6 | Pending | Six individually named government-institution starter records only. Complete 2026–27 course-wise DMER participating-college and seat-matrix import remains outstanding; placeholder DMER codes were removed. |
+| Veterinary | 10 | Yes | Seven TANUVAS Veterinary and Animal Sciences colleges, two constituent technology colleges, and one affiliated technology institute, based on current TANUVAS UG sources. |
+
+The Arts & Science dataset intentionally carries official college codes and districts while marking course mappings as pending. This is preferable to inventing courses based on a college's name. Similarly, institutions with unresolved district or programme status remain flagged; they must not be represented as verified admissions options without checking the current official prospectus/seat matrix.
+
+## Data architecture
+
+- `data/colleges/<department>.json`: browser-facing searchable datasets.
+- `data/districts/tamil-nadu-districts.json`: canonical 38-district list and search aliases.
+- `data/sources/official-college-directories.json`: official source registry, academic-year scope, and import status.
+- `scripts/import_official_college_directory.py`: reviewed-CSV importer for official source tables.
+- `scripts/import_tnea_colleges.py`: reproducible TNEA importer; uses command-line source paths rather than hard-coded local Windows paths.
+- `scripts/validate_college_datasets.py`: JSON, identifier, code and district integrity audit.
+- `js/college-finder.js`: department-specific search, filters, pagination and details.
+- `js/global-college-search.js`: cross-department search on the Admissions Hub.
+
+### Safe official data import
+
+1. Download the current official prospectus, institution directory or course-wise seat matrix from the relevant authority.
+2. Extract its institution and course rows into a reviewed UTF-8 CSV.
+3. Keep source college codes as strings and leave fields blank if the authority does not publish them.
+4. Run the importer in dry-run mode first:
 
 ```bash
-python -m http.server 8080 --bind 127.0.0.1
+python scripts/import_official_college_directory.py \
+  --department agriculture \
+  --csv data/source-documents/agriculture-2026-27-reviewed.csv \
+  --source-url "OFFICIAL_DOCUMENT_URL" \
+  --academic-year 2026-2027 \
+  --dry-run
 ```
 
-Then open `http://127.0.0.1:8080/` in your browser.
+5. Review the import errors/counts, then rerun without `--dry-run`.
+6. Run the validator:
 
-## Rebuild Pages
+```bash
+python scripts/validate_college_datasets.py
+```
 
-To regenerate all six guide pages after editing `scripts/template.py` or `scripts/data_*.py`:
+The importer allows a college-directory record to be loaded before its course table is fully transcribed. Such records carry `official_directory_verified_courses_pending` and must not be silently treated as course-verified.
+
+## Build and local preview
+
+Requirements: Python 3.11+ and a modern browser.
 
 ```bash
 python scripts/build_all.py
+python scripts/validate_college_datasets.py
+python -m http.server 8080 --bind 127.0.0.1
 ```
 
-## Disclaimer
+Open `http://127.0.0.1:8080/`.
 
-This is an independent educational guide prepared for Study2Success. Upcoming 2027–28 dates, fees, seat matrices, and cutoffs not yet officially published are marked as *Awaiting official notification*. Always confirm final details on the official portals (`tnmedicalselection.net`, `tnau.ac.in`, `tnau.ucanapply.com`, `adm.tanuvas.ac.in`, `tndalu.ac.in`, `www.tngasa.in`, `mcc.nic.in`, `www.nmc.org.in`).
+The shared asset versions are maintained in `scripts/template.py` and `scripts/build_all.py`. When shared JavaScript changes, bump the matching version in generated HTML and the generator to avoid stale browser caches.
+
+## Accuracy and admissions disclaimer
+
+Study2Success is an independent educational guide, not an admission authority. Admission route, current-year eligibility, college participation, courses, quotas, recognition and seat availability can change by academic year. Historical cutoff/merit data is not a prediction or guarantee. Always verify the current prospectus, seat matrix, affiliation and final allotment on the relevant official portal.
+
+A record count or a successful JSON validation does **not** prove source completeness. Completeness is established only after the extracted record count and institution/course mappings are reconciled against the exact official document for that academic year.
