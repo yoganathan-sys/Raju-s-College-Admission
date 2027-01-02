@@ -82,10 +82,11 @@
         const colleges = (Array.isArray(data.colleges) ? data.colleges : []).map((c) => ({
           ...c,
           canonicalDistrict: normalizeDistrict(c.district),
+          searchableCourses: getCollegeCourses(c),
         }));
 
         const allTypes = Array.from(new Set(colleges.map((c) => c.collegeType).filter(Boolean))).sort();
-        const allCourses = Array.from(new Set(colleges.flatMap((c) => c.courses || []))).sort();
+        const allCourses = Array.from(new Set(colleges.flatMap((c) => c.searchableCourses))).sort();
         const cutoffCount = colleges.filter((c) => Array.isArray(c.cutoffs) && c.cutoffs.length > 0).length;
         const verifiedCodeCount = colleges.filter((c) => Boolean(c.officialCounsellingCode)).length;
 
@@ -147,25 +148,46 @@
         }
 
         function getStatusBadge(status) {
-          if (status === 'officially_verified') return '<span class="cf-badge cf-badge-verified">Verified</span>';
+          if (status === 'officially_verified') return '<span class="cf-badge cf-badge-verified">Officially listed</span>';
           if (status === 'historical') return '<span class="cf-badge cf-badge-hist">Historical</span>';
-          return '<span class="cf-badge cf-badge-warn">Needs Verification</span>';
+          if (status === 'official_directory_verified_courses_pending') return '<span class="cf-badge cf-badge-warn">College listed · Courses pending</span>';
+          if (status === 'affiliated_list_verified_programme_details_pending') return '<span class="cf-badge cf-badge-warn">Affiliation listed · Details pending</span>';
+          if (status === 'official_source_imported_needs_review') return '<span class="cf-badge cf-badge-warn">Imported · Review pending</span>';
+          return '<span class="cf-badge cf-badge-warn">Needs verification</span>';
         }
 
         function getCutoffStatusHtml(college) {
-          if (!college.cutoffs || college.cutoffs.length === 0) {
-            return '<span class="cf-cutoff-na">Official historical cutoff data not available</span>';
+          const records = Array.isArray(college.cutoffs) ? college.cutoffs : [];
+          if (!records.length) {
+            return '<span class="cf-cutoff-na">No verified historical cutoff record available</span>';
           }
-          const latest = college.cutoffs[0];
-          const studentScore = state.score !== '' ? Number(state.score) : null;
-          let label = '';
-          if (studentScore !== null && !Number.isNaN(studentScore) && latest.cutoffValue != null) {
-            const diff = studentScore - Number(latest.cutoffValue);
-            if (diff >= 2) label = '<span class="cf-bench cf-bench-above">Above previous closing benchmark</span>';
-            else if (diff >= -2) label = '<span class="cf-bench cf-bench-near">Near previous closing benchmark</span>';
-            else label = '<span class="cf-bench cf-bench-below">Below previous closing benchmark</span>';
+          if (state.course === 'all') {
+            return `<span class="cf-cutoff-na">${records.length} historical branch/category cutoff records available; select a branch to inspect relevant records.</span>`;
           }
-          return `<div><strong>${escapeHtml(latest.cutoffValue)}</strong> (${escapeHtml(latest.academicYear)} · ${escapeHtml(latest.category || 'OC')}) ${label}</div>`;
+          const selected = normalizeSearchText(state.course);
+          const relevant = records.filter((record) => {
+            const branch = normalizeSearchText(record.branchName || '');
+            return branch && (branch === selected || branch.includes(selected) || selected.includes(branch));
+          });
+          if (!relevant.length) {
+            return '<span class="cf-cutoff-na">No verified cutoff record for this selected branch.</span>';
+          }
+          const years = relevant.map((r) => String(r.academicYear || '')).sort().reverse();
+          const latestYear = years[0];
+          const latestRecords = relevant.filter((r) => String(r.academicYear || '') === latestYear).slice(0, 4);
+          return latestRecords.map((r) => {
+            const score = state.score !== '' ? Number(state.score) : null;
+            let benchmark = '';
+            if (score !== null && Number.isFinite(score) && r.cutoffValue != null) {
+              const difference = score - Number(r.cutoffValue);
+              benchmark = difference >= 2
+                ? '<span class="cf-bench cf-bench-above">Above this historical category benchmark</span>'
+                : difference >= -2
+                  ? '<span class="cf-bench cf-bench-near">Near this historical category benchmark</span>'
+                  : '<span class="cf-bench cf-bench-below">Below this historical category benchmark</span>';
+            }
+            return `<div><strong>${escapeHtml(r.cutoffValue)}</strong> · ${escapeHtml(r.academicYear)} · ${escapeHtml(r.category || 'Category not stated')} ${benchmark}</div>`;
+          }).join('');
         }
 
         function render() {
