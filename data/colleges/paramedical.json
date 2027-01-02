@@ -5,12 +5,12 @@
   "officialUrl": "https://tnmedicalselection.net/",
   "metricLabel": "Paramedical Cutoff (out of 200)",
   "metricMax": 200,
-  "dataCoverageNote": "Partial verified starter list: 6 individually named government institutions/programme listings. The previous synthetic 'Government-Quota Self-Financing Colleges (Across Tamil Nadu)' placeholder was removed because it was not an institution. This is not the complete 2026-27 DMER course-wise participating-college/seat matrix. Course availability and intake for additional self-financing colleges remain pending import from the official prospectus and seat matrix.",
+  "dataCoverageNote": "Partial discovery list of six individually named government institutions. Invented DMER-* identifiers have been removed. This is not the complete 2026-27 course-wise DMER participating-college and seat matrix; institution/course availability remains pending official row-level reconciliation.",
   "lastUpdated": "2027-01-02",
   "colleges": [
     {
       "id": "para-mmc",
-      "collegeCode": "DMER-MMC",
+      "collegeCode": null,
       "collegeName": "Madras Medical College (MMC)",
       "collegeType": "Government",
       "district": "Chennai",
@@ -30,12 +30,15 @@
       "accreditation": "Government Medical College",
       "officialWebsite": "https://www.mmc.ac.in/",
       "sourceUrl": "https://tnmedicalselection.net/",
-      "status": "officially_verified",
-      "cutoffs": []
+      "status": "needs_verification",
+      "cutoffs": [],
+      "officialCounsellingCode": null,
+      "codeAuthority": null,
+      "verificationNote": "DMER-* was an internal placeholder rather than an official college code. Reconfirm this institution's course participation and seat count from the current DMER course-wise seat matrix before treating the listing as verified."
     },
     {
       "id": "para-smc",
-      "collegeCode": "DMER-SMC",
+      "collegeCode": null,
       "collegeName": "Stanley Medical College",
       "collegeType": "Government",
       "district": "Chennai",
@@ -53,12 +56,15 @@
       "accreditation": "Government Medical College",
       "officialWebsite": "https://www.stanleymedicalcollege.in/",
       "sourceUrl": "https://tnmedicalselection.net/",
-      "status": "officially_verified",
-      "cutoffs": []
+      "status": "needs_verification",
+      "cutoffs": [],
+      "officialCounsellingCode": null,
+      "codeAuthority": null,
+      "verificationNote": "DMER-* was an internal placeholder rather than an official college code. Reconfirm this institution's course participation and seat count from the current DMER course-wise seat matrix before treating the listing as verified."
     },
     {
       "id": "para-mmc-mdu",
-      "collegeCode": "DMER-MDU",
+      "collegeCode": null,
       "collegeName": "Madurai Medical College",
       "collegeType": "Government",
       "district": "Madurai",
@@ -75,12 +81,15 @@
       "accreditation": "Government Medical College",
       "officialWebsite": "https://tnmedicalselection.net/",
       "sourceUrl": "https://tnmedicalselection.net/",
-      "status": "officially_verified",
-      "cutoffs": []
+      "status": "needs_verification",
+      "cutoffs": [],
+      "officialCounsellingCode": null,
+      "codeAuthority": null,
+      "verificationNote": "DMER-* was an internal placeholder rather than an official college code. Reconfirm this institution's course participation and seat count from the current DMER course-wise seat matrix before treating the listing as verified."
     },
     {
       "id": "para-cmc",
-      "collegeCode": "DMER-CBE",
+      "collegeCode": null,
       "collegeName": "Coimbatore Medical College",
       "collegeType": "Government",
       "district": "Coimbatore",
@@ -96,12 +105,15 @@
       "accreditation": "Government Medical College",
       "officialWebsite": "https://tnmedicalselection.net/",
       "sourceUrl": "https://tnmedicalselection.net/",
-      "status": "officially_verified",
-      "cutoffs": []
+      "status": "needs_verification",
+      "cutoffs": [],
+      "officialCounsellingCode": null,
+      "codeAuthority": null,
+      "verificationNote": "DMER-* was an internal placeholder rather than an official college code. Reconfirm this institution's course participation and seat count from the current DMER course-wise seat matrix before treating the listing as verified."
     },
     {
       "id": "para-tmc",
-      "collegeCode": "DMER-TNJ",
+      "collegeCode": null,
       "collegeName": "Thanjavur Medical College",
       "collegeType": "Government",
       "district": "Thanjavur",
@@ -116,12 +128,15 @@
       "accreditation": "Government Medical College",
       "officialWebsite": "https://tnmedicalselection.net/",
       "sourceUrl": "https://tnmedicalselection.net/",
-      "status": "officially_verified",
-      "cutoffs": []
+      "status": "needs_verification",
+      "cutoffs": [],
+      "officialCounsellingCode": null,
+      "codeAuthority": null,
+      "verificationNote": "DMER-* was an internal placeholder rather than an official college code. Reconfirm this institution's course participation and seat count from the current DMER course-wise seat matrix before treating the listing as verified."
     },
     {
       "id": "para-gcop-mdu",
-      "collegeCode": "DMER-GCOP",
+      "collegeCode": null,
       "collegeName": "Government College of Physiotherapy",
       "collegeType": "Government",
       "district": "Tiruchirappalli",
@@ -134,8 +149,11 @@
       "accreditation": "Government Institution",
       "officialWebsite": "https://tnmedicalselection.net/",
       "sourceUrl": "https://tnmedicalselection.net/",
-      "status": "officially_verified",
-      "cutoffs": []
+      "status": "needs_verification",
+      "cutoffs": [],
+      "officialCounsellingCode": null,
+      "codeAuthority": null,
+      "verificationNote": "DMER-* was an internal placeholder rather than an official college code. Reconfirm this institution's course participation and seat count from the current DMER course-wise seat matrix before treating the listing as verified."
     }
   ],
   "sourceReferences": [
