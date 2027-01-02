@@ -117,8 +117,9 @@
       const start = (state.page - 1) * effectiveSize;
       const items = filtered.slice(start, start + effectiveSize);
 
-      const rows = items.length ? items.map((college) => `
+      const rows = items.length ? items.map((college, idx) => `
         <tr>
+          <td><strong>${start + idx + 1}</strong></td>
           <td><span class="cf-code">${esc(college.officialCounsellingCode || college.collegeCode || 'Not published')}</span></td>
           <td><strong>${esc(college.collegeName)}</strong><div class="cf-card-meta">${esc(college.city || '')}</div></td>
           <td>${esc(college.deptLabel)}</td>
@@ -126,7 +127,7 @@
           <td>${esc(college.collegeType || 'Not specified')}</td>
           <td>${esc(college.searchableCourses.slice(0, 3).join(', ') || 'Course mapping pending')}</td>
           <td><a href="${esc(college.deptUrl)}" class="cal-detail-link">Open Guide →</a></td>
-        </tr>`).join('') : '<tr><td colspan="7" style="text-align:center;padding:22px;">No matching college entries. Clear a filter or try another spelling.</td></tr>';
+        </tr>`).join('') : '<tr><td colspan="8" style="text-align:center;padding:22px;">No matching college entries. Clear a filter or try another spelling.</td></tr>';
 
       const failedHtml = failedDepartments.length
         ? `<div class="callout callout-warn"><strong>Some directories could not be loaded:</strong> ${failedDepartments.map((d) => esc(d.source.label + ' (' + d.error + ')')).join('; ')}. Totals below exclude failed sources.</div>`
@@ -172,7 +173,7 @@
           </div>
           <div class="table-wrap">
             <table>
-              <thead><tr><th>Code</th><th>College</th><th>Department</th><th>District</th><th>Type</th><th>Courses</th><th>Guide</th></tr></thead>
+              <thead><tr><th>S.No</th><th>Code</th><th>College</th><th>Department</th><th>District</th><th>Type</th><th>Courses</th><th>Guide</th></tr></thead>
               <tbody>${rows}</tbody>
             </table>
           </div>
