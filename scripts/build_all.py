@@ -32,11 +32,10 @@ def build_hub() -> Path:
     cards_html = "".join(
         f"""
         <article class="hub-card">
-          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+          <div style="display:flex; align-items:center; gap:10px;">
             <span style="font-size:1.8rem;">{icon}</span>
-            <span class="badge badge-green">{badge}</span>
+            <h2>{title}</h2>
           </div>
-          <h2>{title}</h2>
           <p>{desc}</p>
           <a class="btn btn-primary" href="{href}">View Admission Guide →</a>
         </article>"""
@@ -79,10 +78,6 @@ def build_hub() -> Path:
 
   <section class="guide-hero">
     <div class="container">
-      <div class="hero-badges">
-        <span class="badge badge-lime">Tamil Nadu Higher Education</span>
-        <span class="badge badge-light">7 Admission Pathways</span>
-      </div>
       <h1 class="hero-title">College Admissions 2026 — Complete Guides</h1>
       <p class="hero-subtitle">Choose your admission pathway below. Every guide opens its dedicated, category-specific page with courses, eligibility tables, counselling steps, official portals, and 20+ English &amp; Tamil FAQs.</p>
     </div>

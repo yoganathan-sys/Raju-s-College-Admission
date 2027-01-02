@@ -214,10 +214,6 @@ def render_page(data: dict) -> str:
     <div class="container">
       <div class="hero-split">
         <div class="hero-main-col">
-          <div class="hero-badges">
-            <span class="badge badge-lime">2026–27 Archive · 2027–28 Upcoming</span>
-            <span class="badge badge-light">{esc(data["authority_short"])}</span>
-          </div>
           <h1 class="hero-title">{esc(data["hero_icon"])} {esc(title)}</h1>
           <p class="hero-subtitle">{esc(data["subtitle"])}</p>
           <div class="hero-actions">
