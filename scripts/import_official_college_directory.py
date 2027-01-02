@@ -6,7 +6,7 @@ an official prospectus/directory, review them, and save them as UTF-8 CSV. Only
 explicitly supplied values are imported. Missing official codes remain null.
 
 Required CSV columns:
-  id,collegeName,district,city,collegeType,university,courses,officialWebsite
+  id,collegeName,district,collegeType
 Optional columns:
   collegeCode,codeAuthority,city,university,courses,officialWebsite,intake,
   admissionRoute,sourceUrl,sourcePage,notes
