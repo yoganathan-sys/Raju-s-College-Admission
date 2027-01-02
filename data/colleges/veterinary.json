@@ -5,7 +5,7 @@
   "officialUrl": "https://adm.tanuvas.ac.in/",
   "metricLabel": "TANUVAS Cutoff (out of 200)",
   "metricMax": 200,
-  "dataCoverageNote": "The TANUVAS official 2026-27 admission portal lists seven constituent Veterinary and Animal Sciences colleges, two constituent technology colleges and one affiliated technology college. Course labels are assigned from the official course category and vacancy notice; seat intake is not published in the accessible listing and is intentionally omitted.",
+  "dataCoverageNote": "10 institutions are represented from TANUVAS official 2026-2027 UG admission sources: seven Veterinary and Animal Sciences constituent colleges, two technology constituent colleges and one affiliated institute. Course-specific intake values are mapped from the official TANUVAS 2026-27 seat notification; no general college-level intake is inferred.",
   "lastUpdated": "2027-01-02",
   "colleges": [
     {
@@ -22,7 +22,9 @@
       "courseOfferings": [
         {
           "course": "B.V.Sc. & A.H.",
-          "academicYear": "2026-2027"
+          "sanctionedIntake": 120,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://adm.tanuvas.ac.in/ug"
         }
       ],
       "officialWebsite": "https://www.tanuvas.ac.in/mvc_intro.php",
@@ -49,7 +51,9 @@
       "courseOfferings": [
         {
           "course": "B.V.Sc. & A.H.",
-          "academicYear": "2026-2027"
+          "sanctionedIntake": 100,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://adm.tanuvas.ac.in/ug"
         }
       ],
       "officialWebsite": "https://www.tanuvas.ac.in/nkl_intro.php",
@@ -76,7 +80,9 @@
       "courseOfferings": [
         {
           "course": "B.V.Sc. & A.H.",
-          "academicYear": "2026-2027"
+          "sanctionedIntake": 100,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://adm.tanuvas.ac.in/ug"
         }
       ],
       "officialWebsite": "https://www.tanuvas.ac.in/tirunel_intro.php",
@@ -103,7 +109,9 @@
       "courseOfferings": [
         {
           "course": "B.V.Sc. & A.H.",
-          "academicYear": "2026-2027"
+          "sanctionedIntake": 100,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://adm.tanuvas.ac.in/ug"
         }
       ],
       "officialWebsite": "https://www.tanuvas.ac.in/ond_intro.php",
@@ -130,7 +138,9 @@
       "courseOfferings": [
         {
           "course": "B.V.Sc. & A.H.",
-          "academicYear": "2026-2027"
+          "sanctionedIntake": 80,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://adm.tanuvas.ac.in/ug"
         }
       ],
       "officialWebsite": "https://www.tanuvas.ac.in/salem_intro.php",
@@ -157,7 +167,9 @@
       "courseOfferings": [
         {
           "course": "B.V.Sc. & A.H.",
-          "academicYear": "2026-2027"
+          "sanctionedIntake": 80,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://adm.tanuvas.ac.in/ug"
         }
       ],
       "officialWebsite": "https://www.tanuvas.ac.in/theni_intro.php",
@@ -184,7 +196,9 @@
       "courseOfferings": [
         {
           "course": "B.V.Sc. & A.H.",
-          "academicYear": "2026-2027"
+          "sanctionedIntake": 80,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://adm.tanuvas.ac.in/ug"
         }
       ],
       "officialWebsite": "https://www.tanuvas.ac.in/udu_intro.php",
@@ -205,17 +219,26 @@
       "city": "Koduveli, Alamathi, Chennai",
       "university": "TANUVAS",
       "courses": [
-        "B.Tech. Food Technology"
+        "B.Tech. Food Technology",
+        "B.Tech. Dairy Technology"
       ],
       "intake": null,
       "courseOfferings": [
         {
           "course": "B.Tech. Food Technology",
-          "academicYear": "2026-2027"
+          "sanctionedIntake": 60,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://adm.tanuvas.ac.in/ug"
+        },
+        {
+          "course": "B.Tech. Dairy Technology",
+          "sanctionedIntake": 40,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://adm.tanuvas.ac.in/ug"
         }
       ],
       "officialWebsite": "https://www.tanuvas.ac.in/cfdt_intro.php",
-      "sourceUrl": "https://www.tanuvas.ac.in/ce_ug.php",
+      "sourceUrl": "https://adm.tanuvas.ac.in/ug",
       "sourcePage": "TANUVAS UG Courses Offered, Duration and Seats",
       "status": "officially_verified",
       "accreditation": "TANUVAS constituent college",
@@ -232,17 +255,26 @@
       "city": "Mathigiri, Hosur",
       "university": "TANUVAS",
       "courses": [
+        "B.Tech. Food Technology",
         "B.Tech. Poultry Technology"
       ],
       "intake": null,
       "courseOfferings": [
         {
+          "course": "B.Tech. Food Technology",
+          "sanctionedIntake": 40,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://adm.tanuvas.ac.in/ug"
+        },
+        {
           "course": "B.Tech. Poultry Technology",
-          "academicYear": "2026-2027"
+          "sanctionedIntake": 40,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://adm.tanuvas.ac.in/ug"
         }
       ],
       "officialWebsite": "https://www.tanuvas.ac.in/cppm_intro.php",
-      "sourceUrl": "https://www.tanuvas.ac.in/ce_ug.php",
+      "sourceUrl": "https://adm.tanuvas.ac.in/ug",
       "sourcePage": "TANUVAS UG Courses Offered, Duration and Seats",
       "status": "officially_verified",
       "accreditation": "TANUVAS constituent college",
@@ -259,13 +291,22 @@
       "city": "V. Koot Road, Thalaivasal, Salem",
       "university": "TANUVAS",
       "courses": [
+        "B.Tech. Food Technology",
         "B.Tech. Dairy Technology"
       ],
       "intake": null,
       "courseOfferings": [
         {
+          "course": "B.Tech. Food Technology",
+          "sanctionedIntake": 40,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://adm.tanuvas.ac.in/ug"
+        },
+        {
           "course": "B.Tech. Dairy Technology",
-          "academicYear": "2026-2027"
+          "sanctionedIntake": 40,
+          "academicYear": "2026-2027",
+          "sourceUrl": "https://adm.tanuvas.ac.in/ug"
         }
       ],
       "officialWebsite": "https://www.aiirlivas.com/",
@@ -283,7 +324,7 @@
     {
       "academicYear": "2026-2027",
       "sourceUrl": "https://adm.tanuvas.ac.in/ug",
-      "sourceTitle": "TANUVAS UG Admission 2026-27 – Colleges and affiliated institute",
+      "sourceTitle": "TANUVAS UG Admission 2026-27 – constituent colleges and affiliated institute",
       "verifiedAt": "2027-01-02"
     },
     {
