@@ -76,8 +76,7 @@ def main() -> int:
     target = DATA_DIR / f"{args.department}.json"
     data = load_dataset(target)
     existing = [] if args.replace else list(data["colleges"])
-    by_id = {str(c.get("id")): c for c in existing if c.get("id")}
-    by_name_district = {
+    by_pair = {
         (normalize(str(c.get("collegeName", ""))), normalize(str(c.get("district", "")))): c
         for c in existing
     }
@@ -118,6 +117,8 @@ def main() -> int:
             "officialWebsite": clean(row.get("officialWebsite")),
             "sourceUrl": clean(row.get("sourceUrl")) or args.source_url,
             "sourcePage": clean(row.get("sourcePage")),
+            "admissionRoute": clean(row.get("admissionRoute")),
+            "notes": clean(row.get("notes")),
             "academicYear": args.academic_year,
             "status": "official_source_imported_needs_review",
             "cutoffs": [],
@@ -130,10 +131,17 @@ def main() -> int:
             print(" - " + error, file=sys.stderr)
         return 2
 
-    # Merge by stable ID. Existing records not present in this source remain,
-    # unless --replace was explicitly selected.
+    # Merge by stable ID first, then by normalized name + district. This
+    # prevents a newly imported official row from duplicating an existing
+    # starter record that used a different internal ID.
     merged = {str(c.get("id")): c for c in existing if c.get("id")}
     for item in imported:
+        pair = (normalize(item["collegeName"]), normalize(item["district"]))
+        match = by_pair.get(pair)
+        if match and match.get("id") and str(match["id"]) != item["id"]:
+            old_id = str(match["id"])
+            merged.pop(old_id, None)
+            item["id"] = old_id
         merged[item["id"]] = item
 
     result = list(merged.values())
