@@ -18,7 +18,7 @@ GUIDES = [
 ]
 
 HUB_CARDS = [
-    ("⚙️", "Engineering Admissions", "TNEA counselling, B.E./B.Tech. branches, cutoff calculator, and top engineering colleges in Tamil Nadu.", "Existing Live Page (Unchanged)", "https://study2success.com/engineering/"),
+    ("⚙️", "Engineering Admissions", "TNEA counselling, B.E./B.Tech. branches, cutoff calculator, and top engineering colleges in Tamil Nadu.", "DoTE — Tamil Nadu (TNEA)", "engineering-admissions-2026/index.html"),
     ("🏥", "Paramedical Admissions", "B.Sc. Nursing, B.Pharm., BPT, B.ASLP, B.Optom., B.O.T. & Allied Health Science degree guide.", "TN Medical Selection Committee", "paramedical-admission-2026/index.html"),
     ("🌾", "Agriculture Admissions", "B.Sc. (Hons.) Agriculture, Horticulture, Forestry, B.Tech. Agri Engineering & TNAU cutoff calculator.", "TNAU — Coimbatore", "agriculture-admissions-2026/index.html"),
     ("🐄", "Veterinary Admissions", "B.V.Sc. & A.H. (5.5 yrs) vs B.Tech. Food, Poultry & Dairy Technology (4 yrs) guide.", "TANUVAS — Chennai", "veterinary-admission-2026/index.html"),
@@ -66,7 +66,7 @@ def build_hub() -> Path:
       <nav class="main-nav" aria-label="Primary">
         <a href="https://study2success.com/">Home</a>
         <a href="index.html" class="active">Admissions Hub</a>
-        <a href="https://study2success.com/engineering/">Engineering</a>
+        <a href="engineering-admissions-2026/index.html">Engineering</a>
         <a href="medical-admissions-doctor-2026/index.html">Medical</a>
         <a href="paramedical-admission-2026/index.html">Paramedical</a>
         <a href="agriculture-admissions-2026/index.html">Agriculture</a>

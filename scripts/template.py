@@ -7,7 +7,7 @@ OUT_ROOT = Path(__file__).resolve().parent.parent
 NAV_ITEMS = [
     ("Home", "https://study2success.com/"),
     ("Admissions Hub", "../index.html"),
-    ("Engineering", "https://study2success.com/engineering/"),
+    ("Engineering", "../engineering-admissions-2026/index.html"),
     ("Medical", "../medical-admissions-doctor-2026/index.html"),
     ("Paramedical", "../paramedical-admission-2026/index.html"),
     ("Agriculture", "../agriculture-admissions-2026/index.html"),
@@ -422,7 +422,7 @@ def render_page(data: dict) -> str:
         <div>
           <h4>Admission Guides</h4>
           <ul>
-            <li><a href="https://study2success.com/engineering/">Engineering Admissions</a></li>
+            <li><a href="../engineering-admissions-2026/index.html">Engineering Admissions</a></li>
             <li><a href="../paramedical-admission-2026/index.html">Paramedical Admissions</a></li>
             <li><a href="../agriculture-admissions-2026/index.html">Agriculture (TNAU)</a></li>
             <li><a href="../veterinary-admission-2026/index.html">Veterinary (TANUVAS)</a></li>
