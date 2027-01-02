@@ -8,9 +8,12 @@ explicitly supplied values are imported. Missing official codes remain null.
 Required CSV columns:
   id,collegeName,district,city,collegeType,university,courses,officialWebsite
 Optional columns:
-  collegeCode,intake,admissionRoute,sourceUrl,sourcePage,notes
+  collegeCode,codeAuthority,city,university,courses,officialWebsite,intake,
+  admissionRoute,sourceUrl,sourcePage,notes
 
-The courses column uses | as a separator. Run with --dry-run before writing.
+The courses column uses | as a separator. Course-less directory records can
+be imported with an empty courses cell and remain explicitly marked
+official_directory_verified_courses_pending. Run with --dry-run before writing.
 """
 from __future__ import annotations
 
@@ -29,10 +32,7 @@ ALLOWED = {
     "engineering", "agriculture", "arts-science", "law",
     "medical", "paramedical", "veterinary",
 }
-REQUIRED = {
-    "id", "collegeName", "district", "city", "collegeType",
-    "university", "courses", "officialWebsite",
-}
+REQUIRED = {"id", "collegeName", "district", "collegeType"}
 
 
 def clean(value: Any) -> str | None:
@@ -91,8 +91,8 @@ def main() -> int:
         name = clean(row.get("collegeName"))
         district = clean(row.get("district"))
         courses = [x.strip() for x in str(row.get("courses") or "").split("|") if x.strip()]
-        if not item_id or not name or not district or not courses:
-            errors.append(f"CSV line {line}: id, collegeName, district and at least one course are required")
+        if not item_id or not name or not district:
+            errors.append(f"CSV line {line}: id, collegeName and district are required")
             continue
         if district.casefold() in {"tamil nadu", "across tamil nadu", "various"}:
             errors.append(f"CSV line {line}: '{district}' is not a valid college district; resolve it from the source")
@@ -107,6 +107,7 @@ def main() -> int:
         item = {
             "id": item_id,
             "collegeCode": clean(row.get("collegeCode")),
+            "codeAuthority": clean(row.get("codeAuthority")),
             "collegeName": name,
             "collegeType": clean(row.get("collegeType")) or "Not specified",
             "district": district,
@@ -120,7 +121,7 @@ def main() -> int:
             "admissionRoute": clean(row.get("admissionRoute")),
             "notes": clean(row.get("notes")),
             "academicYear": args.academic_year,
-            "status": "official_source_imported_needs_review",
+            "status": "official_source_imported_needs_review" if courses else "official_directory_verified_courses_pending",
             "cutoffs": [],
         }
         imported.append(item)
